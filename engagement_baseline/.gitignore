@@ -1,0 +1,31 @@
+# Python and local editor files
+__pycache__/
+*.py[cod]
+.idea/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Raw datasets and feature caches; keep the small audit reports under version control.
+/data/*
+!/data/cmose_audit/
+
+# Model weights and binary feature caches
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npy
+*.npz
+*.pkl
+*.joblib
+events.out.tfevents.*
+
+# Archives and operating-system metadata
+*.zip
+*.7z
+*.tar
+*.gz
+.DS_Store
+Thumbs.db
