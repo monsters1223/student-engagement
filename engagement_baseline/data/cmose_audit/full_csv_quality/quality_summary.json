@@ -1,0 +1,393 @@
+{
+  "generated_at_utc": "2026-10-28T12:19:02.400876+00:00",
+  "status": "completed_with_observations",
+  "source_zip": "D:\\CV论文\\engagement_baseline\\data\\cmose_raw_data\\secondFeature.zip",
+  "source_zip_bytes": 3947566077,
+  "source_changed_during_run": false,
+  "workers": 4,
+  "manifest": "D:\\CV论文\\engagement_baseline\\data\\cmose_audit\\manifest.csv",
+  "manifest_sha256": "1a828fc1bdfb7342ae3f64cb6f28bab0a86cd845b04245d33204f272b8a68e54",
+  "script_sha256": "0c4ba8a3dd18a2c920820d1eceb548d3beefbb3feb1da550ad919823009cca61",
+  "git_head_at_run": "200112ce4f8583522a91d29eea85f9dfab31d4a5",
+  "elapsed_seconds": 91.28,
+  "zip_entry_count": 12201,
+  "zip_file_count": 12200,
+  "zip_crc_passed_files": 12200,
+  "zip_crc_failed_files": [],
+  "all_zip_file_crc_passed": true,
+  "manifest_sample_count": 12197,
+  "csv_files_checked": 12197,
+  "missing_csv_samples": [],
+  "extra_csv_samples": [],
+  "duplicate_csv_sample_ids": [],
+  "csv_structure_problem_samples": [],
+  "column_count_distribution": {
+    "714": 12197
+  },
+  "frame_totals": {
+    "row_count": 4139312,
+    "blank_rows": 0,
+    "parsed_rows": 4139312,
+    "bad_width_rows": 0,
+    "numeric_conversion_error_rows": 0,
+    "success_1_rows": 3999662,
+    "success_0_rows": 139650,
+    "invalid_success_rows": 0,
+    "nonfinite_feature_rows": 0,
+    "nonfinite_feature_rows_when_success_1": 0,
+    "usable_feature_rows": 3999662,
+    "all_zero_feature_rows": 0,
+    "invalid_frame_rows": 0,
+    "invalid_face_id_rows": 0,
+    "invalid_timestamp_rows": 0,
+    "invalid_confidence_rows": 0,
+    "confidence_below_0_5_rows": 133715,
+    "confidence_below_0_8_rows": 153937,
+    "duplicate_frames_within_face": 0,
+    "backwards_frames_within_face": 0,
+    "duplicate_timestamps_within_face": 0,
+    "backwards_timestamps_within_face": 0,
+    "multi_face_frame_count": 0
+  },
+  "success_1_fraction": 0.9662625093252212,
+  "usable_feature_fraction": 0.9662625093252212,
+  "samples_with_observation": {
+    "blank_rows": 0,
+    "bad_width_rows": 0,
+    "numeric_conversion_error_rows": 0,
+    "success_1_rows": 12191,
+    "success_0_rows": 2369,
+    "invalid_success_rows": 0,
+    "nonfinite_feature_rows": 0,
+    "nonfinite_feature_rows_when_success_1": 0,
+    "usable_feature_rows": 12191,
+    "all_zero_feature_rows": 0,
+    "invalid_frame_rows": 0,
+    "invalid_face_id_rows": 0,
+    "invalid_timestamp_rows": 0,
+    "invalid_confidence_rows": 0,
+    "confidence_below_0_5_rows": 2400,
+    "confidence_below_0_8_rows": 3293,
+    "duplicate_frames_within_face": 0,
+    "backwards_frames_within_face": 0,
+    "duplicate_timestamps_within_face": 0,
+    "backwards_timestamps_within_face": 0,
+    "multi_face_frame_count": 0
+  },
+  "samples_with_no_usable_feature_rows": [
+    "video7_279_person10",
+    "video7_280_person10",
+    "video6_235_person14",
+    "video14_52_person16",
+    "video6_75_person14",
+    "video7_277_person10"
+  ],
+  "samples_with_multiple_face_ids": [],
+  "usable_feature_fraction_histogram": {
+    "exactly_0": 6,
+    "above_0_below_0_5": 252,
+    "from_0_5_below_0_9": 677,
+    "from_0_9_below_1": 1434,
+    "exactly_1": 9828
+  },
+  "identical_csv_byte_groups": [
+    {
+      "sha256": "e0f9bdcaf74b41ff940874172acd17d7eebfb8b1632a5622be11c08a6daeff31",
+      "sample_ids": [
+        "video10_122_person11",
+        "video10_122_person36"
+      ]
+    },
+    {
+      "sha256": "42ed35e4324bf0a1022c87fdff6e42a54eb691430fc603119d12ca0016b000a1",
+      "sample_ids": [
+        "video10_125_person11",
+        "video10_125_person36"
+      ]
+    },
+    {
+      "sha256": "f6fb40a23855dcc29f0c34ba5f4e87c64278dfba029650c1964c1386f57fe6cd",
+      "sample_ids": [
+        "video10_131_person17",
+        "video10_131_person36"
+      ]
+    },
+    {
+      "sha256": "553b28dcb8a8171292fcb8e5b8a562f0af552c5fcf1ab7c8456b9ba2c6d5fc0a",
+      "sample_ids": [
+        "video10_127_person36",
+        "video10_127_person33"
+      ]
+    },
+    {
+      "sha256": "a943d71686479ddf89232135f0f0aff468cb8101d82597aa8f00ad9f5d359372",
+      "sample_ids": [
+        "video10_120_person36",
+        "video10_120_person11"
+      ]
+    },
+    {
+      "sha256": "406ddada1bf4cee1c2b74d26523980bd714ee86adc2f85e55b173ebd311fc90a",
+      "sample_ids": [
+        "video10_102_person2",
+        "video10_102_person36"
+      ]
+    },
+    {
+      "sha256": "a454501f4dea9e72f252c4276cd9737f4a9c897f608f2c387819460486f08ad3",
+      "sample_ids": [
+        "video10_132_person36",
+        "video10_132_person11"
+      ]
+    },
+    {
+      "sha256": "91a8d9cfe4d29da360fb8e61a6f63a2f655317a57299ea1633cde9dac6d1a5fd",
+      "sample_ids": [
+        "video10_103_person36",
+        "video10_103_person11"
+      ]
+    },
+    {
+      "sha256": "d577f91b126dfede96c021830d5b705344c10ee10b7174d79a9ae2f00ed65096",
+      "sample_ids": [
+        "video10_130_person0",
+        "video10_130_person41"
+      ]
+    },
+    {
+      "sha256": "17746a1e4965e5e6f2c72abcd1a4f0a551863835c1de863eab71199ac88b45f8",
+      "sample_ids": [
+        "video10_111_person36",
+        "video10_111_person11"
+      ]
+    },
+    {
+      "sha256": "ddf6376bb2a133481f5393c9d9c2c6b74d06db4c21678a9ecf7952d8114a2636",
+      "sample_ids": [
+        "video10_124_person11",
+        "video10_124_person36"
+      ]
+    },
+    {
+      "sha256": "abe7dfd53bc74ba0c833e9d7438bac1e329e9b6870586a61d87aa3c4a75aae6c",
+      "sample_ids": [
+        "video10_123_person11",
+        "video10_123_person36"
+      ]
+    },
+    {
+      "sha256": "91723198b9b3e7ec741d656906051a93804627c2b0c9b372ed58523c036d564a",
+      "sample_ids": [
+        "video10_121_person36",
+        "video10_121_person11"
+      ]
+    },
+    {
+      "sha256": "abe70896db67afd9e3eaf9c5caedfb668f37cf1f5fee328fd991c1ab9fff19ed",
+      "sample_ids": [
+        "video10_126_person36",
+        "video10_126_person11"
+      ]
+    },
+    {
+      "sha256": "af410e647d084c6e36b5f727050d45d01014a2890749d1f079393bb3fea5c1ad",
+      "sample_ids": [
+        "video10_115_person11",
+        "video10_115_person36"
+      ]
+    },
+    {
+      "sha256": "5d18cabed21f33a757520709341061916da67ceab94a9927c288fcef1c479b61",
+      "sample_ids": [
+        "video10_88_person15",
+        "video10_88_person36"
+      ]
+    },
+    {
+      "sha256": "f9512a15b30bf9dc25d00312280a61bf004d149279303effa234310617f8382b",
+      "sample_ids": [
+        "video10_117_person36",
+        "video10_117_person11"
+      ]
+    },
+    {
+      "sha256": "35a8ce3144a2d786fbc882890ac3a8a80712d7166f3d33b5cf032e2f6a37009f",
+      "sample_ids": [
+        "video10_142_person36",
+        "video10_142_person11"
+      ]
+    },
+    {
+      "sha256": "913a58c46c4ec085d52ef52225029768702743c9e009fe6ce814341b5d619b3f",
+      "sample_ids": [
+        "video10_105_person36",
+        "video10_105_person17"
+      ]
+    },
+    {
+      "sha256": "c35ae55dd3c47d95140845500c84683d02960d2c6600e0b5a3b0b52aeaa3c833",
+      "sample_ids": [
+        "video10_138_person33",
+        "video10_138_person36"
+      ]
+    },
+    {
+      "sha256": "d382e8ab3dc0336d3435d34d322bf8dad6be2b9c5d699f9763411767771ef658",
+      "sample_ids": [
+        "video10_118_person11",
+        "video10_118_person36"
+      ]
+    },
+    {
+      "sha256": "056000e22a8c3d3441f953f7a4a363a59cc466c9734a036ff5e1b34ba51e8023",
+      "sample_ids": [
+        "video10_81_person36",
+        "video10_81_person11"
+      ]
+    },
+    {
+      "sha256": "66e09148d1ceef59d454ecea5aff1cae073902a3acf53c449c802066e7a1811f",
+      "sample_ids": [
+        "video10_79_person36",
+        "video10_79_person11"
+      ]
+    },
+    {
+      "sha256": "2395f9ebefe1db5884258bd331aba2ab3895d4d2d69068bd0d3e0a2b38ee0a55",
+      "sample_ids": [
+        "video10_119_person11",
+        "video10_119_person36"
+      ]
+    },
+    {
+      "sha256": "1aaf15054a77e28bded37f0bfe6a1d81f7ff97392b37f53462d13b8578bee449",
+      "sample_ids": [
+        "video10_109_person36",
+        "video10_109_person11"
+      ]
+    },
+    {
+      "sha256": "c25d6790b4f9b55eefd9e837eb68e428a9a9a21829bad9375b890e11a86cd126",
+      "sample_ids": [
+        "video10_78_person36",
+        "video10_78_person11"
+      ]
+    },
+    {
+      "sha256": "0a4301da0717155eae9669ce8b3d43db607b847e71baaedf77a8a5f37d9fc88e",
+      "sample_ids": [
+        "video10_80_person36",
+        "video10_80_person11"
+      ]
+    },
+    {
+      "sha256": "e5ea1de34b1ab8383f8346700899531418bad3ff59c3c7ebf1ca985dde5a6447",
+      "sample_ids": [
+        "video10_128_person35",
+        "video10_128_person41"
+      ]
+    },
+    {
+      "sha256": "c192c29e6cec6cadb52f483cf8e91438a1b943347bf8f18fec535bb8b4ff779f",
+      "sample_ids": [
+        "video10_90_person36",
+        "video10_90_person33"
+      ]
+    },
+    {
+      "sha256": "9e60251d9e900765c23f6f6219d9644df554cfcb2fc373864eb66a278e2083cb",
+      "sample_ids": [
+        "video10_128_person36",
+        "video10_128_person33"
+      ]
+    },
+    {
+      "sha256": "8b3f944a74309630e944db950bd440fae3c58ad6c7dbd538a84da2cd89345b6c",
+      "sample_ids": [
+        "video10_129_person35",
+        "video10_129_person41"
+      ]
+    }
+  ],
+  "identical_csv_byte_group_count": 31,
+  "feature_columns": [
+    "gaze_0_x",
+    "gaze_0_y",
+    "gaze_0_z",
+    "gaze_1_x",
+    "gaze_1_y",
+    "gaze_1_z",
+    "gaze_angle_x",
+    "gaze_angle_y",
+    "pose_Tx",
+    "pose_Ty",
+    "pose_Tz",
+    "pose_Rx",
+    "pose_Ry",
+    "pose_Rz",
+    "AU01_r",
+    "AU02_r",
+    "AU04_r",
+    "AU05_r",
+    "AU06_r",
+    "AU07_r",
+    "AU09_r",
+    "AU10_r",
+    "AU12_r",
+    "AU14_r",
+    "AU15_r",
+    "AU17_r",
+    "AU20_r",
+    "AU23_r",
+    "AU25_r",
+    "AU26_r",
+    "AU45_r",
+    "AU01_c",
+    "AU02_c",
+    "AU04_c",
+    "AU05_c",
+    "AU06_c",
+    "AU07_c",
+    "AU09_c",
+    "AU10_c",
+    "AU12_c",
+    "AU14_c",
+    "AU15_c",
+    "AU17_c",
+    "AU20_c",
+    "AU23_c",
+    "AU25_c",
+    "AU26_c",
+    "AU28_c",
+    "AU45_c"
+  ],
+  "definitions": {
+    "usable_feature_row": "success == 1 and all 49 core feature values are finite; no confidence threshold applied",
+    "confidence_thresholds": "0.5 and 0.8 are fixed descriptive counts, not filters or tuned thresholds",
+    "timeline_checks": "duplicate/backward frame and timestamp checks are performed within each face_id",
+    "crc": "Every non-directory ZIP entry was read to EOF through zipfile; CRC verified by ZipExtFile",
+    "duplicates": "Matching SHA256 identifies identical CSV bytes, not identical original videos"
+  },
+  "limits": [
+    "未修改、筛除或补齐任何样本或帧",
+    "没有训练模型或拟合标准化参数",
+    "没有解析BERT/声学/9GB语音JSON",
+    "没有核实跨会话真实身份映射",
+    "CRC通过表明压缩包内部完整性，不代表与作者外部校验值比对或标注正确"
+  ],
+  "exception_review": {
+    "no_usable_samples_by_split": {
+      "train": 4,
+      "validation": 2
+    },
+    "no_usable_samples_by_label": {
+      "0": 5,
+      "2": 1
+    },
+    "identical_csv_member_count": 62,
+    "cross_split_identical_groups": 8,
+    "train_test_identical_groups": 1,
+    "conflicting_label_identical_groups": 7,
+    "review_script_sha256": "0c4ba8a3dd18a2c920820d1eceb548d3beefbb3feb1da550ad919823009cca61"
+  }
+}
