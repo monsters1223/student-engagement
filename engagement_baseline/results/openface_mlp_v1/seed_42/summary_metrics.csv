@@ -1,0 +1,5 @@
+﻿protocol,model,sample_count,accuracy,macro_f1,balanced_accuracy
+official_available_openface,majority,1221,0.6936936936936937,0.2047872340425532,0.25
+official_available_openface,mlp,1221,0.7321867321867321,0.49699001938535375,0.4530722517761401
+full_csv_overlap_filtered,majority,1219,0.6948318293683347,0.20498547918683446,0.25
+full_csv_overlap_filtered,mlp,1219,0.7325676784249385,0.4959691955700482,0.4521076146076146

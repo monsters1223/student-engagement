@@ -1,0 +1,25 @@
+{
+  "experiment_name": "openface_mlp_v1",
+  "seed": 42,
+  "selection_protocol": "full_csv_overlap_filtered",
+  "report_protocols": [
+    "official_available_openface",
+    "full_csv_overlap_filtered"
+  ],
+  "input_dim": 196,
+  "hidden_dim": 128,
+  "num_classes": 4,
+  "dropout": 0.2,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "loss": "cross_entropy",
+  "class_weights": null,
+  "batch_size": 64,
+  "max_epochs": 50,
+  "early_stopping_patience": 8,
+  "min_delta": 0.0,
+  "selection_metric": "macro_f1",
+  "num_threads": 4,
+  "device": "cpu"
+}

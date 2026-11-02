@@ -1,0 +1,17 @@
+﻿protocol,model,label_id,label_name,precision,recall,f1,support
+official_available_openface,majority,0,HD,0.0,0.0,0.0,35
+official_available_openface,majority,1,DE,0.0,0.0,0.0,221
+official_available_openface,majority,2,EG,0.6936936936936937,1.0,0.8191489361702128,847
+official_available_openface,majority,3,HE,0.0,0.0,0.0,118
+official_available_openface,mlp,0,HD,0.5384615384615384,0.2,0.2916666666666667,35
+official_available_openface,mlp,1,DE,0.5367647058823529,0.33031674208144796,0.40896358543417366,221
+official_available_openface,mlp,2,EG,0.7738693467336684,0.9090909090909091,0.8360477741585234,847
+official_available_openface,mlp,3,HE,0.5714285714285714,0.3728813559322034,0.4512820512820513,118
+full_csv_overlap_filtered,majority,0,HD,0.0,0.0,0.0,35
+full_csv_overlap_filtered,majority,1,DE,0.0,0.0,0.0,220
+full_csv_overlap_filtered,majority,2,EG,0.6948318293683347,1.0,0.8199419167473379,847
+full_csv_overlap_filtered,majority,3,HE,0.0,0.0,0.0,117
+full_csv_overlap_filtered,mlp,0,HD,0.5384615384615384,0.2,0.2916666666666667,35
+full_csv_overlap_filtered,mlp,1,DE,0.5367647058823529,0.33181818181818185,0.4101123595505618,220
+full_csv_overlap_filtered,mlp,2,EG,0.7746478873239436,0.9090909090909091,0.8365019011406845,847
+full_csv_overlap_filtered,mlp,3,HE,0.5657894736842105,0.36752136752136755,0.44559585492227977,117

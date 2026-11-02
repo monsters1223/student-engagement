@@ -1,0 +1,31 @@
+{
+  "policy_version": "openface_v1",
+  "feature_schema": "gaze8_pose6_au35",
+  "valid_frame_rule": "success_eq_1_and_49_features_finite",
+  "confidence_filter": null,
+  "sequence_dtype": "float32",
+  "timestamp_dtype": "float64",
+  "preserve_all_frames_and_original_timestamps": true,
+  "interpolation": "none",
+  "resampling": "none",
+  "statistics": [
+    "mean",
+    "std",
+    "min",
+    "max"
+  ],
+  "statistics_accumulator": "source_float64",
+  "statistics_storage_dtype": "float32",
+  "std_ddof": 0,
+  "no_valid_frame_policy": "keep_metadata_nan_statistics_ineligible_for_visual_protocols",
+  "normalization": "none_at_cache_stage_fit_training_only_later",
+  "primary_protocol": "official_available_openface",
+  "auxiliary_protocol": "full_csv_overlap_filtered",
+  "overlap_filter_priority": [
+    "train",
+    "validation",
+    "test"
+  ],
+  "within_split_duplicates": "keep",
+  "conflicting_labels": "record_only_do_not_choose_truth"
+}

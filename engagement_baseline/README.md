@@ -29,7 +29,11 @@
 
 `03_audit_cmose_csv_quality.py` 完整校验ZIP内所有文件CRC，并统计全部CSV的逐帧质量。运行说明见 [第二步操作说明](CMOSE_第二步_全面CSV检查说明.md)。输出位于 `data/cmose_audit/full_csv_quality`。
 
-数据检查结果与版本差异记录在 [复现记录](复现记录.md)。真实模型训练尚未开始。
+`04_prepare_cmose_openface.py` 根据 [固定预处理配置](configs/openface_preprocessing_v1.json) 生成保留全部帧及有效掩码的49维序列缓存，同时计算196维统计特征。运行说明见 [第三步操作说明](CMOSE_第三步_视觉缓存说明.md)。大缓存放在 `data/cmose_cache/openface_v1` 并由Git忽略；小型清单、配置与报告放在 `data/cmose_audit/openface_cache`。本步骤不拟合标准化，也不训练模型。
+
+`05_train_cmose_mlp.py` 运行多数类对照与196维统计特征MLP。标准化只拟合训练集合，模型只用去重叠验证集选择，选定后同一权重报告两套测试协议。配置为 [openface_mlp_v1.json](configs/openface_mlp_v1.json)，步骤见 [第四步操作说明](CMOSE_第四步_首个模型实验说明.md)，结果保存到 `results/openface_mlp_v1/seed_42`。
+
+数据检查、版本差异及实际实验结果记录在 [复现记录](复现记录.md)。该MLP是视觉起步对照，尚未实现原论文的完整CMOSE模型或多模态方法。
 
 ## 需要在另一台 Windows 电脑重建时
 

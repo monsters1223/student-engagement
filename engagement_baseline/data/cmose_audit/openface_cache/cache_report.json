@@ -1,0 +1,481 @@
+{
+  "status": "complete",
+  "generated_at_utc": "2026-10-28T13:06:27.282775+00:00",
+  "cache_dir": "D:\\CV论文\\engagement_baseline\\data\\cmose_cache\\openface_v1",
+  "git_head_at_start": "73785048bd2eceb53b69f8495d117405a9291f7f",
+  "input_fingerprints": {
+    "manifest_sha256": "1a828fc1bdfb7342ae3f64cb6f28bab0a86cd845b04245d33204f272b8a68e54",
+    "quality_csv_sha256": "00bd9c4a4191ffbef6a48b59ca7b850c49c28a41504e0328a2c9a3e77f248b9a",
+    "policy_sha256": "46b1da0b808406d956f303bc21538d7509087117a55416171e8e22ffcb058f3e",
+    "script_sha256": "0c06422038758f4cfec9b0845fd81e450dff59deb2a45d2415b4e3bc86e9fbca",
+    "source_zip_sha256": "78c29e2b010bf6c780f14e8a22ba8bee825c9859744c58ca063b706bce5c0a0a",
+    "source_label_json_sha256": "65ef301538bb2d5f8419d45ea6ccbbf971eab4ac0b501b38b7aae216e3c60ef0"
+  },
+  "policy": {
+    "policy_version": "openface_v1",
+    "feature_schema": "gaze8_pose6_au35",
+    "valid_frame_rule": "success_eq_1_and_49_features_finite",
+    "confidence_filter": null,
+    "sequence_dtype": "float32",
+    "timestamp_dtype": "float64",
+    "preserve_all_frames_and_original_timestamps": true,
+    "interpolation": "none",
+    "resampling": "none",
+    "statistics": [
+      "mean",
+      "std",
+      "min",
+      "max"
+    ],
+    "statistics_accumulator": "source_float64",
+    "statistics_storage_dtype": "float32",
+    "std_ddof": 0,
+    "no_valid_frame_policy": "keep_metadata_nan_statistics_ineligible_for_visual_protocols",
+    "normalization": "none_at_cache_stage_fit_training_only_later",
+    "primary_protocol": "official_available_openface",
+    "auxiliary_protocol": "full_csv_overlap_filtered",
+    "overlap_filter_priority": [
+      "train",
+      "validation",
+      "test"
+    ],
+    "within_split_duplicates": "keep",
+    "conflicting_labels": "record_only_do_not_choose_truth"
+  },
+  "sample_count": 12197,
+  "frame_count": 4139312,
+  "valid_frame_count": 3999662,
+  "no_valid_frame_sample_count": 6,
+  "feature_columns": [
+    "gaze_0_x",
+    "gaze_0_y",
+    "gaze_0_z",
+    "gaze_1_x",
+    "gaze_1_y",
+    "gaze_1_z",
+    "gaze_angle_x",
+    "gaze_angle_y",
+    "pose_Tx",
+    "pose_Ty",
+    "pose_Tz",
+    "pose_Rx",
+    "pose_Ry",
+    "pose_Rz",
+    "AU01_r",
+    "AU02_r",
+    "AU04_r",
+    "AU05_r",
+    "AU06_r",
+    "AU07_r",
+    "AU09_r",
+    "AU10_r",
+    "AU12_r",
+    "AU14_r",
+    "AU15_r",
+    "AU17_r",
+    "AU20_r",
+    "AU23_r",
+    "AU25_r",
+    "AU26_r",
+    "AU45_r",
+    "AU01_c",
+    "AU02_c",
+    "AU04_c",
+    "AU05_c",
+    "AU06_c",
+    "AU07_c",
+    "AU09_c",
+    "AU10_c",
+    "AU12_c",
+    "AU14_c",
+    "AU15_c",
+    "AU17_c",
+    "AU20_c",
+    "AU23_c",
+    "AU25_c",
+    "AU26_c",
+    "AU28_c",
+    "AU45_c"
+  ],
+  "statistics_columns": [
+    "mean__gaze_0_x",
+    "mean__gaze_0_y",
+    "mean__gaze_0_z",
+    "mean__gaze_1_x",
+    "mean__gaze_1_y",
+    "mean__gaze_1_z",
+    "mean__gaze_angle_x",
+    "mean__gaze_angle_y",
+    "mean__pose_Tx",
+    "mean__pose_Ty",
+    "mean__pose_Tz",
+    "mean__pose_Rx",
+    "mean__pose_Ry",
+    "mean__pose_Rz",
+    "mean__AU01_r",
+    "mean__AU02_r",
+    "mean__AU04_r",
+    "mean__AU05_r",
+    "mean__AU06_r",
+    "mean__AU07_r",
+    "mean__AU09_r",
+    "mean__AU10_r",
+    "mean__AU12_r",
+    "mean__AU14_r",
+    "mean__AU15_r",
+    "mean__AU17_r",
+    "mean__AU20_r",
+    "mean__AU23_r",
+    "mean__AU25_r",
+    "mean__AU26_r",
+    "mean__AU45_r",
+    "mean__AU01_c",
+    "mean__AU02_c",
+    "mean__AU04_c",
+    "mean__AU05_c",
+    "mean__AU06_c",
+    "mean__AU07_c",
+    "mean__AU09_c",
+    "mean__AU10_c",
+    "mean__AU12_c",
+    "mean__AU14_c",
+    "mean__AU15_c",
+    "mean__AU17_c",
+    "mean__AU20_c",
+    "mean__AU23_c",
+    "mean__AU25_c",
+    "mean__AU26_c",
+    "mean__AU28_c",
+    "mean__AU45_c",
+    "std__gaze_0_x",
+    "std__gaze_0_y",
+    "std__gaze_0_z",
+    "std__gaze_1_x",
+    "std__gaze_1_y",
+    "std__gaze_1_z",
+    "std__gaze_angle_x",
+    "std__gaze_angle_y",
+    "std__pose_Tx",
+    "std__pose_Ty",
+    "std__pose_Tz",
+    "std__pose_Rx",
+    "std__pose_Ry",
+    "std__pose_Rz",
+    "std__AU01_r",
+    "std__AU02_r",
+    "std__AU04_r",
+    "std__AU05_r",
+    "std__AU06_r",
+    "std__AU07_r",
+    "std__AU09_r",
+    "std__AU10_r",
+    "std__AU12_r",
+    "std__AU14_r",
+    "std__AU15_r",
+    "std__AU17_r",
+    "std__AU20_r",
+    "std__AU23_r",
+    "std__AU25_r",
+    "std__AU26_r",
+    "std__AU45_r",
+    "std__AU01_c",
+    "std__AU02_c",
+    "std__AU04_c",
+    "std__AU05_c",
+    "std__AU06_c",
+    "std__AU07_c",
+    "std__AU09_c",
+    "std__AU10_c",
+    "std__AU12_c",
+    "std__AU14_c",
+    "std__AU15_c",
+    "std__AU17_c",
+    "std__AU20_c",
+    "std__AU23_c",
+    "std__AU25_c",
+    "std__AU26_c",
+    "std__AU28_c",
+    "std__AU45_c",
+    "min__gaze_0_x",
+    "min__gaze_0_y",
+    "min__gaze_0_z",
+    "min__gaze_1_x",
+    "min__gaze_1_y",
+    "min__gaze_1_z",
+    "min__gaze_angle_x",
+    "min__gaze_angle_y",
+    "min__pose_Tx",
+    "min__pose_Ty",
+    "min__pose_Tz",
+    "min__pose_Rx",
+    "min__pose_Ry",
+    "min__pose_Rz",
+    "min__AU01_r",
+    "min__AU02_r",
+    "min__AU04_r",
+    "min__AU05_r",
+    "min__AU06_r",
+    "min__AU07_r",
+    "min__AU09_r",
+    "min__AU10_r",
+    "min__AU12_r",
+    "min__AU14_r",
+    "min__AU15_r",
+    "min__AU17_r",
+    "min__AU20_r",
+    "min__AU23_r",
+    "min__AU25_r",
+    "min__AU26_r",
+    "min__AU45_r",
+    "min__AU01_c",
+    "min__AU02_c",
+    "min__AU04_c",
+    "min__AU05_c",
+    "min__AU06_c",
+    "min__AU07_c",
+    "min__AU09_c",
+    "min__AU10_c",
+    "min__AU12_c",
+    "min__AU14_c",
+    "min__AU15_c",
+    "min__AU17_c",
+    "min__AU20_c",
+    "min__AU23_c",
+    "min__AU25_c",
+    "min__AU26_c",
+    "min__AU28_c",
+    "min__AU45_c",
+    "max__gaze_0_x",
+    "max__gaze_0_y",
+    "max__gaze_0_z",
+    "max__gaze_1_x",
+    "max__gaze_1_y",
+    "max__gaze_1_z",
+    "max__gaze_angle_x",
+    "max__gaze_angle_y",
+    "max__pose_Tx",
+    "max__pose_Ty",
+    "max__pose_Tz",
+    "max__pose_Rx",
+    "max__pose_Ry",
+    "max__pose_Rz",
+    "max__AU01_r",
+    "max__AU02_r",
+    "max__AU04_r",
+    "max__AU05_r",
+    "max__AU06_r",
+    "max__AU07_r",
+    "max__AU09_r",
+    "max__AU10_r",
+    "max__AU12_r",
+    "max__AU14_r",
+    "max__AU15_r",
+    "max__AU17_r",
+    "max__AU20_r",
+    "max__AU23_r",
+    "max__AU25_r",
+    "max__AU26_r",
+    "max__AU45_r",
+    "max__AU01_c",
+    "max__AU02_c",
+    "max__AU04_c",
+    "max__AU05_c",
+    "max__AU06_c",
+    "max__AU07_c",
+    "max__AU09_c",
+    "max__AU10_c",
+    "max__AU12_c",
+    "max__AU14_c",
+    "max__AU15_c",
+    "max__AU17_c",
+    "max__AU20_c",
+    "max__AU23_c",
+    "max__AU25_c",
+    "max__AU26_c",
+    "max__AU28_c",
+    "max__AU45_c"
+  ],
+  "split_codes": {
+    "train": 0,
+    "validation": 1,
+    "test": 2
+  },
+  "protocol_counts": {
+    "official_available_openface": {
+      "train": 8779,
+      "validation": 2191,
+      "test": 1221
+    },
+    "full_csv_overlap_filtered": {
+      "train": 8779,
+      "validation": 2185,
+      "test": 1219
+    }
+  },
+  "files": {
+    "cached_manifest.csv": {
+      "bytes": 3782927,
+      "sha256": "70693abd177eb3590bbde9367aa2c556698e442e7f908fa5e055ad429fad4bf3"
+    },
+    "confidence.npy": {
+      "bytes": 16557376,
+      "sha256": "fd93c52815c6644d3222da63392e6006f93c7d311876ee4767c2e6f43486795b",
+      "shape": [
+        4139312
+      ],
+      "dtype": "float32"
+    },
+    "face_ids.npy": {
+      "bytes": 16557376,
+      "sha256": "55fa11d4498d4c1515c8bff2f16e7df10e249771668adae4692e627e96b9c8a9",
+      "shape": [
+        4139312
+      ],
+      "dtype": "int32"
+    },
+    "features.npy": {
+      "bytes": 811305280,
+      "sha256": "b2ca6379b23333d62397f91aeb259f288615258199f1d567aa1a908f75cd35dc",
+      "shape": [
+        4139312,
+        49
+      ],
+      "dtype": "float32"
+    },
+    "frame_numbers.npy": {
+      "bytes": 16557376,
+      "sha256": "dd2fa322841e86f349aa0239a7f1d0f100d27591625c283c05b6acf26896b11e",
+      "shape": [
+        4139312
+      ],
+      "dtype": "int32"
+    },
+    "indices_full_csv_overlap_filtered.npy": {
+      "bytes": 97592,
+      "sha256": "78906755e02db9340b130ea574c1ac81bab988333dcadf19167bce26782dfa19",
+      "shape": [
+        12183
+      ],
+      "dtype": "int64"
+    },
+    "indices_official_available_openface.npy": {
+      "bytes": 97656,
+      "sha256": "9d3c07999853e0634360160b9611858c6870e8e23d3b54f45071af2f5ec7d59b",
+      "shape": [
+        12191
+      ],
+      "dtype": "int64"
+    },
+    "labels.npy": {
+      "bytes": 97704,
+      "sha256": "4705a2e5c8f1690dc04de33c2065e5812b7bc2fa9c7ba697510b69e0420a838c",
+      "shape": [
+        12197
+      ],
+      "dtype": "int64"
+    },
+    "offsets.npy": {
+      "bytes": 97712,
+      "sha256": "7afdc8b26d46085a066126c0f92d67a2b13f830760fd463540d4c5c0ee3511ce",
+      "shape": [
+        12198
+      ],
+      "dtype": "int64"
+    },
+    "preprocessing_policy.json": {
+      "bytes": 974,
+      "sha256": "381cbb738f25e8de592b6c8161c178607655ca90625c482f239fe6d55980544d"
+    },
+    "protocols.csv": {
+      "bytes": 476308,
+      "sha256": "334f3842075c0a5a62bc07bbb446a44a1a77f2b3bf841294eab564d2daa3fb83"
+    },
+    "split_codes.npy": {
+      "bytes": 12325,
+      "sha256": "c7d351903720ee2afe43a7a632870ea1365c88e5b1b6b8dfc734395ae651f10a",
+      "shape": [
+        12197
+      ],
+      "dtype": "int8"
+    },
+    "statistics_columns.txt": {
+      "bytes": 2717,
+      "sha256": "f95841e291cdddd9727f91001ce78fa334d301c1dcb379e8e5a75c6047dca648"
+    },
+    "stats196.npy": {
+      "bytes": 9562576,
+      "sha256": "9d8201f75879d32e7ad0503dddcaa590b36ccf6cce5cff7a4993799dbf7c1b93",
+      "shape": [
+        12197,
+        196
+      ],
+      "dtype": "float32"
+    },
+    "success.npy": {
+      "bytes": 4139440,
+      "sha256": "d83ea52ef7039aa0efe836debcc212e31bfe18540d849501b3fda82e6136654b",
+      "shape": [
+        4139312
+      ],
+      "dtype": "uint8"
+    },
+    "timestamps.npy": {
+      "bytes": 33114624,
+      "sha256": "583ddff8aeea19fab89c0975c423607423c4a6aebb3cf325c39634632713e81f",
+      "shape": [
+        4139312
+      ],
+      "dtype": "float64"
+    },
+    "valid_mask.npy": {
+      "bytes": 4139440,
+      "sha256": "8a9d3a97b645f561bc8f43222cdee954a1a2dc8b53805401e3eb9fbb09575a8b",
+      "shape": [
+        4139312
+      ],
+      "dtype": "bool"
+    }
+  },
+  "cache_bytes": 916599403,
+  "input_overlap": {
+    "official_available_openface": {
+      "source_csv": {
+        "cross_split_groups": 8,
+        "train_test_groups": 1
+      },
+      "statistics196": {
+        "cross_split_groups": 8,
+        "train_test_groups": 1
+      }
+    },
+    "full_csv_overlap_filtered": {
+      "source_csv": {
+        "cross_split_groups": 0,
+        "train_test_groups": 0
+      },
+      "statistics196": {
+        "cross_split_groups": 0,
+        "train_test_groups": 0
+      }
+    }
+  },
+  "elapsed_seconds": 130.0,
+  "limits": [
+    "未拟合标准化或训练模型",
+    "未解析其他模态",
+    "辅助协议不是跨学生评估或完全去重",
+    "没有选择冲突标签真值"
+  ],
+  "validation": {
+    "all_file_hashes_checked": true,
+    "all_offsets_labels_masks_checked": true,
+    "source_csv_samples_rechecked": [
+      "video5_146_person5",
+      "video7_277_person10",
+      "video15_171_person5",
+      "video1_3_person3"
+    ],
+    "invalid_statistics_rows": 6
+  },
+  "last_action_reused_existing_cache": true
+}
