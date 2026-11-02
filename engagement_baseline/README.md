@@ -35,6 +35,8 @@
 
 数据检查、版本差异及实际实验结果记录在 [复现记录](复现记录.md)。该MLP是视觉起步对照，尚未实现原论文的完整CMOSE模型或多模态方法。
 
+`CMOSE_论文实现清单.md` 对照正文和公开代码记录实现、缺失参数及MoCoRank差异。`06_prepare_cmose_visual.py` 生成分块min/max/variance与I3D联合缓存；`cmose_visual.py` 实现TCN、I3D引导注意力、拼接、CE头和归一化评分头；`07_check_cmose_visual_backbone.py` 仅使用训练集做真实批次更新检查。详见 [视觉主干操作说明](CMOSE_第五步_视觉主干复现说明.md)。本阶段已检查通过，尚未实现MoCoRank或完成该主干的正式训练。
+
 ## 需要在另一台 Windows 电脑重建时
 
 以下命令供重建使用，当前电脑安装完成后无需再次执行。请在 Conda 终端中运行：

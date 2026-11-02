@@ -1,0 +1,7 @@
+{
+  "all_12197_sample_ids_offsets_counts_labels_protocols_checked": true,
+  "empty_chunks_zero_and_masked": true,
+  "valid_counts_match_repeated_original_timeline": true,
+  "joint_available": 11896,
+  "missing_i3d": 295
+}

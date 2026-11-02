@@ -1,0 +1,154 @@
+{
+  "status": "complete",
+  "stage": "training_only_backbone_smoke",
+  "fingerprints": {
+    "metadata.json": "105f32ab4939ab82482112a8ba7e7a1d022d4f3375029dac98ef896dbf347b80",
+    "cmose_visual_v1.json": "d43160ddd526e2e65afe57c2316641bbcc02e2f133d8dfa45f9168c9349d5b95",
+    "07_check_cmose_visual_backbone.py": "ccf41981ab16ac4fdfbe6008ce43a256ce5fc1db417e80a9f60fcb7b889b0a0c",
+    "cmose_visual.py": "864dcc3897c8cfbff86c6b98143a07868d41e7fa9f2695084be849debcebd67f",
+    "06_prepare_cmose_visual.py": "2c355ccd7522f3394f271fb0049a12a2f003f8620b508c423237f709db315cd3",
+    "04_prepare_cmose_openface.py": "0c06422038758f4cfec9b0845fd81e450dff59deb2a45d2415b4e3bc86e9fbca"
+  },
+  "git_head_before_new_stage_commit": "97a1efdb4693c198e6de3bd49caadfd1082cf4ba",
+  "seed": 42,
+  "train_normalization_count": 8567,
+  "sample_ids": [
+    "video1_119_person2",
+    "video7_153_person10",
+    "video5_96_person5",
+    "video7_180_person10",
+    "video7_87_person2",
+    "video10_44_person7",
+    "video10_118_person9",
+    "video10_138_person36",
+    "video7_201_person2",
+    "video5_36_person5",
+    "video18_122_person1",
+    "video6_210_person9",
+    "video6_70_person9",
+    "video15_31_person4",
+    "video6_231_person8",
+    "video10_70_person1",
+    "video7_41_person0",
+    "video14_8_person3",
+    "video18_141_person4",
+    "video7_0_person5",
+    "video10_128_person33",
+    "video15_175_person3",
+    "video5_41_person3",
+    "video7_160_person4",
+    "video7_243_person5",
+    "video18_111_person8",
+    "video6_175_person3",
+    "video7_22_person6",
+    "video7_180_person5",
+    "video7_242_person7",
+    "video10_35_person26",
+    "video7_63_person2"
+  ],
+  "source_splits": [
+    "train"
+  ],
+  "steps": 3,
+  "ce_losses": [
+    1.3954100608825684,
+    1.2733778953552246,
+    1.154537558555603
+  ],
+  "ce_gradient_norms": {
+    "tcn": 0.6187498476260244,
+    "attention_query": 0.4702675305615085,
+    "i3d_projection": 0.629986317187699,
+    "head": 0.5185510606962196
+  },
+  "score_gradient_norms": {
+    "tcn": 0.16251734027887826,
+    "attention_query": 0.08264414619924304,
+    "i3d_projection": 0.22817082569951844,
+    "head": 0.040591378925710096
+  },
+  "updated_parameter_tensors": 30,
+  "shapes": {
+    "chunks": [
+      32,
+      147,
+      20
+    ],
+    "i3d": [
+      32,
+      1024
+    ],
+    "ce_logits": [
+      32,
+      4
+    ],
+    "embedding": [
+      32,
+      128
+    ],
+    "attention": [
+      32,
+      20
+    ],
+    "score": [
+      32
+    ]
+  },
+  "score_min": -0.17701244354248047,
+  "score_max": 0.05946939066052437,
+  "score_predicted_label_ids_for_shape_check_only": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "validation_inference_count": 0,
+  "test_inference_count": 0,
+  "mocorank_implemented": false,
+  "artifacts": {
+    "config_snapshot.json": {
+      "sha256": "b7c7815df074a537befbda39796b0ddf02f2274a83d8d63ae304f52f87c98460",
+      "bytes": 841
+    },
+    "scaler.json": {
+      "sha256": "968c3cadfdf5b2f64b84f16f921beecfb6723a6b35205c2432c1277439b87334",
+      "bytes": 61041
+    },
+    "smoke_ce_model.pt": {
+      "sha256": "20e2f8180df0814fa18df87c546165c60132e274abfbf657590d56dfc8e704fc",
+      "bytes": 972220
+    },
+    "summary.md": {
+      "sha256": "0b9d28448b405c35dfdafdbb1044dd48f3dc0b5821ce358bc6a1df9500856051",
+      "bytes": 354
+    }
+  }
+}

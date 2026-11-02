@@ -1,0 +1,35 @@
+{
+  "version": "cmose_visual_v1",
+  "chunks": 20,
+  "chunk_order": [
+    "min",
+    "max",
+    "variance"
+  ],
+  "variance_ddof": 0,
+  "short_sequence": "repeat_if_below_250_until_above_250",
+  "invalid_frames": "exclude_within_original_timeline_chunks",
+  "empty_chunks": "zero_statistics_and_mask_attention",
+  "missing_i3d": "exclude_from_joint_visual_protocols",
+  "model": {
+    "hidden_dim": 64,
+    "levels": 3,
+    "kernel_size": 3,
+    "dropout": 0.2
+  },
+  "smoke": {
+    "seed": 42,
+    "samples_per_class": 8,
+    "steps": 3,
+    "num_threads": 4,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.001
+  },
+  "unpublished_parameters": [
+    "chunks",
+    "model",
+    "normalization",
+    "invalid_frame_handling"
+  ],
+  "stage": "backbone_reconstruction_and_training_only_smoke_not_mocorank"
+}

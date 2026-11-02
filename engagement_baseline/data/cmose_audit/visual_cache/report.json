@@ -1,0 +1,110 @@
+{
+  "status": "complete",
+  "fingerprints": {
+    "cache_metadata.json": "cb8cfeaedd17386a911780888cba733f3301d86d3386cf9f4c3c803061e2ab31",
+    "final_data_1.json": "65ef301538bb2d5f8419d45ea6ccbbf971eab4ac0b501b38b7aae216e3c60ef0",
+    "cmose_visual_v1.json": "d43160ddd526e2e65afe57c2316641bbcc02e2f133d8dfa45f9168c9349d5b95",
+    "06_prepare_cmose_visual.py": "2c355ccd7522f3394f271fb0049a12a2f003f8620b508c423237f709db315cd3",
+    "cmose_visual.py": "864dcc3897c8cfbff86c6b98143a07868d41e7fa9f2695084be849debcebd67f",
+    "02_inspect_cmose.py": "111e55b4051e402d0b5d8d463b724c0cf24ceabd489707701a76d3c473dd53b5",
+    "04_prepare_cmose_openface.py": "0c06422038758f4cfec9b0845fd81e450dff59deb2a45d2415b4e3bc86e9fbca"
+  },
+  "config": {
+    "version": "cmose_visual_v1",
+    "chunks": 20,
+    "chunk_order": [
+      "min",
+      "max",
+      "variance"
+    ],
+    "variance_ddof": 0,
+    "short_sequence": "repeat_if_below_250_until_above_250",
+    "invalid_frames": "exclude_within_original_timeline_chunks",
+    "empty_chunks": "zero_statistics_and_mask_attention",
+    "missing_i3d": "exclude_from_joint_visual_protocols",
+    "model": {
+      "hidden_dim": 64,
+      "levels": 3,
+      "kernel_size": 3,
+      "dropout": 0.2
+    },
+    "smoke": {
+      "seed": 42,
+      "samples_per_class": 8,
+      "steps": 3,
+      "num_threads": 4,
+      "learning_rate": 0.0005,
+      "weight_decay": 0.001
+    },
+    "unpublished_parameters": [
+      "chunks",
+      "model",
+      "normalization",
+      "invalid_frame_handling"
+    ],
+    "stage": "backbone_reconstruction_and_training_only_smoke_not_mocorank"
+  },
+  "sample_count": 12197,
+  "missing_i3d_count": 295,
+  "joint_available_count": 11896,
+  "protocol_counts": {
+    "official_available_joint_visual": {
+      "validation": 2138,
+      "train": 8567,
+      "test": 1191
+    },
+    "full_csv_overlap_filtered_joint_visual": {
+      "validation": 2132,
+      "train": 8567,
+      "test": 1189
+    }
+  },
+  "files": {
+    "chunk_valid_counts.npy": {
+      "bytes": 975888,
+      "sha256": "0dfdaaae6c8c38f7f396f5d99a9a72dbf2535f4f597bc65bbcfb6308aba617cf"
+    },
+    "chunks.npy": {
+      "bytes": 143436848,
+      "sha256": "84b77bbcb26e414659e9cbdbd9d18da299c00f5408f15f6e736f5c5539288069"
+    },
+    "i3d.npy": {
+      "bytes": 49959040,
+      "sha256": "7521fe4cb6cea85e2ac2651693e2b44d0a6c64a27e3f47661905ce99d38fa1b5"
+    },
+    "i3d_available.npy": {
+      "bytes": 12325,
+      "sha256": "2a7671bb050bf81f2b93bbe7bd10888d88a7067f50910b3289c5b199dc4518e7"
+    },
+    "indices_full_csv_overlap_filtered_joint_visual.npy": {
+      "bytes": 95232,
+      "sha256": "d6d8029f2aac90dbaaa83bade902fa02fcf06a1488b8db34102059e43cb49fbd"
+    },
+    "indices_official_available_joint_visual.npy": {
+      "bytes": 95296,
+      "sha256": "133e326b400202f55576fefb0c183af5d301a1f53df865772c450c152db5c438"
+    },
+    "joint_available.npy": {
+      "bytes": 12325,
+      "sha256": "d1c2dd86595e819e3f4716e63dd6ad1a5e8228ffde3d4e367ca6df6c319c2154"
+    },
+    "labels.npy": {
+      "bytes": 97704,
+      "sha256": "4705a2e5c8f1690dc04de33c2065e5812b7bc2fa9c7ba697510b69e0420a838c"
+    },
+    "manifest.csv": {
+      "bytes": 3932680,
+      "sha256": "23841bbe463de90d0f6309a653b72e3658f9c700a202d9100bed378a69dc7e55"
+    },
+    "split_codes.npy": {
+      "bytes": 12325,
+      "sha256": "c7d351903720ee2afe43a7a632870ea1365c88e5b1b6b8dfc734395ae651f10a"
+    }
+  },
+  "limits": [
+    "本地选择T/TCN参数",
+    "分块统计来源为04 float32缓存",
+    "联合可用协议不同于05视觉协议",
+    "无MoCoRank和正式测试成绩"
+  ]
+}
