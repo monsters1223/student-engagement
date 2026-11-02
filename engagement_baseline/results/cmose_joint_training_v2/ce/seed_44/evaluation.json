@@ -1,0 +1,174 @@
+{
+  "status": "complete",
+  "method": "ce",
+  "seed": 44,
+  "fingerprints": {
+    "visual_metadata": "105f32ab4939ab82482112a8ba7e7a1d022d4f3375029dac98ef896dbf347b80",
+    "openface_metadata": "cb8cfeaedd17386a911780888cba733f3301d86d3386cf9f4c3c803061e2ab31",
+    "stats196": "9d8201f75879d32e7ad0503dddcaa590b36ccf6cce5cff7a4993799dbf7c1b93",
+    "config": "d73c3e51a21560008cc2efa22dd262a01893094c1e9ecdb902744a7d61b0e19a",
+    "cmose_visual.py": "864dcc3897c8cfbff86c6b98143a07868d41e7fa9f2695084be849debcebd67f",
+    "cmose_mocorank.py": "99da8d828653dfd77e3133a1eb36d541d5acd1bae7ca427db85ca2786551bcd6",
+    "cmose_joint_training.py": "6c7e09690b5317a93dd133e9b68466b1df19d42aac9210ee514fd0df45be6a4d",
+    "cmose_training_io.py": "ee28519114feec2048b257f895df78dc334c0ed0b31de226b8324c134a5b8d2c",
+    "05_train_cmose_mlp.py": "4cac419ff92eed84e73bde811ff073a1931c42ada2c5d586047baeb33edbc436",
+    "06_prepare_cmose_visual.py": "2c355ccd7522f3394f271fb0049a12a2f003f8620b508c423237f709db315cd3",
+    "09_train_cmose_joint.py": "8e40b537f1dac79e5f6184650ef868e9e28071fea2a615131bf943b2ed658c3b",
+    "runtime": {
+      "python": "3.11.17",
+      "torch": "2.5.1+cpu",
+      "numpy": "1.26.4"
+    },
+    "method": "ce",
+    "seed": 44,
+    "selected_checkpoint": "a3d3d14ab9f8a832ca040dabcbe189e5d3eeccf4d7dbd2a42ba667b078760ae4"
+  },
+  "best_epoch": 9,
+  "epochs_run": 39,
+  "metrics": {
+    "official_available_joint_visual": {
+      "sample_count": 1191,
+      "accuracy": 0.7506297229219143,
+      "macro_f1": 0.5984073341710544,
+      "balanced_accuracy": 0.564631823882326,
+      "per_class": [
+        {
+          "label_id": 0,
+          "label_name": "HD",
+          "precision": 0.6190476190476191,
+          "recall": 0.37142857142857144,
+          "f1": 0.4642857142857143,
+          "support": 35
+        },
+        {
+          "label_id": 1,
+          "label_name": "DE",
+          "precision": 0.5526315789473685,
+          "recall": 0.4861111111111111,
+          "f1": 0.5172413793103449,
+          "support": 216
+        },
+        {
+          "label_id": 2,
+          "label_name": "EG",
+          "precision": 0.8113636363636364,
+          "recall": 0.866504854368932,
+          "f1": 0.8380281690140845,
+          "support": 824
+        },
+        {
+          "label_id": 3,
+          "label_name": "HE",
+          "precision": 0.62,
+          "recall": 0.5344827586206896,
+          "f1": 0.5740740740740741,
+          "support": 116
+        }
+      ],
+      "confusion_matrix": [
+        [
+          13,
+          10,
+          9,
+          3
+        ],
+        [
+          2,
+          105,
+          105,
+          4
+        ],
+        [
+          6,
+          73,
+          714,
+          31
+        ],
+        [
+          0,
+          2,
+          52,
+          62
+        ]
+      ]
+    },
+    "full_csv_overlap_filtered_joint_visual": {
+      "sample_count": 1189,
+      "accuracy": 0.7510513036164844,
+      "macro_f1": 0.5978544872789362,
+      "balanced_accuracy": 0.5641850753573637,
+      "per_class": [
+        {
+          "label_id": 0,
+          "label_name": "HD",
+          "precision": 0.6190476190476191,
+          "recall": 0.37142857142857144,
+          "f1": 0.4642857142857143,
+          "support": 35
+        },
+        {
+          "label_id": 1,
+          "label_name": "DE",
+          "precision": 0.5526315789473685,
+          "recall": 0.4883720930232558,
+          "f1": 0.5185185185185185,
+          "support": 215
+        },
+        {
+          "label_id": 2,
+          "label_name": "EG",
+          "precision": 0.8122866894197952,
+          "recall": 0.866504854368932,
+          "f1": 0.8385202583675866,
+          "support": 824
+        },
+        {
+          "label_id": 3,
+          "label_name": "HE",
+          "precision": 0.6161616161616161,
+          "recall": 0.5304347826086957,
+          "f1": 0.5700934579439252,
+          "support": 115
+        }
+      ],
+      "confusion_matrix": [
+        [
+          13,
+          10,
+          9,
+          3
+        ],
+        [
+          2,
+          105,
+          104,
+          4
+        ],
+        [
+          6,
+          73,
+          714,
+          31
+        ],
+        [
+          0,
+          2,
+          52,
+          61
+        ]
+      ]
+    }
+  },
+  "test_model_inference_pass_count": 1,
+  "test_used_for_selection": false,
+  "artifacts": {
+    "predictions_test.csv": {
+      "bytes": 135731,
+      "sha256": "c5e31479aac1b36f0a4cedf73bf80e64312b65ee74e6a679e71ec9f6cec96f6a"
+    },
+    "per_class_test.csv": {
+      "bytes": 865,
+      "sha256": "9f765bc3fee2289a493e62012799ace2137f29e826f7357c3733bac87aa64ae4"
+    }
+  }
+}

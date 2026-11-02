@@ -1,0 +1,238 @@
+{
+  "status": "complete",
+  "fingerprints": {
+    "visual_metadata": "105f32ab4939ab82482112a8ba7e7a1d022d4f3375029dac98ef896dbf347b80",
+    "openface_metadata": "cb8cfeaedd17386a911780888cba733f3301d86d3386cf9f4c3c803061e2ab31",
+    "stats196": "9d8201f75879d32e7ad0503dddcaa590b36ccf6cce5cff7a4993799dbf7c1b93",
+    "config": "d73c3e51a21560008cc2efa22dd262a01893094c1e9ecdb902744a7d61b0e19a",
+    "cmose_visual.py": "864dcc3897c8cfbff86c6b98143a07868d41e7fa9f2695084be849debcebd67f",
+    "cmose_mocorank.py": "99da8d828653dfd77e3133a1eb36d541d5acd1bae7ca427db85ca2786551bcd6",
+    "cmose_joint_training.py": "6c7e09690b5317a93dd133e9b68466b1df19d42aac9210ee514fd0df45be6a4d",
+    "cmose_training_io.py": "ee28519114feec2048b257f895df78dc334c0ed0b31de226b8324c134a5b8d2c",
+    "05_train_cmose_mlp.py": "4cac419ff92eed84e73bde811ff073a1931c42ada2c5d586047baeb33edbc436",
+    "06_prepare_cmose_visual.py": "2c355ccd7522f3394f271fb0049a12a2f003f8620b508c423237f709db315cd3",
+    "09_train_cmose_joint.py": "8e40b537f1dac79e5f6184650ef868e9e28071fea2a615131bf943b2ed658c3b",
+    "runtime": {
+      "python": "3.11.17",
+      "torch": "2.5.1+cpu",
+      "numpy": "1.26.4"
+    }
+  },
+  "config": {
+    "experiment_name": "cmose_joint_training_v2",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "methods": [
+      "mlp",
+      "ce",
+      "mocorank"
+    ],
+    "selection_protocol": "full_csv_overlap_filtered_joint_visual",
+    "report_protocols": [
+      "official_available_joint_visual",
+      "full_csv_overlap_filtered_joint_visual"
+    ],
+    "model": {
+      "hidden_dim": 64,
+      "levels": 3,
+      "kernel_size": 3,
+      "dropout": 0.2
+    },
+    "mlp": {
+      "input_dim": 196,
+      "hidden_dim": 128,
+      "dropout": 0.2
+    },
+    "optimizer": "AdamW",
+    "learning_rate": 0.0005,
+    "min_learning_rate": 5e-07,
+    "weight_decay": 0.001,
+    "batch_size": 256,
+    "max_epochs": 1200,
+    "early_stopping_patience": 30,
+    "selection_metric": "macro_f1",
+    "num_threads": 4,
+    "device": "cpu",
+    "sampling": "shuffle_without_class_sampler",
+    "mocorank": {
+      "momentum": 0.999,
+      "pool_size": 2048,
+      "reduction": "pair_mean",
+      "detach_margin": true,
+      "initialization": "balanced_training_samples_with_replacement",
+      "update_order": "ema_forward_old_pool_loss_backward_step_enqueue_pre_step_keys"
+    },
+    "limitations": [
+      "本地重建视觉主干参数",
+      "增加验证MacroF1早停及每轮验证",
+      "CE为普通线性四类头且无类别重采样",
+      "MLP同样本但仅OpenFace统计输入",
+      "非原论文全部设置精确复现"
+    ]
+  },
+  "protocol_counts": {
+    "official_available_joint_visual": {
+      "train": 8567,
+      "validation": 2138,
+      "test": 1191
+    },
+    "full_csv_overlap_filtered_joint_visual": {
+      "train": 8567,
+      "validation": 2132,
+      "test": 1189
+    }
+  },
+  "rows": [
+    {
+      "protocol": "official_available_joint_visual",
+      "method": "mlp",
+      "seed_count": 3,
+      "test_sample_count": 1191,
+      "accuracy_mean": 0.7246011754827876,
+      "accuracy_std": 0.0014542827939285098,
+      "balanced_accuracy_mean": 0.4337730695447468,
+      "balanced_accuracy_std": 0.007513124464661919,
+      "macro_f1_mean": 0.4710355043480415,
+      "macro_f1_std": 0.009048425300455189
+    },
+    {
+      "protocol": "official_available_joint_visual",
+      "method": "ce",
+      "seed_count": 3,
+      "test_sample_count": 1191,
+      "accuracy_mean": 0.7469913238175203,
+      "accuracy_std": 0.00491978612685328,
+      "balanced_accuracy_mean": 0.5641252710894771,
+      "balanced_accuracy_std": 0.0054212088845981355,
+      "macro_f1_mean": 0.5939372548541643,
+      "macro_f1_std": 0.003874277497786054
+    },
+    {
+      "protocol": "official_available_joint_visual",
+      "method": "mocorank",
+      "seed_count": 3,
+      "test_sample_count": 1191,
+      "accuracy_mean": 0.60565351245452,
+      "accuracy_std": 0.2169309229848692,
+      "balanced_accuracy_mean": 0.4706759124932319,
+      "balanced_accuracy_std": 0.05368205402165942,
+      "macro_f1_mean": 0.4689898755089064,
+      "macro_f1_std": 0.11556117823952057
+    },
+    {
+      "protocol": "full_csv_overlap_filtered_joint_visual",
+      "method": "mlp",
+      "seed_count": 3,
+      "test_sample_count": 1189,
+      "accuracy_mean": 0.7249789739276703,
+      "accuracy_std": 0.0014567290223455403,
+      "balanced_accuracy_mean": 0.432702553446207,
+      "balanced_accuracy_std": 0.007567274927776405,
+      "macro_f1_mean": 0.4697874970702817,
+      "macro_f1_std": 0.009213015818577147
+    },
+    {
+      "protocol": "full_csv_overlap_filtered_joint_visual",
+      "method": "ce",
+      "seed_count": 3,
+      "test_sample_count": 1189,
+      "accuracy_mean": 0.7474067844126716,
+      "accuracy_std": 0.004928061629169292,
+      "balanced_accuracy_mean": 0.5636383832887607,
+      "balanced_accuracy_std": 0.005505366167150231,
+      "macro_f1_mean": 0.5933245574989426,
+      "macro_f1_std": 0.003931576399822296
+    },
+    {
+      "protocol": "full_csv_overlap_filtered_joint_visual",
+      "method": "mocorank",
+      "seed_count": 3,
+      "test_sample_count": 1189,
+      "accuracy_mean": 0.6055508830950378,
+      "accuracy_std": 0.21778139484056855,
+      "balanced_accuracy_mean": 0.4694132013638699,
+      "balanced_accuracy_std": 0.05437599473124273,
+      "macro_f1_mean": 0.46710651877861925,
+      "macro_f1_std": 0.11643642498371212
+    }
+  ],
+  "runs": [
+    {
+      "method": "mlp",
+      "seed": 42,
+      "best_epoch": 134,
+      "epochs_run": 164
+    },
+    {
+      "method": "mlp",
+      "seed": 43,
+      "best_epoch": 97,
+      "epochs_run": 127
+    },
+    {
+      "method": "mlp",
+      "seed": 44,
+      "best_epoch": 37,
+      "epochs_run": 67
+    },
+    {
+      "method": "ce",
+      "seed": 42,
+      "best_epoch": 13,
+      "epochs_run": 43
+    },
+    {
+      "method": "ce",
+      "seed": 43,
+      "best_epoch": 15,
+      "epochs_run": 45
+    },
+    {
+      "method": "ce",
+      "seed": 44,
+      "best_epoch": 9,
+      "epochs_run": 39
+    },
+    {
+      "method": "mocorank",
+      "seed": 42,
+      "best_epoch": 25,
+      "epochs_run": 55
+    },
+    {
+      "method": "mocorank",
+      "seed": 43,
+      "best_epoch": 22,
+      "epochs_run": 52
+    },
+    {
+      "method": "mocorank",
+      "seed": 44,
+      "best_epoch": 12,
+      "epochs_run": 42
+    }
+  ],
+  "all_models_selected_before_testing": true,
+  "test_used_for_selection": false,
+  "artifacts": {
+    "comparison.csv": {
+      "bytes": 1154,
+      "sha256": "670aba1534329a03d20eacecf36d723b7bf245dcb816f3b51e317d89349c6741"
+    },
+    "summary.md": {
+      "bytes": 1600,
+      "sha256": "9bf1a949146805e0bda8057abb1599b0b984e99d49bef1c770b4e3ae880e1cce"
+    },
+    "plan.json": {
+      "bytes": 3456,
+      "sha256": "8bb6bc462863db572705d24ae543c84c2233776665b20f68fefa8b95f78f5aa4"
+    },
+    "preprocessing.json": {
+      "bytes": 73245,
+      "sha256": "5f94826de3fa53b059d372bea7a821191608dad3e6fbc63931f2bdbae57b542b"
+    }
+  }
+}

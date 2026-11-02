@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "run_count": 9,
+  "all_prediction_metrics_recomputed": true,
+  "all_confusion_matrices_recomputed": true,
+  "all_first_best_epochs_checked": true,
+  "all_training_completed_before_test_files": true,
+  "all_mocorank_pool_ids_training_only": true,
+  "all_predeclared_seeds_included": true,
+  "standard_deviation_ddof": 1,
+  "runs": [
+    {
+      "method": "mlp",
+      "seed": 42,
+      "best_epoch": 134,
+      "epochs_run": 164,
+      "verified": true
+    },
+    {
+      "method": "mlp",
+      "seed": 43,
+      "best_epoch": 97,
+      "epochs_run": 127,
+      "verified": true
+    },
+    {
+      "method": "mlp",
+      "seed": 44,
+      "best_epoch": 37,
+      "epochs_run": 67,
+      "verified": true
+    },
+    {
+      "method": "ce",
+      "seed": 42,
+      "best_epoch": 13,
+      "epochs_run": 43,
+      "verified": true
+    },
+    {
+      "method": "ce",
+      "seed": 43,
+      "best_epoch": 15,
+      "epochs_run": 45,
+      "verified": true
+    },
+    {
+      "method": "ce",
+      "seed": 44,
+      "best_epoch": 9,
+      "epochs_run": 39,
+      "verified": true
+    },
+    {
+      "method": "mocorank",
+      "seed": 42,
+      "best_epoch": 25,
+      "epochs_run": 55,
+      "verified": true
+    },
+    {
+      "method": "mocorank",
+      "seed": 43,
+      "best_epoch": 22,
+      "epochs_run": 52,
+      "verified": true
+    },
+    {
+      "method": "mocorank",
+      "seed": 44,
+      "best_epoch": 12,
+      "epochs_run": 42,
+      "verified": true
+    }
+  ],
+  "results_sha256": "cf5ed433f37301f2ecb00e41a6ee7bbde438a7712142e99614e7694af947ffa7",
+  "audit_script_sha256": "d5a730b28b7000107882aa90f81371f2436442adc8060ce4b05eb0029e5e43e5"
+}

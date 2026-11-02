@@ -1,0 +1,174 @@
+{
+  "status": "complete",
+  "method": "mlp",
+  "seed": 43,
+  "fingerprints": {
+    "visual_metadata": "105f32ab4939ab82482112a8ba7e7a1d022d4f3375029dac98ef896dbf347b80",
+    "openface_metadata": "cb8cfeaedd17386a911780888cba733f3301d86d3386cf9f4c3c803061e2ab31",
+    "stats196": "9d8201f75879d32e7ad0503dddcaa590b36ccf6cce5cff7a4993799dbf7c1b93",
+    "config": "d73c3e51a21560008cc2efa22dd262a01893094c1e9ecdb902744a7d61b0e19a",
+    "cmose_visual.py": "864dcc3897c8cfbff86c6b98143a07868d41e7fa9f2695084be849debcebd67f",
+    "cmose_mocorank.py": "99da8d828653dfd77e3133a1eb36d541d5acd1bae7ca427db85ca2786551bcd6",
+    "cmose_joint_training.py": "6c7e09690b5317a93dd133e9b68466b1df19d42aac9210ee514fd0df45be6a4d",
+    "cmose_training_io.py": "ee28519114feec2048b257f895df78dc334c0ed0b31de226b8324c134a5b8d2c",
+    "05_train_cmose_mlp.py": "4cac419ff92eed84e73bde811ff073a1931c42ada2c5d586047baeb33edbc436",
+    "06_prepare_cmose_visual.py": "2c355ccd7522f3394f271fb0049a12a2f003f8620b508c423237f709db315cd3",
+    "09_train_cmose_joint.py": "8e40b537f1dac79e5f6184650ef868e9e28071fea2a615131bf943b2ed658c3b",
+    "runtime": {
+      "python": "3.11.17",
+      "torch": "2.5.1+cpu",
+      "numpy": "1.26.4"
+    },
+    "method": "mlp",
+    "seed": 43,
+    "selected_checkpoint": "92f7e64c223b0c968f104b0555099966f5e482df9e7f39ee1365d62676f131ec"
+  },
+  "best_epoch": 97,
+  "epochs_run": 127,
+  "metrics": {
+    "official_available_joint_visual": {
+      "sample_count": 1191,
+      "accuracy": 0.7237615449202351,
+      "macro_f1": 0.47046792308595353,
+      "balanced_accuracy": 0.43399071239923265,
+      "per_class": [
+        {
+          "label_id": 0,
+          "label_name": "HD",
+          "precision": 0.375,
+          "recall": 0.17142857142857143,
+          "f1": 0.23529411764705882,
+          "support": 35
+        },
+        {
+          "label_id": 1,
+          "label_name": "DE",
+          "precision": 0.5064935064935064,
+          "recall": 0.3611111111111111,
+          "f1": 0.42162162162162165,
+          "support": 216
+        },
+        {
+          "label_id": 2,
+          "label_name": "EG",
+          "precision": 0.7755741127348643,
+          "recall": 0.9016990291262136,
+          "f1": 0.8338945005611672,
+          "support": 824
+        },
+        {
+          "label_id": 3,
+          "label_name": "HE",
+          "precision": 0.5555555555555556,
+          "recall": 0.3017241379310345,
+          "f1": 0.39106145251396646,
+          "support": 116
+        }
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          15,
+          12,
+          2
+        ],
+        [
+          5,
+          78,
+          130,
+          3
+        ],
+        [
+          5,
+          53,
+          743,
+          23
+        ],
+        [
+          0,
+          8,
+          73,
+          35
+        ]
+      ]
+    },
+    "full_csv_overlap_filtered_joint_visual": {
+      "sample_count": 1189,
+      "accuracy": 0.7241379310344828,
+      "macro_f1": 0.46915046345604594,
+      "balanced_accuracy": 0.4328926180355618,
+      "per_class": [
+        {
+          "label_id": 0,
+          "label_name": "HD",
+          "precision": 0.375,
+          "recall": 0.17142857142857143,
+          "f1": 0.23529411764705882,
+          "support": 35
+        },
+        {
+          "label_id": 1,
+          "label_name": "DE",
+          "precision": 0.5064935064935064,
+          "recall": 0.3627906976744186,
+          "f1": 0.42276422764227645,
+          "support": 215
+        },
+        {
+          "label_id": 2,
+          "label_name": "EG",
+          "precision": 0.7763845350052246,
+          "recall": 0.9016990291262136,
+          "f1": 0.8343627175743964,
+          "support": 824
+        },
+        {
+          "label_id": 3,
+          "label_name": "HE",
+          "precision": 0.5483870967741935,
+          "recall": 0.2956521739130435,
+          "f1": 0.384180790960452,
+          "support": 115
+        }
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          15,
+          12,
+          2
+        ],
+        [
+          5,
+          78,
+          129,
+          3
+        ],
+        [
+          5,
+          53,
+          743,
+          23
+        ],
+        [
+          0,
+          8,
+          73,
+          34
+        ]
+      ]
+    }
+  },
+  "test_model_inference_pass_count": 1,
+  "test_used_for_selection": false,
+  "artifacts": {
+    "predictions_test.csv": {
+      "bytes": 135831,
+      "sha256": "0b5f6c93d6a4a1e77314c14c33df15e784f07a899131d70923285a8476966cd7"
+    },
+    "per_class_test.csv": {
+      "bytes": 859,
+      "sha256": "aaa1c371b3bb6f532d74d5ebc62f49d8da4bcfa544049cc8b36fcf738f78b79e"
+    }
+  }
+}

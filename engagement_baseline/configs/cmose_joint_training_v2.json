@@ -1,0 +1,29 @@
+{
+  "experiment_name": "cmose_joint_training_v2",
+  "seeds": [42, 43, 44],
+  "methods": ["mlp", "ce", "mocorank"],
+  "selection_protocol": "full_csv_overlap_filtered_joint_visual",
+  "report_protocols": ["official_available_joint_visual", "full_csv_overlap_filtered_joint_visual"],
+  "model": {"hidden_dim": 64, "levels": 3, "kernel_size": 3, "dropout": 0.2},
+  "mlp": {"input_dim": 196, "hidden_dim": 128, "dropout": 0.2},
+  "optimizer": "AdamW",
+  "learning_rate": 0.0005,
+  "min_learning_rate": 0.0000005,
+  "weight_decay": 0.001,
+  "batch_size": 256,
+  "max_epochs": 1200,
+  "early_stopping_patience": 30,
+  "selection_metric": "macro_f1",
+  "num_threads": 4,
+  "device": "cpu",
+  "sampling": "shuffle_without_class_sampler",
+  "mocorank": {
+    "momentum": 0.999,
+    "pool_size": 2048,
+    "reduction": "pair_mean",
+    "detach_margin": true,
+    "initialization": "balanced_training_samples_with_replacement",
+    "update_order": "ema_forward_old_pool_loss_backward_step_enqueue_pre_step_keys"
+  },
+  "limitations": ["本地重建视觉主干参数", "增加验证MacroF1早停及每轮验证", "CE为普通线性四类头且无类别重采样", "MLP同样本但仅OpenFace统计输入", "非原论文全部设置精确复现"]
+}

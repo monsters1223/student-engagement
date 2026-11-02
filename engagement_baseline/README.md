@@ -35,7 +35,9 @@
 
 数据检查、版本差异及实际实验结果记录在 [复现记录](复现记录.md)。该MLP是视觉起步对照，尚未实现原论文的完整CMOSE模型或多模态方法。
 
-`CMOSE_论文实现清单.md` 对照正文和公开代码记录实现、缺失参数及MoCoRank差异。`06_prepare_cmose_visual.py` 生成分块min/max/variance与I3D联合缓存；`cmose_visual.py` 实现TCN、I3D引导注意力、拼接、CE头和归一化评分头；`07_check_cmose_visual_backbone.py` 仅使用训练集做真实批次更新检查。详见 [视觉主干操作说明](CMOSE_第五步_视觉主干复现说明.md)。本阶段已检查通过，尚未实现MoCoRank或完成该主干的正式训练。
+`CMOSE_论文实现清单.md` 对照正文和公开代码记录实现、缺失参数及MoCoRank差异。`06_prepare_cmose_visual.py` 生成分块min/max/variance与I3D联合缓存；`cmose_visual.py` 实现TCN、I3D引导注意力、拼接、CE头和归一化评分头；`07_check_cmose_visual_backbone.py` 仅使用训练集做真实批次更新检查。详见 [视觉主干操作说明](CMOSE_第五步_视觉主干复现说明.md)。06/07主干检查已通过；MoCoRank和正式训练入口见下一段。
+
+后续的MoCoRank损失、动量网络、FIFO已在`cmose_mocorank.py`实现并通过功能测试。`08_check_cmose_mocorank.py`核验真实训练批次；`09_train_cmose_joint.py`按相同联合可用协议运行MLP/CE/MoCoRank各3个种子，并在全部选模后统一测试。配置为`configs/cmose_joint_training_v2.json`，步骤和差异规则见[MoCoRank与联合协议训练说明](CMOSE_第六步_MoCoRank与联合协议训练说明.md)。BERT/声学尚未接入。
 
 ## 需要在另一台 Windows 电脑重建时
 

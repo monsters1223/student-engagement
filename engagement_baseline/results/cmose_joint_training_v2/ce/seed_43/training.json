@@ -1,0 +1,118 @@
+{
+  "status": "training_complete",
+  "method": "ce",
+  "seed": 43,
+  "fingerprints": {
+    "visual_metadata": "105f32ab4939ab82482112a8ba7e7a1d022d4f3375029dac98ef896dbf347b80",
+    "openface_metadata": "cb8cfeaedd17386a911780888cba733f3301d86d3386cf9f4c3c803061e2ab31",
+    "stats196": "9d8201f75879d32e7ad0503dddcaa590b36ccf6cce5cff7a4993799dbf7c1b93",
+    "config": "d73c3e51a21560008cc2efa22dd262a01893094c1e9ecdb902744a7d61b0e19a",
+    "cmose_visual.py": "864dcc3897c8cfbff86c6b98143a07868d41e7fa9f2695084be849debcebd67f",
+    "cmose_mocorank.py": "99da8d828653dfd77e3133a1eb36d541d5acd1bae7ca427db85ca2786551bcd6",
+    "cmose_joint_training.py": "6c7e09690b5317a93dd133e9b68466b1df19d42aac9210ee514fd0df45be6a4d",
+    "cmose_training_io.py": "ee28519114feec2048b257f895df78dc334c0ed0b31de226b8324c134a5b8d2c",
+    "05_train_cmose_mlp.py": "4cac419ff92eed84e73bde811ff073a1931c42ada2c5d586047baeb33edbc436",
+    "06_prepare_cmose_visual.py": "2c355ccd7522f3394f271fb0049a12a2f003f8620b508c423237f709db315cd3",
+    "09_train_cmose_joint.py": "8e40b537f1dac79e5f6184650ef868e9e28071fea2a615131bf943b2ed658c3b",
+    "runtime": {
+      "python": "3.11.17",
+      "torch": "2.5.1+cpu",
+      "numpy": "1.26.4"
+    },
+    "method": "ce",
+    "seed": 43
+  },
+  "best_epoch": 15,
+  "epochs_run": 45,
+  "selected_validation": {
+    "sample_count": 2132,
+    "accuracy": 0.7636022514071295,
+    "macro_f1": 0.6354284315917086,
+    "balanced_accuracy": 0.6052823198222598,
+    "per_class": [
+      {
+        "label_id": 0,
+        "label_name": "HD",
+        "precision": 0.6739130434782609,
+        "recall": 0.543859649122807,
+        "f1": 0.6019417475728155,
+        "support": 57
+      },
+      {
+        "label_id": 1,
+        "label_name": "DE",
+        "precision": 0.5621468926553672,
+        "recall": 0.5142118863049095,
+        "f1": 0.5371120107962213,
+        "support": 387
+      },
+      {
+        "label_id": 2,
+        "label_name": "EG",
+        "precision": 0.8236040609137056,
+        "recall": 0.8752528658125421,
+        "f1": 0.8486433474991827,
+        "support": 1483
+      },
+      {
+        "label_id": 3,
+        "label_name": "HE",
+        "precision": 0.6410256410256411,
+        "recall": 0.4878048780487805,
+        "f1": 0.554016620498615,
+        "support": 205
+      }
+    ],
+    "confusion_matrix": [
+      [
+        31,
+        15,
+        11,
+        0
+      ],
+      [
+        7,
+        199,
+        173,
+        8
+      ],
+      [
+        5,
+        132,
+        1298,
+        48
+      ],
+      [
+        3,
+        8,
+        94,
+        100
+      ]
+    ]
+  },
+  "initial_pool": null,
+  "elapsed_seconds": 95.71899999998277,
+  "training_sample_count": 8567,
+  "validation_sample_count": 2132,
+  "training_class_counts": [
+    245,
+    1566,
+    5934,
+    822
+  ],
+  "test_used_for_selection": false,
+  "artifacts": {
+    "best_model.pt": {
+      "bytes": 968956,
+      "sha256": "e84565ac237c1fde09000b179a21e16ed61c0c5e17f0f23c38e1fba580b69bff"
+    },
+    "training_history.csv": {
+      "bytes": 4944,
+      "sha256": "1002df96e2b53341deb564eb50c2c88b34a6c85196c804ef16d42835f10453bb"
+    },
+    "resume.json": {
+      "bytes": 147,
+      "sha256": "076a74eef91a2ff8b334982494c6cbf58d7a93bc21167daa8561539e57ee9707"
+    }
+  }
+}

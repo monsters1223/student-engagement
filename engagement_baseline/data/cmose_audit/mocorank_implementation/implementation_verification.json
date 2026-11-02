@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "functional_tests": 73,
+  "mocorank_unit_tests": 13,
+  "joint_training_integration_tests": 6,
+  "atomic_io_tests": 2,
+  "continuous_and_resumed_weights_identical_for": [
+    "mlp",
+    "ce",
+    "mocorank"
+  ],
+  "real_training_check_report_sha256": "cec4263d00671f362780fabb0ff2153c926b3a7a8c49c9a19218e757c5df21db",
+  "real_training_check_losses": [
+    0.5692509412765503,
+    0.542650580406189,
+    0.5239607095718384
+  ],
+  "real_training_check_pool_count": 2048,
+  "real_training_check_pool_class_counts": [
+    512,
+    512,
+    512,
+    512
+  ],
+  "validation_inference_count_in_smoke": 0,
+  "test_inference_count_in_smoke": 0,
+  "source_files": {
+    "cmose_mocorank.py": "99da8d828653dfd77e3133a1eb36d541d5acd1bae7ca427db85ca2786551bcd6",
+    "cmose_joint_training.py": "6c7e09690b5317a93dd133e9b68466b1df19d42aac9210ee514fd0df45be6a4d",
+    "cmose_training_io.py": "ee28519114feec2048b257f895df78dc334c0ed0b31de226b8324c134a5b8d2c",
+    "08_check_cmose_mocorank.py": "b576a6714ca5af3f1fa2a3e7de47d853c78f1b9372c9e44c4175b5e4fb7cff93",
+    "09_train_cmose_joint.py": "8e40b537f1dac79e5f6184650ef868e9e28071fea2a615131bf943b2ed658c3b",
+    "tests/test_cmose_mocorank.py": "2408129d8f53b8ef4561b76f5528dfe4a15156e25ed99ec4140c16d4ac7332fe",
+    "tests/test_cmose_joint_training.py": "cf604e8398dcf2b077c32a79e03f94397277f9a19cac2add3b2ecade21d00bbd",
+    "tests/test_cmose_training_io.py": "2c85bf9edee3740b02dcab24da8d82212c44bad9dc80d3ca185cfbc97dcecc44",
+    "configs/cmose_joint_training_v2.json": "d73c3e51a21560008cc2efa22dd262a01893094c1e9ecdb902744a7d61b0e19a"
+  }
+}

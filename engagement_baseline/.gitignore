@@ -20,6 +20,7 @@ venv/
 *.npz
 *.pkl
 *.joblib
+*.partial
 events.out.tfevents.*
 
 # Archives and operating-system metadata
@@ -29,3 +30,8 @@ events.out.tfevents.*
 *.gz
 .DS_Store
 Thumbs.db
+
+# Superseded development checks and interrupted run; retained locally for diagnosis.
+/results/cmose_mocorank_check_v1/
+/results/cmose_mocorank_check_v2/
+/results/cmose_joint_training_v1/
