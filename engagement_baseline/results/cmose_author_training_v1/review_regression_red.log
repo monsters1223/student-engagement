@@ -1,0 +1,46 @@
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0002: loss=1.548096; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.1s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0002: loss=1.548096; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.1s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.2s
+epoch0004: loss=1.197343; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0002: loss=1.548096; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.1s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.1s
+epoch0004: loss=1.197343; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0002: loss=1.548096; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.1s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.2s
+epoch0004: loss=1.197343; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0002: loss=1.548096; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.1s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.1s
+epoch0004: loss=1.197343; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0002: loss=1.548096; val={'accuracy': 0.75, 'avgacc': 0.6}; skipped_enqueue=14; elapsed=0.1s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.2s
+epoch0004: loss=1.197343; val={'accuracy': 0.5, 'avgacc': 0.9}; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+======================================================================
+FAIL: test_final_epoch_csv_interruption_recovers_complete_history (test_cmose_author_training.TrainerTests.test_final_epoch_csv_interruption_recovers_complete_history)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\CV论文\engagement_baseline\tests\test_cmose_author_training.py", line 138, in test_final_epoch_csv_interruption_recovers_complete_history
+    self.assertEqual(epochs, [1, 2, 3, 4])
+AssertionError: Lists differ: [1, 2, 3] != [1, 2, 3, 4]
+
+Second list contains 1 additional elements.
+First extra element 3:
+4
+
+- [1, 2, 3]
++ [1, 2, 3, 4]
+?         +++
+
+
+----------------------------------------------------------------------
+Ran 8 tests in 5.023s
+
+FAILED (failures=1)

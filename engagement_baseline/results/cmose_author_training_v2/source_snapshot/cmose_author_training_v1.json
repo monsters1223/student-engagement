@@ -1,0 +1,26 @@
+{
+  "experiment_name": "cmose_author_training_v1",
+  "scope": "reconstructed_backbone_paper_optimizer_public_code_mocorank",
+  "seed": 42,
+  "protocol": "official_available_joint_visual",
+  "model": {"hidden_dim": 64, "levels": 3, "kernel_size": 3, "dropout": 0.2},
+  "optimizer": "AdamW",
+  "learning_rate": 0.0005,
+  "min_learning_rate": 0.0000005,
+  "weight_decay": 0.001,
+  "batch_size": 256,
+  "max_epochs": 1200,
+  "validation_interval": 20,
+  "selection": "validation_accuracy_then_avgacc",
+  "early_stopping": false,
+  "scheduler": "cosine_epoch_step_tmax_max_epochs",
+  "num_threads": 4,
+  "device": "cpu",
+  "mocorank": "SourceCompatibleRanker_pinned_23a56b7",
+  "sources": {
+    "optimizer_batch_epochs": "paper_section_5.1",
+    "mocorank_validation_selection_modes": "public_train.py_and_main.py_23a56b7",
+    "model_and_openface_preprocessing": "local_reconstruction_unconfirmed",
+    "cosine_step_and_tmax": "paper_based_choice_public_main_has_no_scheduler_step"
+  }
+}

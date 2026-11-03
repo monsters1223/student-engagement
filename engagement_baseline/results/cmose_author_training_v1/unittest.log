@@ -1,0 +1,58 @@
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0002: loss=1.548096; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.1s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.1s
+epoch0004: loss=1.197343; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0002: loss=1.548096; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.1s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.1s
+epoch0004: loss=1.197343; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0002: loss=1.548096; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.1s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.2s
+epoch0004: loss=1.197343; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0002: loss=1.548096; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.1s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.2s
+epoch0004: loss=1.197343; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0002: loss=1.548096; val={'accuracy': 0.75, 'avgacc': 0.6}; skipped_enqueue=14; elapsed=0.1s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.2s
+epoch0004: loss=1.197343; val={'accuracy': 0.5, 'avgacc': 0.9}; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+ce/seed42 epoch0001: loss=1.5046; valF1=0.1000; best=1; stale=0; elapsed=0.1s
+ce/seed42 epoch0002: loss=1.4323; valF1=0.1000; best=1; stale=1; elapsed=0.1s
+ce/seed42 epoch0003: loss=1.4129; valF1=0.1000; best=1; stale=2; elapsed=0.2s
+mlp/seed42 epoch0001: loss=1.4549; valF1=0.2778; best=1; stale=0; elapsed=0.0s
+mlp/seed42 epoch0002: loss=1.2611; valF1=0.2778; best=1; stale=1; elapsed=0.1s
+mlp/seed42 epoch0003: loss=1.2252; valF1=0.2778; best=1; stale=2; elapsed=0.1s
+mlp/seed42 epoch0001: loss=1.4549; valF1=0.2778; best=1; stale=0; elapsed=0.0s
+mlp/seed42: 从epoch2恢复。
+mlp/seed42 epoch0002: loss=1.2611; valF1=0.2778; best=1; stale=1; elapsed=0.0s
+mlp/seed42 epoch0003: loss=1.2252; valF1=0.2778; best=1; stale=2; elapsed=0.1s
+ce/seed42 epoch0001: loss=1.5046; valF1=0.1000; best=1; stale=0; elapsed=0.0s
+ce/seed42 epoch0002: loss=1.4323; valF1=0.1000; best=1; stale=1; elapsed=0.1s
+ce/seed42 epoch0003: loss=1.4129; valF1=0.1000; best=1; stale=2; elapsed=0.1s
+ce/seed42 epoch0001: loss=1.5046; valF1=0.1000; best=1; stale=0; elapsed=0.0s
+ce/seed42: 从epoch2恢复。
+ce/seed42 epoch0002: loss=1.4323; valF1=0.1000; best=1; stale=1; elapsed=0.1s
+ce/seed42 epoch0003: loss=1.4129; valF1=0.1000; best=1; stale=2; elapsed=0.1s
+mocorank/seed42 epoch0001: loss=0.6169; valF1=0.1000; best=1; stale=0; elapsed=0.0s
+mocorank/seed42 epoch0002: loss=0.6374; valF1=0.1000; best=1; stale=1; elapsed=0.1s
+mocorank/seed42 epoch0003: loss=0.5159; valF1=0.1000; best=1; stale=2; elapsed=0.1s
+mocorank/seed42 epoch0001: loss=0.6169; valF1=0.1000; best=1; stale=0; elapsed=0.0s
+mocorank/seed42: 从epoch2恢复。
+mocorank/seed42 epoch0002: loss=0.6374; valF1=0.1000; best=1; stale=1; elapsed=0.1s
+mocorank/seed42 epoch0003: loss=0.5159; valF1=0.1000; best=1; stale=2; elapsed=0.1s
+mlp/seed42 epoch0001: loss=1.4549; valF1=0.2778; best=1; stale=0; elapsed=0.0s
+mlp/seed42 epoch0002: loss=1.2611; valF1=0.2778; best=1; stale=1; elapsed=0.0s
+mlp/seed42 epoch0003: loss=1.2252; valF1=0.2778; best=1; stale=2; elapsed=0.1s
+mlp/seed42: 已校验并复用完整训练。
+mlp/seed42 epoch0001: loss=1.4549; valF1=0.2778; best=1; stale=0; elapsed=0.0s
+mlp/seed42 epoch0002: loss=1.2611; valF1=0.2778; best=1; stale=1; elapsed=0.0s
+mlp/seed42 epoch0003: loss=1.2252; valF1=0.2778; best=1; stale=2; elapsed=0.1s
+mlp/seed42 epoch0001: loss=1.4549; valF1=0.2778; best=1; stale=0; elapsed=0.0s
+----------------------------------------------------------------------
+Ran 92 tests in 8.582s
+
+OK

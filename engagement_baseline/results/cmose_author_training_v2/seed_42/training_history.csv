@@ -1,0 +1,2 @@
+﻿epoch,learning_rate,train_loss_batch_mean,training_samples,optimizer_steps,enqueued_samples,skipped_enqueue_samples,queue_pointer,key_train_during_epoch,validation_performed,validation_accuracy,validation_avgacc,best_epoch
+1,0.0005,2.1454635823474213,8567,34,8448,119,256,False,False,,,

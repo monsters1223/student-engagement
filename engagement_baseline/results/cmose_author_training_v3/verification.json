@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "base_commit": "99f02c8",
+  "unittest_count": 94,
+  "unittest_failures": 0,
+  "training_samples": 8567,
+  "optimizer_steps": 34,
+  "queue_enqueued_samples": 8448,
+  "queue_skipped_tail_samples": 119,
+  "queue_pointer": 256,
+  "key_mode": "eval",
+  "scheduler_tmax": 1200,
+  "scheduler_epoch": 1,
+  "validation_inference_count": 0,
+  "test_inference_count": 0,
+  "paper_performance_reproduced": false,
+  "real_pilot_reuse_without_optimizer_update": true,
+  "development_pilot_trajectories_identical": true,
+  "review_recovery_issue": "fixed; final epoch and pilot CSV interruption regression tests RED to GREEN",
+  "protected_paths_unchanged": [
+    "04_prepare_cmose_openface.py",
+    "06_prepare_cmose_visual.py",
+    "09_train_cmose_joint.py",
+    "cmose_visual.py",
+    "cmose_mocorank.py",
+    "cmose_author_compat.py",
+    "cmose_joint_training.py",
+    "cmose_training_io.py",
+    "configs/cmose_joint_training_v2.json",
+    "configs/cmose_visual_v1.json",
+    "results/cmose_joint_training_v2",
+    "results/cmose_author_audit_v1",
+    "data/cmose_audit/author_reference_v1"
+  ],
+  "artifacts": {
+    "plan.json": {
+      "bytes": 3948,
+      "sha256": "70746a55ba47c0e05757b6f9f0917d92fef9a75be26da527466c69c60e7f0161"
+    },
+    "preprocessing.json": {
+      "bytes": 63422,
+      "sha256": "e636f1a49107625fea6b38528ff1fbeb5a507c8ef51b3640ae624b1980c03e9c"
+    },
+    "unittest.log": {
+      "bytes": 5955,
+      "sha256": "56b65205b60054e6ee63b19c250f3c591e5f7313158e2974f31fa0758d6404f1"
+    },
+    "seed_42\\pilot.json": {
+      "bytes": 3426,
+      "sha256": "5da44581b7f7826463ea3d5f0be11333eb462307332ae43bbd1f096ad2dfcdb9"
+    },
+    "seed_42\\training_history.csv": {
+      "bytes": 292,
+      "sha256": "f3acc24d1a23ff7cae8e0b038e99b4ac5240bb2af326f7e11d1fb65a1b2e9ae6"
+    },
+    "seed_42\\resume.json": {
+      "bytes": 147,
+      "sha256": "aaf79c741a18cd5accdd55349235dbcc0f5cfcc8a5e3c2a8100585341a123b92"
+    }
+  }
+}

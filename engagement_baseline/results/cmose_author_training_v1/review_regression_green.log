@@ -1,0 +1,29 @@
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.1s
+epoch0002: loss=1.548096; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.1s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0002: loss=1.548096; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.1s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.2s
+epoch0004: loss=1.197343; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0002: loss=1.548096; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.0s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.1s
+epoch0004: loss=1.197343; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0002: loss=1.548096; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.1s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.2s
+epoch0004: loss=1.197343; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0002: loss=1.548096; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.1s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.1s
+epoch0004: loss=1.197343; val={'accuracy': 0.25, 'avgacc': 0.25, 'confusion_matrix': [[0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0], [0, 2, 0, 0]], 'class_counts': [2, 2, 2, 2], 'sample_count': 8, 'out_of_range_count': 0}; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+epoch0002: loss=1.548096; val={'accuracy': 0.75, 'avgacc': 0.6}; skipped_enqueue=14; elapsed=0.1s
+epoch0003: loss=1.200437; val=None; skipped_enqueue=14; elapsed=0.2s
+epoch0004: loss=1.197343; val={'accuracy': 0.5, 'avgacc': 0.9}; skipped_enqueue=14; elapsed=0.2s
+epoch0001: loss=1.586288; val=None; skipped_enqueue=14; elapsed=0.0s
+----------------------------------------------------------------------
+Ran 8 tests in 5.545s
+
+OK
