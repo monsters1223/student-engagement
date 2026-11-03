@@ -1,0 +1,36 @@
+ce/seed42 epoch0001: loss=1.5046; valF1=0.1000; best=1; stale=0; elapsed=0.1s
+ce/seed42 epoch0002: loss=1.4323; valF1=0.1000; best=1; stale=1; elapsed=0.1s
+ce/seed42 epoch0003: loss=1.4129; valF1=0.1000; best=1; stale=2; elapsed=0.2s
+mlp/seed42 epoch0001: loss=1.4549; valF1=0.2778; best=1; stale=0; elapsed=0.0s
+mlp/seed42 epoch0002: loss=1.2611; valF1=0.2778; best=1; stale=1; elapsed=0.0s
+mlp/seed42 epoch0003: loss=1.2252; valF1=0.2778; best=1; stale=2; elapsed=0.1s
+mlp/seed42 epoch0001: loss=1.4549; valF1=0.2778; best=1; stale=0; elapsed=0.0s
+mlp/seed42: 从epoch2恢复。
+mlp/seed42 epoch0002: loss=1.2611; valF1=0.2778; best=1; stale=1; elapsed=0.0s
+mlp/seed42 epoch0003: loss=1.2252; valF1=0.2778; best=1; stale=2; elapsed=0.1s
+ce/seed42 epoch0001: loss=1.5046; valF1=0.1000; best=1; stale=0; elapsed=0.0s
+ce/seed42 epoch0002: loss=1.4323; valF1=0.1000; best=1; stale=1; elapsed=0.1s
+ce/seed42 epoch0003: loss=1.4129; valF1=0.1000; best=1; stale=2; elapsed=0.2s
+ce/seed42 epoch0001: loss=1.5046; valF1=0.1000; best=1; stale=0; elapsed=0.0s
+ce/seed42: 从epoch2恢复。
+ce/seed42 epoch0002: loss=1.4323; valF1=0.1000; best=1; stale=1; elapsed=0.1s
+ce/seed42 epoch0003: loss=1.4129; valF1=0.1000; best=1; stale=2; elapsed=0.2s
+mocorank/seed42 epoch0001: loss=0.6169; valF1=0.1000; best=1; stale=0; elapsed=0.1s
+mocorank/seed42 epoch0002: loss=0.6374; valF1=0.1000; best=1; stale=1; elapsed=0.2s
+mocorank/seed42 epoch0003: loss=0.5159; valF1=0.1000; best=1; stale=2; elapsed=0.3s
+mocorank/seed42 epoch0001: loss=0.6169; valF1=0.1000; best=1; stale=0; elapsed=0.1s
+mocorank/seed42: 从epoch2恢复。
+mocorank/seed42 epoch0002: loss=0.6374; valF1=0.1000; best=1; stale=1; elapsed=0.1s
+mocorank/seed42 epoch0003: loss=0.5159; valF1=0.1000; best=1; stale=2; elapsed=0.2s
+mlp/seed42 epoch0001: loss=1.4549; valF1=0.2778; best=1; stale=0; elapsed=0.0s
+mlp/seed42 epoch0002: loss=1.2611; valF1=0.2778; best=1; stale=1; elapsed=0.1s
+mlp/seed42 epoch0003: loss=1.2252; valF1=0.2778; best=1; stale=2; elapsed=0.1s
+mlp/seed42: 已校验并复用完整训练。
+mlp/seed42 epoch0001: loss=1.4549; valF1=0.2778; best=1; stale=0; elapsed=0.0s
+mlp/seed42 epoch0002: loss=1.2611; valF1=0.2778; best=1; stale=1; elapsed=0.0s
+mlp/seed42 epoch0003: loss=1.2252; valF1=0.2778; best=1; stale=2; elapsed=0.1s
+mlp/seed42 epoch0001: loss=1.4549; valF1=0.2778; best=1; stale=0; elapsed=0.0s
+----------------------------------------------------------------------
+Ran 85 tests in 8.781s
+
+OK

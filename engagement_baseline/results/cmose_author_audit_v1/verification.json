@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "unittest_count": 85,
+  "unittest_failures": 0,
+  "loss_cases": 16,
+  "loss_and_score_gradient_max_abs_error": 0,
+  "real_training_steps": 3,
+  "real_online_gradient_and_model_state_max_abs_error": 0,
+  "validation_inference_count": 0,
+  "test_inference_count": 0,
+  "protected_paths_unchanged_vs_HEAD": [
+    "04_prepare_cmose_openface.py",
+    "06_prepare_cmose_visual.py",
+    "cmose_visual.py",
+    "cmose_mocorank.py",
+    "cmose_joint_training.py",
+    "cmose_training_io.py",
+    "09_train_cmose_joint.py",
+    "configs",
+    "results/cmose_joint_training_v2"
+  ],
+  "report_sha256": "7e77801530495e17fe0684e81f741b87eb75de6d897ed2f33da7f7c16735a0c6",
+  "test_log_sha256": "650ec28b3b909b23cacb2560f86d47009f0541071171c72a34a72edc9033fa1d",
+  "public_author_reply": {
+    "url": "https://github.com/JasonWUCHI/CMOSE/issues/1#issuecomment-6472314129",
+    "author": "JasonWUCHI",
+    "association": "OWNER",
+    "created_utc": "2026-10-28T14:53:33Z",
+    "policy": "skip missing I3D in all experiments and evaluations",
+    "snapshot_sha256": "19fdd2497779513896ff2e975e8821d1096ee096340b1ee9fb654cb263723031"
+  }
+}

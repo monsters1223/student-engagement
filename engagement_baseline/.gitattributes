@@ -1,0 +1,5 @@
+# Keep this audit's byte fingerprints stable across Windows checkouts.
+/cmose_author_compat.py text eol=lf
+/11_audit_cmose_author.py text eol=lf
+/data/cmose_audit/author_reference_v1/** -text
+/results/cmose_author_audit_v1/** -text
