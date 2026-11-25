@@ -1,0 +1,48 @@
+[61] Sukwon Yun, Inyoung Choi, Jie Peng, Yangfan Wu, Jingx-
+uan Bao, Qiyiwen Zhang, Jiayi Xin, Qi Long, and Tian-
+long Chen.
+Flex-moe: Modeling arbitrary modality com-
+bination via the flexible mixture-of-experts. arXiv preprint
+arXiv:2410.08245, 2024. 3
+[62] Amir Zadeh, Rowan Zellers, Eli Pincus, and Louis-Philippe
+Morency. Multimodal sentiment intensity analysis in videos:
+Facial gestures and verbal messages. IEEE Intelligent Sys-
+tems, 31(6):82–88, 2016. 2, 5
+[63] Amir Zadeh, Minghai Chen, Soujanya Poria, Erik Cambria,
+and Louis-Philippe Morency. Tensor fusion network for mul-
+timodal sentiment analysis. In EMNLP, 2017. 2, 6
+[64] Amir Zadeh, Paul Pu Liang, Navonil Mazumder, Soujanya
+Poria, Erik Cambria, and Louis-Philippe Morency. Memory
+fusion network for multi-view sequential learning. In AAAI,
+2018. 6
+[65] AmirAli Bagher Zadeh, Paul Pu Liang, Soujanya Poria, Erik
+Cambria, and Louis-Philippe Morency.
+Multimodal lan-
+guage analysis in the wild: Cmu-mosei dataset and inter-
+pretable dynamic fusion graph. In ACL, pages 2236–2246,
+2018. 2, 5, 6
+[66] Hanlei Zhang, Hua Xu, Xin Wang, Qianrui Zhou, Shaojie
+Zhao, and Jiayan Teng. Mintrec: A new dataset for multi-
+modal intent recognition. In ACM MM, pages 1688–1697,
+2022. 2, 5, 6
+[67] Sitao Zhang, Yimu Pan, and James Z Wang. Learning emo-
+tion representations from verbal and nonverbal communica-
+tion. In CVPR, pages 18993–19004, 2023. 2
+[68] Xueliang Zhao, Mingyang Wang, Yingchun Tan, and Xianjie
+Wang. Tgmoe: A text guided mixture-of-experts model for
+multimodal sentiment analysis. IJACSA, 15(8), 2024. 3
+[69] Linan Zhu, Zhechao Zhu, Chenwei Zhang, Yifei Xu, and Xi-
+angjie Kong. Multimodal sentiment analysis based on fusion
+methods: A survey. Information Fusion, 95:306–325, 2023.
+2
+[70] Xingkui Zhu, Yiran Guan, Dingkang Liang, Yuchao Chen,
+Yuliang Liu, and Xiang Bai.
+Moe jetpack: From dense
+checkpoints to adaptive mixture of experts for vision tasks.
+arXiv preprint arXiv:2406.04801, 2024. 3
+[71] Yun Zhu, Nevan Wichers, Chu-Cheng Lin, Xinyi Wang,
+Tianlong Chen, Lei Shu, Han Lu, Canoee Liu, Liangchen
+Luo, Jindong Chen, et al. Sira: Sparse mixture of low rank
+adaptation. arXiv preprint arXiv:2311.09179, 2023. 3
+14324
+Authorized licensed use limited to: Shanghai Univ of Intl Business & Economics. Downloaded on November 19,2026 at 06:55:59 UTC from IEEE Xplore.  Restrictions apply. 

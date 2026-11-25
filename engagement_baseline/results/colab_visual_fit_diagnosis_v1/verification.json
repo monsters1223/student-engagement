@@ -1,0 +1,74 @@
+{
+  "status": "passed",
+  "archive_sha256": "748b20990a4dd8fc447927f269f0397c3ea300d39e804c918762a8beaa4257fd",
+  "crc_members": 7,
+  "models": 6,
+  "train_rows": 8180,
+  "validation_rows": 1870,
+  "all_predictions_metrics_margins_CE_verified": true,
+  "original_validation_replay_matches": true,
+  "sklearn_metrics_verified": true,
+  "checks": {
+    "42/ce": {
+      "train": {
+        "rows": 8,
+        "max_logit_difference": 1.430511474609375e-06
+      },
+      "validation": {
+        "rows": 8,
+        "max_logit_difference": 1.6689300537109375e-06
+      }
+    },
+    "42/la": {
+      "train": {
+        "rows": 8,
+        "max_logit_difference": 6.67572021484375e-06
+      },
+      "validation": {
+        "rows": 8,
+        "max_logit_difference": 1.9073486328125e-06
+      }
+    },
+    "43/ce": {
+      "train": {
+        "rows": 8,
+        "max_logit_difference": 9.5367431640625e-07
+      },
+      "validation": {
+        "rows": 8,
+        "max_logit_difference": 1.9073486328125e-06
+      }
+    },
+    "43/la": {
+      "train": {
+        "rows": 8,
+        "max_logit_difference": 7.62939453125e-06
+      },
+      "validation": {
+        "rows": 8,
+        "max_logit_difference": 9.5367431640625e-06
+      }
+    },
+    "44/ce": {
+      "train": {
+        "rows": 8,
+        "max_logit_difference": 3.814697265625e-06
+      },
+      "validation": {
+        "rows": 8,
+        "max_logit_difference": 2.2649765014648438e-06
+      }
+    },
+    "44/la": {
+      "train": {
+        "rows": 8,
+        "max_logit_difference": 6.198883056640625e-06
+      },
+      "validation": {
+        "rows": 8,
+        "max_logit_difference": 1.9073486328125e-06
+      }
+    }
+  },
+  "limitation": "CPU replay eight train and eight validation rows per model; no training or full local replay."
+}

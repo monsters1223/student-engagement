@@ -1,0 +1,31 @@
+does not construct more discriminative learning distribution. Instead, by introducing
+temporally redundant and pose repetitive samples, it causes the model to overfit to
+local visual patterns. This phenomenon aligns with the observation verified by [18].
+5.2.2 Generalization on Different Engagement
+As previously established in the baseline analysis, standard coupled training com-
+pletely fails to recognize the minority ’Very low’ engagement class. We evaluate
+the generalization performance of different imbalanced learning strategies across
+engagement levels, as presented in Table 7.
+The experimental results demonstrate that MCDL significantly outperforms CBS
+andLDAMinoptimizingthemodel’sdiscriminativecapacityforminorityclasses.For
+”Very low” engagement, the integration of MCDL with the dual-stream architecture
+achieves the recall of 50.0% and precision of 40.0%, which is the best performance
+among all evaluated configurations. While LDAM makes some progress by achieving
+the recall of 25.0% and precision of 33.0% with ResNet+TCN, its recognition results
+remain 0% on the majority of baseline methods, exhibiting significant instability.
+Asimilartrendofimprovementisobservedin”low”engagement.Whenintegrated
+with the dual-stream architecture, MCDL achieves the recall of 28.6% and precision
+of 77.4%, showing a notable increase compared to the dual-stream baseline (19.0%
+recall and 66.7% precision).
+Fig. 6 Confusionmatricesofthedual-streamnetworkusingdifferentimbalancelearningmethods:
+(a)baselinedual-streamfeature,(b)withMCDL,and(c)withLDAM.
+To further conduct a fine-grained observation of the classification patterns, we
+visualize the normalized confusion matrices in Figure 6. The core challenge of class
+imbalanceliesinthemodel’stendencytopredictminorityclasssamplesasthemajor-
+ityclass.ThestandardtrainingparadigmillustratedinFigure6(a)intuitivelyconfirms
+this phenomenon: almost all ”Very low” engagement samples are misclassified as the
+most populous ”High” engagement, despite the substantial distinction between them
+in both behavioral manifestations and affective states. Similarly, for ”Low” engage-
+ment, a large portion of samples is erroneously classified into the ”High” and ”Very
+high” classes.
+19

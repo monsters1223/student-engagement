@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "entropy_absolute_tolerance": 1e-12,
+  "entropy_normalizations": [
+    {
+      "seed": 44,
+      "path": "/routing_multimodal/by_true_class/0/mean_entropy_nats",
+      "recomputed": 0.49755504075495643,
+      "exported": 0.4975550407549564
+    }
+  ],
+  "archive_sha256": "d8bb7c688fafcf8dd66a1cf2bcc4611774eb194362b86907da7a4b4cbe951d0d",
+  "seeds": [
+    43,
+    44
+  ],
+  "per_seed_checks": {
+    "43": {
+      "status": "passed",
+      "archive_sha256": "62841e3fa77064d608968c1be684cd8ef3afa27c229af93528fe220ac784be6f",
+      "members_crc_checked": 17,
+      "all_epochs_and_selection_verified": true,
+      "all_epoch_overall_sklearn_verified": true,
+      "comparison_matches_colab": true,
+      "checks": {
+        "uniform": {
+          "replayed_rows": 8,
+          "max_weight_difference": 0.0,
+          "local_initialization_matches": false
+        },
+        "routed": {
+          "replayed_rows": 8,
+          "max_weight_difference": 2.2351741790771484e-08,
+          "local_initialization_matches": false
+        }
+      },
+      "local_torch": "2.5.1+cpu"
+    },
+    "44": {
+      "status": "passed",
+      "archive_sha256": "6648a148cb173ebb97831e66563ada550ff6ab1dc47913eef874c191b1392884",
+      "members_crc_checked": 17,
+      "all_epochs_and_selection_verified": true,
+      "all_epoch_overall_sklearn_verified": true,
+      "comparison_matches_colab": true,
+      "checks": {
+        "uniform": {
+          "replayed_rows": 8,
+          "max_weight_difference": 0.0,
+          "local_initialization_matches": false
+        },
+        "routed": {
+          "replayed_rows": 8,
+          "max_weight_difference": 5.960464477539063e-08,
+          "local_initialization_matches": false
+        }
+      },
+      "local_torch": "2.5.1+cpu"
+    }
+  }
+}

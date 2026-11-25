@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "scope": "packaged CPU smoke only; real tiny inputs, fresh trainable visual models",
+  "runs": 6,
+  "train_rows": 8,
+  "validation_rows": 16,
+  "epochs": 2,
+  "updates_per_run": 4,
+  "shared_initialization": true,
+  "different_seed_initialization": true,
+  "raw_logits_and_CE_verified": true,
+  "completed_reuse": true,
+  "damaged_prediction_rejected": true,
+  "prior_from_full_train": true,
+  "changed_backbone_configuration_rejected": true,
+  "artifacts": {
+    "cmose_colab_bundle_v1.zip": "5dcf962d0375444e53cee47d10c25b2b34d5f8eb7631fcaa30bcff4f75bca697",
+    "cmose_visual_prior_patch_v1.zip": "ed8c5ba7d71e404ce217a1451d993a42a62ef2b27de8f26b364ae60b3cc8ee4f"
+  },
+  "notebook_sha256": "fe1865cbf3f8fdd4ee347c45a406d6ddebd7369f9ce573ae5253e8084e2ad5e8"
+}

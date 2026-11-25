@@ -1,0 +1,62 @@
+Supervised Contrastive Learning for Ordinal
+Engagement Measurement
+Sadaf Safa1,2, Ali Abedi1,2, Shehroz S. Khan1,2,3
+1KITE Research Institute, University Health Network, Toronto, Canada
+2Institute of Biomedical Engineering, University of Toronto, Toronto, Canada
+3College of Engineering and Technology, American University of the Middle East, Kuwait
+{sadaf.safa, ali.abedi, shehroz.khan}@uhn.ca
+Abstract—Student engagement plays a crucial role in the suc- onanalyzingstudentvideosinvirtuallearningsessionstoinfer
+cessfuldeliveryofeducationalprograms.Automatedengagement their engagement levels [6], [7].
+measurement helps instructors monitor student participation,
+Various researchers have studied student engagement from
+identify disengagement, and adapt their teaching strategies to
+different perspectives. Sinatra et al. [8] presented a person-
+enhance learning outcomes effectively. This paper identifies two
+key challenges in this problem: class imbalance and incorpo- oriented perspective on student engagement, defining it as the
+rating order into engagement levels rather than treating it as combinationofastudent’saffective,behavioral,andcognitive
+mere categories. Then, a novel approach to video-based student statesatthetimeoflearning.Theyarguedthatthesestatesare
+engagement measurement in virtual learning environments is
+most effectively captured through fine-grained physiological
+proposedthatutilizessupervisedcontrastivelearningforordinal
+and behavioral measures, such as facial expressions, facial
+classification of engagement. Various affective and behavioral
+features are extracted from video samples and utilized to train action units, and body postures. Extending this idea, D’Mello
+ordinalclassifierswithinasupervisedcontrastivelearningframe- et al. [9] suggested that student engagement is dynamic and
+work (with a sequential classifier as the encoder). A key step not fixed over time. They propose that it should be assessed
+involvestheapplicationofdiversetime-seriesdataaugmentation
+on a fine-grained timescale that ranges from seconds to a
+techniques to these feature vectors, enhancing model training.
+few minutes. As such, the task of measuring engagement is
+The effectiveness of the proposed method was evaluated using a
+publiclyavailabledatasetforengagementmeasurement,DAiSEE, framed as a spatiotemporal data analysis problem. In order to
+containingvideosofstudentswhoparticipatedinvirtuallearning gauge engagement levels from video data, it is crucial not
+programs. The results demonstrate the robust ability of the only to assess the student’s state in each individual video
+proposed method for the classification of the engagement level.
+framebutalsotoanalyzechangesinthestudent’sstatesacross
+This approach promises a significant contribution to under-
+consecutive frames [6], [7], [10]–[12]. Machine learning and
+standing and enhancing student engagement in virtual learning
+environments. deep learning techniques applied to videos for engagement
+Index Terms—Student Engagement, Supervised Contrastive measurement can be categorized into two main approaches:
+Learning, Ordinal Classification, Imbalanced Classification. end-to-endmethods,inwhichrawvideodataaredirectlyana-
+lyzedbydeeplearningalgorithms,andfeature-basedmethods,
+wherehandcraftedfeaturesareinitiallyextractedfromtheraw
+I. INTRODUCTION
+video and subsequently analyzed using machine learning /
+With the shift towards virtual learning in an increasingly deeplearningalgorithmstooutputtheengagementlevelofthe
+digitalworld,examiningstudentengagementlevelsinthisnew personinthevideo[6],[7].Bothapproachesstrugglewithtwo
+educationalsettingiscrucial[1],[2].Recentevidencesuggests main challenges: class confusion and imbalanced distribution
+that students in virtual education exhibit lower engagement ofsamplesacrossengagementlevels.Thefirstchallengeisthe
+than their in-person counterparts [3]. Understanding and eval- issueofclassconfusion[13],wherethere’ssignificantoverlap
+uating student engagement in virtual learning environments orsimilaritybetweensamplesfromdistinctclassesorengage-
+is essential due to its strong correlation with academic per- mentlevels,makingthemdifficulttodifferentiate.Thesecond
+formance [4]. Moreover, teachers who are aware of student challengeistheimbalanceinthedistributionofsamplesacross
+engagement levels can refine their instructional methods to different classes, with some levels of engagement containing
+achieve better outcomes [5]. However, assessing engagement significantly more samples than others [6], [7], [10], [14].
+in virtual settings is challenging, especially in large student Variousstrategieshavebeenproposedtodealwiththeafore-
+groups [6]. Consequently, there is a clear need to develop mentioned challenges and to carry out video-based engage-
+automated approaches to measure student participation [7]. ment measurements [6], [7]. Some of these include sophisti-
+Such methods can help instructors intervene and address cated end-to-end deep learning architectures mostly equipped
+engagement concerns more effectively to enhance learning. with attention mechanisms [15]–[17]. Other approaches in-
+To tackle this challenge, various machine-learning and deep- clude extracting affective and behavioral features related to
+learning algorithms have been developed, primarily focusing engagement from video data and analyzing them using se-

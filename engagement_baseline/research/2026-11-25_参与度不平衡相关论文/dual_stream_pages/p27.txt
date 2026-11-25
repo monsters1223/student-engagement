@@ -1,0 +1,23 @@
+[35] Cao,K.,Wei,C.,Gaidon,A.,Arechiga,N.,Ma,T.:Learningimbalanceddatasets
+with label-distribution-aware margin loss. Advances in neural information pro-
+cessing systems 32 (2019)
+[36] Cui, Y., Jia, M., Lin, T.-Y., Song, Y., Belongie, S.: Class-balanced loss based on
+effective number of samples. In: Proceedings of the IEEE/CVF Conference on
+Computer Vision and Pattern Recognition, pp. 9268–9277 (2019)
+[37] Liu, Z., Ning, J., Cao, Y., Wei, Y., Zhang, Z., Lin, S., Hu, H.: Video swin trans-
+former. In: Proceedings of the IEEE/CVF Conference on Computer Vision and
+Pattern Recognition, pp. 3202–3211 (2022)
+[38] Wang, R., Chen, D., Wu, Z., Chen, Y., Dai, X., Liu, M., Jiang, Y.-G., Zhou,
+L., Yuan, L.: Bevt: Bert pretraining of video transformers. In: Proceedings of
+the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pp.
+14733–14743 (2022)
+[39] Toisoul, A., Kossaifi, J., Bulat, A., Tzimiropoulos, G., Pantic, M.: Estimation of
+continuousvalenceandarousallevelsfromfacesinnaturalisticconditions.Nature
+Machine Intelligence 3(1), 42–50 (2021)
+[40] Mollahosseini, A., Hasani, B., Mahoor, M.H.: Affectnet: A database for facial
+expression, valence, and arousal computing in the wild. IEEE transactions on
+affective computing 10(1), 18–31 (2017)
+[41] Wang, Y., Zhang, B., Hou, W., Wu, Z., Wang, J., Shinozaki, T.: Margin calibra-
+tionforlong-tailedvisualrecognition.In:AsianConferenceonMachineLearning,
+pp. 1101–1116 (2023). PMLR
+26

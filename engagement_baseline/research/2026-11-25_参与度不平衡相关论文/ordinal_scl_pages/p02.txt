@@ -1,0 +1,72 @@
+quential deep-learning models [12], [17]–[20], [20], [20]– Networks (CNNs), such as 3D CNNs [40]–[42], [44], or a
+[27].TechniquessuchastheSyntheticMinorityOversampling combinationof2DCNNsandsequentialneuralnetworkssuch
+Technique (SMOTE) [22], [28] and weighted loss functions asRecurrentNeuralNetworks(RNNs)[15],TemporalConvo-
+[10] are also employed to address the issue of imbalanced lutional Networks (TCNs) [10], and transformers [16]. On the
+distribution of samples across different classes. other hand, feature-based approaches have been designed to
+Contrastive learning has emerged as a powerful tool for decouple feature extraction from sequential modeling. These
+learning effective representations from various data modali- techniques extract features, either handcrafted behavioral and
+ties, including visual data [29]–[31] as well as multivariate affective features [12], [17], [19], [21]–[27] or traditional
+time series data [32], and solving classification [29]–[31] computer-vision features [18], [20], from consecutive video
+and regression [33] problems in various applications. Con- frames, and subsequently analyze them using sequential mod-
+trastive learning has demonstrated excellent results in both els such as RNNs [12], [21], [24]–[27] and TCNs [5], [12],
+self-supervised [29] and supervised learning settings [30], [23] or non-sequential models such as bag-of-words [55]. A
+[31], [33]. A deep neural network in a contrastive learning notable advancement in this domain is the use of Spatial-
+setting usually comprises a convolutional subnetwork (called Temporal Graph Convolutional Networks (ST-GCNs) [54],
+an encoder) followed by a fully-connected subnetwork (called which inherently analyze spatial-temporal facial landmarks
+a projection head). This network is trained to learn effec- and learn these features without requiring raw facial videos.
+tive representations from input data to differentiate between Such models reduce the dependency on raw video data by
+samples in different classes [29]–[31]. Contrastive learning focusing on learned landmark representations. In contrast,
+has shown to be effective in handling the aforementioned some feature-based methodologies bypass sequential analysis
+challengesofclassconfusion[13],[34]andimbalanceddistri- by directly computing functionals of the extracted features
+butionofsamplesacrossclasses[35],[35].Previousworkhas (e.g., mean, standard deviation), which are then fed into non-
+also suggested the quantification and annotation of emotions sequential models such as support vector machines [18], [19],
+(as combinations of valence and arousal [12], [36]) as ordinal [24]. While effective, these functional-based methods may
+variables to represent a natural order between engagement suffer from information loss when determining the optimal
+levels and not merely as distinct categories. We combine window size for functional calculation [12].
+these ideas and formulate a supervised contrastive learning
+Although existing techniques for engagement measurement
+approach for ordinal classification of student engagement in
+haveshownpromisingresults,theystillfacemajorchallenges,
+online setting. It is expected that this approach should handle
+such as class confusion and an imbalanced distribution of
+the class imbalance and improve overall classification per-
+samples across engagement classes [10], [15], [22]. Under-
+formance between different engagement levels. Our primary
+representation of certain engagement classes can lead the
+contributions are as follows:
+model to develop a bias towards overrepresented classes,
+• Forthefirsttimeinthefieldofengagementmeasurement therebycompromisingpredictionaccuracyonminorityclasses
+[6], [7], [37], supervised contrastive learning equipped
+[10], [15], [22]. Some efforts have focused on overcoming
+with augmentation techniques for time series / sequential
+these issues, such as incorporating attention mechanisms in
+data [32], [38] is used to handle class confusion and
+deep neural networks to better distinguish between different
+imbalanced distribution of samples across classes.
+levels of participation and counter-class confusion [15]–[17]
+• Supervised contrastive learning is implemented in an and applying oversampling techniques such as SMOTE for
+ordinal classification setting [12], [39] to improve the
+underrepresented classes [22], [28], along with weighted loss
+classification results.
+functions to manage data imbalance [10], [15], [42]. Table 1
+The remainder of this paper is structured as follows: Sec- summarizesrelatedworkbyhighlightingkeyfeatures,models,
+tion II provides a review of existing methods for video- and techniques used to address class confusion and data
+based engagement measurement. In Section III, the proposed imbalance.
+method is detailed, discussing the techniques and strategies
+While contrastive learning techniques have demonstrated
+employed. The experimental setup, dataset, descriptions, and
+considerable promise in various applications [29]–[32], they
+experimentalresultsarepresentedinSectionIV,whileSection
+have yet to be applied in the realm of engagement measure-
+V concludes the paper with future research directions.
+ment [6], [7], [37]. These methodologies have the capability
+II. RELATEDWORK
+to address issues of class imbalance [30] and class confusion
+Video analysis remains at the forefront of major research inherent in engagement measurement problems, offering a
+advancements in measuring engagement in online learning potential enhancement in the efficacy of predictive models.
+settings [7]. The methodologies employed to address this This paper introduces the first utilization of supervised con-
+task, primarily deep learning-based, are broadly categorized trastive learning in the domain of engagement measurement.
+into end-to-end and feature-based approaches. [7], [11], [12]. The focus is on developing sequential deep-learning models
+Table I provides an overview of these methods. End-to-end in a supervised contrastive learning setting and subsequently
+approaches typically leverage deep learning techniques to articulatingthemasanordinalclassificationproblemtofurther
+inputrawvideoframestospatiotemporalConvolutionalNeural improve performance.

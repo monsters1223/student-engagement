@@ -1,0 +1,47 @@
+{
+  "status": "passed_with_limitations",
+  "archive_sha256": "99f08958dc66a84d0889be5ec4de95cb33d9e0a2f927feccc9134f99166045fc",
+  "all_epochs_and_metrics_verified": true,
+  "selection_and_stopping_verified": true,
+  "frozen_reference_consistent": true,
+  "original_reference_predictions_match": true,
+  "shared_initialization_verified": true,
+  "all_epoch_sklearn_check": true,
+  "checks": {
+    "42": {
+      "inner_sha256": "e5ce40e52caef0dafdab017f158a612f3e205c16f7e2f7ad0e5a91b73b510910",
+      "members": 8,
+      "modes": {
+        "third": {
+          "replayed_rows": 8,
+          "max_gate_difference": 0.0
+        }
+      }
+    },
+    "43": {
+      "inner_sha256": "723ee1f97725461af5e73e322d33b17c6671adf33b5ce58bd3c27143956b3e54",
+      "members": 8,
+      "modes": {
+        "third": {
+          "replayed_rows": 8,
+          "max_gate_difference": 0.0
+        }
+      }
+    },
+    "44": {
+      "inner_sha256": "75219aa568e10169b06f60561e799b4756d7734c70b4a864791c187e83d26653",
+      "members": 8,
+      "modes": {
+        "third": {
+          "replayed_rows": 8,
+          "max_gate_difference": 0.0
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Original visual best.pt bytes were not included; original SHA cannot be independently rehashed.",
+    "Frozen reference tensors reconstructed from returned checkpoints; compared across all best/resume states.",
+    "CPU replay covers eight validation rows per run; validation loss not independently recomputed from full logits."
+  ]
+}

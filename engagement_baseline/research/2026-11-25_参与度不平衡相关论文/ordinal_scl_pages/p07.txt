@@ -1,0 +1,93 @@
+TABLEV niques, such as attention mechanisms [15], [44] or techniques
+ENGAGEMENTLEVELCLASSIFICATIONACCURACYONTHETESTSETOF such as weighted loss functions [10], [42] to handle class
+THEDAISEEDATASETUSINGTHEBESTSETTINGOFTHEPROPOSED
+confusion and class imbalance challenges in the engagement
+METHODANDTHEPREVIOUSMETHODS.
+measurement problem.
+Method Accuracy
+V. CONCLUSION
+3D CNN [40] 0.4810
+Inflated 3D-CNN [42] 0.5240
+This paper introduced a novel approach for engagement
+behavioral features + Support Vector Machine 0.5575
+measurement from videos, specifically addressing class con-
+3D-CNN + LSTM [10] 0.5660
+fusion and class imbalance challenges in the field. Utilizing
+Long-term Recurrent CNN [40] 0.5790
+supervised contrastive learning with augmentation techniques
+Hybrid R(2+1)D and spatio-temporal block [64] 0.5862
+in an ordinal setting, sequential models were successfully
+Functional features + Random Forest 0.5909
+trained for feature-based engagement measurement, demon-
+ResNet-50 with LSTM with Attention [15] 0.5880
+stratingtheireffectivenessonapubliclyavailableengagement
+3D-CNN + TCN [10] 0.5990
+measurementvideodataset.Movingforward,weaimtoextend
+behavioral features + LSTM with attention [17] 0.6000
+our evaluations to other student engagement measurement
+2D ResNet + LSTM [10] 0.6150
+datasetscontainingothermodalities(e.g.,speech)andexplore
+behavioral features + Neural Turing Machine [26] 0.6130
+otherapplications,suchaspatientengagementinvirtualreha-
+3D DenseNet with Attention [44] 0.6360
+bilitation.Futureresearchendeavorswillinvolveincorporating
+ResNet + TCN [10] 0.6390
+audio data and contextual information, such as the progress
+ShuffleNet [43] 0.6390
+and barriers in educational and rehabilitation programs, to en-
+PANet + STformer [65] 0.6400
+able comprehensive engagement measurement, encompassing
+EfficientNet + TCN [45] 0.6467
+cognitive and context-oriented engagement assessments.
+Self-Supervised FMAE [53] 0.6474
+ViT-TCN (pre-trained) [53] 0.6558
+REFERENCES
+affectiveandbehavioralfeatures+OrdinalTCN[12] 0.6740
+EfficientNet + LSTM [45] 0.6748
+[1] X.Xie,K.Siau,andF.F.-H.Nah,“Covid-19pandemic–onlineeducation
+Proposed 0.6732 in the new normal and the next normal,” Journal of information
+technologycaseandapplicationresearch,vol.22,no.3,pp.175–187,
+2020.
+[2] K.Dickinson,K.Caldwell,E.Graviss,D.Nguyen,M.Awad,J.Olasky,
+augmentation in the ordinal setting achieves the highest accu- S. Tan, J. Winer, K. Pei, A. E. T. Committee et al., “Perceptions and
+racy, the contrastive learning approach with augmentation in behaviorsoflearnerengagementwithvirtualeducationalplatforms,”The
+AmericanJournalofSurgery,vol.224,no.1,pp.371–374,2022.
+theordinalsetting(row(f))achievesthehighestprecisionand
+[3] B. Hollister, P. Nair, S. Hill-Lindsay, and L. Chukoskie, “Engagement
+recallinclasses1and2alongsideacompetitiveaccuracy.This in online learning: student attitudes and behavior during covid-19,” in
+indicatesthesuccessoftheproposedmethodinaddressingthe FrontiersinEducation,vol.7. FrontiersMediaSA,2022,p.851019.
+[4] U. Dogan, “Student engagement, academic self-efficacy, and academic
+class imbalance problem and reducing class confusion.
+motivationaspredictorsofacademicperformance,”TheAnthropologist,
+Table IV shows the confusion matrices of (a) one of the vol.20,no.3,pp.553–561,2015.
+previous end-to-end approaches ResNet + TCN [10], (b) one [5] C.Thomas,K.Sarma,S.Gajula,andD.Jayagopi,“Automaticprediction
+ofpresentationstyleandstudentengagementfromvideos,”Computers
+ofthepreviousfeature-basedapproaches[12],andtwosettings
+andEducation:ArtificialIntelligence,p.100079,2022.
+oftheproposedmethod,ordinalfour-classclassificationusing [6] S. S. Khan, A. Abedi, and T. Colella, “Inconsistencies in measuring
+contrastive loss with data augmentation using (c) LSTM and studentengagementinvirtuallearning-acriticalreview,”2022.
+[7] S. N. Karimah and S. Hasegawa, “Automatic engagement estimation
+(d)TCNasthesequentialmodelonthetestsetoftheDAiSEE
+in smart education/learning settings: a systematic review of engage-
+dataset.FromTableIV,theproposedmethodin(c)issuperior mentdefinitions,datasets,andmethods,”SmartLearningEnvironments,
+to the previous methods in the classification of the samples vol.9,no.1,pp.1–48,2022.
+[8] G. M. Sinatra, B. C. Heddy, and D. Lombardi, “The challenges of
+in classes 1 and 3, showing its superiority in handling class
+definingandmeasuringstudentengagementinscience,”pp.1–13,2015.
+imbalance and class confusion in the problem of engagement
+[9] S.D’Mello,E.Dieterle,andA.Duckworth,“Advanced,analytic,auto-
+measurement. However, when it comes to the classification of mated(aaa)measurementofengagementduringlearning,”Educational
+class 2, TCN in (d) is superior to LSTM in (c). psychologist,vol.52,no.2,pp.104–123,2017.
+[10] A.AbediandS.Khan,“Improvingstate-of-the-artindetectingstudent
+Table V provides comparisons of engagement level clas- engagementwithresnetandtcnhybridnetwork,”in202118thConfer-
+sification accuracy on the test set of the DAiSEE dataset enceonRobotsandVision(CRV). IEEE,2021,pp.151–157.
+using the previous methods and the best setting of the pro- [11] S. S. K. Ali Abedi, “Detecting disengagement in virtual learning as
+ananomalyusingtemporalconvolutionalnetworkautoencoder,”Signal,
+posed method. The proposed method surpasses the majority
+ImageandVideoProcessing,2023.
+of previous approaches, except for marginal improvement [12] A.AbediandS.S.Khan,“Affect-drivenordinalengagementmeasure-
+of EfficientNet + LSTM [45] and affective and behavioral mentfromvideos,”MultimediaToolsandApplications,2023.
+[13] I. Dave, R. Gupta, M. N. Rizve, and M. Shah, “Tclr: Temporal con-
+features + Ordinal TCN [12]. Nevertheless, it outperforms all
+trastivelearningforvideorepresentation,”ComputerVisionandImage
+other prior methods, most of which utilized specialized tech- Understanding,vol.219,p.103406,2022.

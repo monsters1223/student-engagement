@@ -1,0 +1,110 @@
+summation
+fusion
+w
+w
+features
+concatenation
+fusion
+w
+w
+features
+Figure 3. Fusion Methods Comparison (Sec. 3.2). left depicts
+the process of summing multimodal features with varying weights;
+right illustrates concatenating features with distinct weights.
+model tends to focus excessively on this dominant modal-
+ity, neglecting the learning of other modalities, which re-
+sults in an overestimation of its importance. To address
+this issue, we implement a router entropy loss to discour-
+age the model from over-relying on the dominant modal-
+ity, thereby preserving its ability to autonomously activate
+modality-specific experts, as shown below:
+Lentropy = N
+X
+m∈{l,v,a}
+wm × log(wm + ϵ),
+(7)
+where N represents the number of modality experts, and
+Wm denotes the weight of the corresponding modality ex-
+pert. Finally, we combine it with the similarity between
+modality importance and the weights mentioned to derive
+the MoME balance loss:
+Lbalance = Lentropy + αLsim,
+(8)
+where α is the scaling factor.
+3.3. Unimodal Distillation with Router Selection
+Owing to the fact that the aforementioned modality fusion
+primarily focuses on the homogeneity of the modalities, the
+modality-specific components may also contain valuable in-
+formation. Therefore, we leverage the predictive capabil-
+ities of single modalities to guide the learning of multi-
+modal features, ensuring that they retain a level of shared
+commonality while simultaneously capturing the predictive
+strengths of modality-specific characteristics.
+As mentioned in Sec 3.2, we introduce a single-modality
+prediction head into the model. Since the multimodal ap-
+proach still relies on the information from each modality,
+we compute the loss function for single modalities to en-
+sure that they also have predictive capabilities:
+Lm = 1
+n
+n
+X
+i=1
+|yi −˜yi,m|,
+m ∈{l, v, a},
+Luni = (Ll + Lv + La) / 3,
+(9)
+where Lm means the prediction loss for each modality, ˜y
+and y represent the unimodal prediction and the truth value.
+To learn the specific information in each single modal-
+ity, we propose a unidirectional knowledge distillation [15]
+from the multimodal to the unimodal. However, this ap-
+proach may introduce noise from less significant modal-
+ities in certain samples, potentially misguiding the multi-
+modal feature learning. To mitigate this issue, we leverage
+the modality importance weights W learned by the router
+network mentioned in Sec 3.2 to weight different unimodal
+information, emphasizing the modality information that is
+more relevant to the current sample.
+zuni = C(zl, zv, za, W)
+(10)
+where zuni serves as a combining logit, zm represents uni-
+modal logits, and C refers to combine function. The specific
+form of combination (either summation or concatenation) is
+determined by the preceding multimodal fusion method. In
+this way, the strengthened modality effectively takes a lead-
+ing role in the knowledge distillation:
+Lud = D(zmulti →zuni),
+(11)
+zmulti means multimodal logits, D represents one-way dis-
+tillation, →is distillation direction. Thus, the multimodal
+prediction results effectively incorporate modality-specific
+information, drawing on the abilities of unimodal.
+3.4. Objective optimization
+We integrate the above losses to reach the full objective:
+Ltotal = Ltask + λ1Lbalance + λ2Lud,
+(12)
+where Ltask = Lmulti + Luni means the primary task loss, λ1
+control the magnitude of the router network, and λ2 regulate
+the importance of modality-specific components.
+4. Experiments
+Datasets. Considering the generality of our approach for
+both MER and MIR tasks, we evaluate EMOE on the fol-
+lowing three datasets: CMU-MOSI [62], CMU-MOSEI
+[65] and MIntRec [66].
+CMU-MOSI consists of 2,199
+monologue video samples, with 1,284 for training, 229 for
+validation, and 686 for testing. Acoustic and visual features
+are sampled at 12.5 Hz and 15 Hz, respectively. CMU-
+MOSEI includes 22,856 YouTube movie review clips, with
+16,326 for training, 1,871 for validation, and 4,659 for test-
+ing. Acoustic and visual features are sampled at 20 Hz and
+15 Hz. Both datasets have sentiment labels ranging from -3
+(highly negative) to 3 (highly positive). MIntRec contains
+2,224 samples, including 1,334 for training, 445 for valida-
+tion, and 445 for testing. It comprises 11 intent types related
+to emotions or attitudes and 9 related to goal achievement.
+Evaluation Metric. For CMU-MOSI and CMU-MOSEI,
+we follow the previous works [14, 29] to evaluate EMOE
+14318
+Authorized licensed use limited to: Shanghai Univ of Intl Business & Economics. Downloaded on November 19,2026 at 06:55:59 UTC from IEEE Xplore.  Restrictions apply. 

@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "runs": 9,
+  "smoke": false,
+  "validation_rows": 1429,
+  "paired_differences": {
+    "weighted": [
+      {
+        "seed": 42,
+        "macro_f1_delta": 0.04135707132614064
+      },
+      {
+        "seed": 43,
+        "macro_f1_delta": -0.0031724639015503486
+      },
+      {
+        "seed": 44,
+        "macro_f1_delta": 0.01450804445070536
+      }
+    ],
+    "sampler": [
+      {
+        "seed": 42,
+        "macro_f1_delta": 0.0636987481197232
+      },
+      {
+        "seed": 43,
+        "macro_f1_delta": 0.047529534531908224
+      },
+      {
+        "seed": 44,
+        "macro_f1_delta": 0.0255146678131965
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "42/ce": {
+    "best_epoch": 4,
+    "epochs": 9,
+    "best_epoch_train_CE": 0.44120356229231816,
+    "best_epoch_val_CE": 0.6503931668990436,
+    "last_epoch_train_CE": 0.19358484274309246,
+    "last_epoch_val_CE": 1.0067378186924572
+  },
+  "42/la": {
+    "best_epoch": 7,
+    "epochs": 12,
+    "best_epoch_train_CE": 0.410094941769952,
+    "best_epoch_val_CE": 0.9103596533046049,
+    "last_epoch_train_CE": 0.15940400690277515,
+    "last_epoch_val_CE": 1.4460218733007257
+  },
+  "43/ce": {
+    "best_epoch": 3,
+    "epochs": 8,
+    "best_epoch_train_CE": 0.4954255221379707,
+    "best_epoch_val_CE": 0.6314968670115751,
+    "last_epoch_train_CE": 0.23941211412617514,
+    "last_epoch_val_CE": 0.9432928208998818
+  },
+  "43/la": {
+    "best_epoch": 14,
+    "epochs": 19,
+    "best_epoch_train_CE": 0.13979490805590356,
+    "best_epoch_val_CE": 1.4828367054781175,
+    "last_epoch_train_CE": 0.07503382655584724,
+    "last_epoch_val_CE": 1.7720678635459532
+  },
+  "44/ce": {
+    "best_epoch": 8,
+    "epochs": 13,
+    "best_epoch_train_CE": 0.2460633350686514,
+    "best_epoch_val_CE": 0.8655641486937987,
+    "last_epoch_train_CE": 0.109647812929305,
+    "last_epoch_val_CE": 1.3300760464234787
+  },
+  "44/la": {
+    "best_epoch": 5,
+    "epochs": 10,
+    "best_epoch_train_CE": 0.5675437811825853,
+    "best_epoch_val_CE": 0.7614594416184859,
+    "last_epoch_train_CE": 0.24038424164712574,
+    "last_epoch_val_CE": 1.1651492141784832
+  }
+}

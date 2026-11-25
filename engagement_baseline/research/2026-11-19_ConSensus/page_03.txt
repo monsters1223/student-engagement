@@ -1,0 +1,131 @@
+User: Given the following sensor features, 
+predict the emotional state from [baseline, 
+stress, amusement]. 
+Accelerometer: {ACC features}
+ECG: {ECG features}
+EMG: {EMG features}
+EDA: {EDA features}
+Temperature: {TEMP features}
+Respiration: {RESP features} …
+Ground truth: amusement
+Assistant: The heart-rate is elevated 
+(≈75 bpm) compared to baseline. EDA 
+dynamic range (0.12) less than amusement. 
+Respiratory stretch is markedly increased 
+(≈18 s), indicating stress-hyperventilation. 
+Overall, the pattern aligns best with stress.
+(a) Single-agent inference.
+(after observing {ECG features})
+ECG agent: Features show a very low 
+high-frequency (HF) HRV component 
+(3.02e-03) and a very high low-frequency to 
+HF ratio (15.22), indicating stress.
+Ground truth: amusement
+ACC agent: … is 
+amusement.
+EMG agent: … is 
+amusement.
+EDA agent: … is 
+amusement.
+TEMP agent: … is 
+amusement.
+Judge agent: The most important modality 
+is ECG. With its very low HF HRV 
+component, the answer is stress.
+…
+(b) Modality agents with a judge agent.
+Ground truth: amusement (missing)
+EMG agent: … is 
+stress.
+EDA agent: … is 
+amusement.
+TEMP agent: … is 
+amusement.
+RESP agent: … is 
+stress.
+Judge agent: The ECG and respiration 
+features appear unreliable. In contrast, the 
+EDA modality provides robust evidence, and 
+the temperature features show consistent 
+indicators. Based on these signals, the 
+predicted emotional state is amusement.
+ACC agent: … is 
+baseline.
+ECG agent: … is 
+stress.
+à Majority Voting: stress
+(c) Data with 30% missing modalities.
+Figure 3: Examples of LLM-based multimodal sensing on WESAD (Schmidt et al., 2018) using gpt-oss-20B.
+• We show that our single-round fusion protocol
+matches or outperforms state-of-the-art multi-
+agent debate methods while achieving a 12.7×
+reduction in fusion token cost, substantially im-
+proving inference efficiency and scalability.
+2
+Background and Motivation
+2.1
+Problem Formulation
+We address the multimodal sensing task, in which
+LLMs are leveraged as training-free reasoning en-
+gines across diverse tasks to produce semantically
+interpretable outputs. A multimodal sensing task
+requires integrating heterogeneous sensor modali-
+ties to produce a single, coherent inference.
+Formally, given N modalities with inputs M =
+{m1, m2, . . . , mN} and a task description T, the
+objective is to predict an output y ∈Y that solves
+the task by jointly reasoning over all available
+modalities. In this work, each modality input mi
+is represented using standard, hand-crafted sensor
+features (e.g., summary statistics such as mean and
+std), while noting that our formulation is agnos-
+tic to the specific input representation and can be
+readily extended to alternative forms such as raw
+signals, images, or learned embeddings (Liu et al.,
+2023; Yoon et al., 2024; Zhang et al., 2025b).
+2.2
+Motivating Examples
+A straightforward instantiation is to present all
+modality features (M) jointly to a single LLM
+agent together with the task description T. Fig-
+ure 3a illustrates an affective state inference task
+posed to a single agent using multiple sensor modal-
+ities (Schmidt et al., 2018). While the agent gen-
+erates plausible interpretations for some modal-
+ities, evidence from other sensors is frequently
+overlooked, resulting in an incomplete reasoning
+process and, ultimately, an incorrect prediction. We
+attribute this failure to context overload and modal-
+ity dominance within a single agent, where subtle
+but critical modality-specific evidence is overrid-
+den by salient prominent signals.
+Observation 1: A single agent often produces
+an incomplete cross-modal interpretation in
+multimodal sensing tasks.
+To ensure completeness, we decompose mul-
+timodal interpretation into modality agents, each
+of which follows an independent reasoning path
+conditioned on a specific sensor modality (mi).
+This decomposition produces multiple semantic
+interpretations for the same task, which must subse-
+quently be aggregated into a single decision. Com-
+mon aggregation strategies include (i) employing
+an additional judge agent (Liang et al., 2024) to
+synthesize a final decision from all agent outputs,
+or (ii) applying majority voting (Du et al., 2024)
+over individual predictions.
+However, we find that the judge agent often re-
+lies on prior domain knowledge to disproportion-
+ately weight certain modalities (e.g., privileging
+clinically salient signals such as ECG), leading
+to incorrect decisions when those modalities are
+unreliable (Figure 3b). In real-world deployments,
+sensor signals often deviate from canonical patterns
+due to device-specific characteristics or environ-
+mental noise. While complementary modalities
+with consistent evidence can mitigate such noise,
+the LLM’s knowledge bias frequently causes error
+propagation; incorrect assumptions associated with
+a perceived “important” modality override correct
+evidence from other modalities.
+32952

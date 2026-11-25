@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "archive_sha256": "6c333668e129c5ed9edcde3c66f493a0446712a61eee70195573779606332d64",
+  "all_epochs_and_metrics_verified": true,
+  "raw_logits_and_validation_CE_verified": true,
+  "selection_and_stopping_verified": true,
+  "shared_initialization_verified": true,
+  "optimizer_steps_verified": true,
+  "all_epoch_sklearn_check": true,
+  "checks": {
+    "42": {
+      "inner_sha256": "7688d0e18db50a43080b0bc9bfa2da34f4a4d0634ae4ce464dae77c2d64df0ef",
+      "members": 15,
+      "modes": {
+        "ce": {
+          "replayed_rows": 8,
+          "max_logit_difference": 1.6689300537109375e-06
+        },
+        "la": {
+          "replayed_rows": 8,
+          "max_logit_difference": 1.9073486328125e-06
+        }
+      }
+    },
+    "43": {
+      "inner_sha256": "9d4f1f8e1b39cb9c7bc0ed6eb5e1886afe9a59e1272c5b883996332dc6602e7e",
+      "members": 15,
+      "modes": {
+        "ce": {
+          "replayed_rows": 8,
+          "max_logit_difference": 1.9073486328125e-06
+        },
+        "la": {
+          "replayed_rows": 8,
+          "max_logit_difference": 9.5367431640625e-06
+        }
+      }
+    },
+    "44": {
+      "inner_sha256": "b0a104bc1743a8bc8f5e0e856bddbcae39702263b834f626630d04bb3a2651c6",
+      "members": 15,
+      "modes": {
+        "ce": {
+          "replayed_rows": 8,
+          "max_logit_difference": 2.2649765014648438e-06
+        },
+        "la": {
+          "replayed_rows": 8,
+          "max_logit_difference": 1.9073486328125e-06
+        }
+      }
+    }
+  },
+  "replay_limit": "Eight validation rows per run on CPU; no full local training or prediction replay."
+}

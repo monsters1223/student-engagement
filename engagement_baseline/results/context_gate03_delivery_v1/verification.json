@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "scope": "packaged CPU smoke only; synthetic frozen references, real tiny inputs",
+  "runs": 3,
+  "train_rows": 8,
+  "validation_rows": 16,
+  "epochs": 2,
+  "shared_initialization": true,
+  "completed_reuse": true,
+  "damaged_prediction_rejected": true,
+  "synthetic_reference_full_run_rejected": true,
+  "artifacts": {
+    "cmose_colab_bundle_v1.zip": "5dcf962d0375444e53cee47d10c25b2b34d5f8eb7631fcaa30bcff4f75bca697",
+    "cmose_context_gate03_patch_v1.zip": "f3c06c7096c220382689bcc9b000d1bb9eb08c6520014d9cd3a0af8e3374d620"
+  },
+  "notebook_sha256": "c6c052f36eaf4ab12e35641120701b8fddbe85632c9267ad35308a50fdbb1731"
+}

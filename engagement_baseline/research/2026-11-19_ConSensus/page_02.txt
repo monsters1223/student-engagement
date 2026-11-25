@@ -1,0 +1,97 @@
+Low Cost
+High performance
+Figure 2: ConSensus (top-left) achieves higher accuracy
+(y-axis) at lower cost (x-axis) compared to baselines.
+Despite growing interest in multimodal LLMs, it
+remains unclear how LLMs should reason over
+sensor-specific representations and aggregate their
+semantic interpretations.
+To address the challenge, we leverage multi-
+agent collaboration as a mechanism for decompos-
+ing multimodal reasoning. Recent studies have as-
+signed specialized roles to multiple LLM instances
+to generate diverse reasoning paths for solving com-
+plex tasks (Li et al., 2023). However, existing multi-
+agent frameworks primarily focus on diversifying
+textual reasoning, and do not address the unique
+challenges introduced by heterogeneous sensors
+with asymmetric reliability. In this work, we pro-
+pose a multi-agent framework for multimodal sens-
+ing that explicitly encourages modality-specific
+agents to produce distinct reasoning trajectories
+and integrates their semantic interpretations via a
+structured collaboration protocol.
+Our design is guided by three empirically
+grounded observations. First, we observe that a sin-
+gle LLM struggles to jointly ground its reasoning
+across all modalities, often producing incomplete
+interpretations when faced with heterogeneous sen-
+sor inputs. This limitation motivates partitioning
+agents by modality, thereby encouraging indepen-
+dent and complementary reasoning paths. Sec-
+ond, during modality fusion, LLM-based semantic
+aggregation exhibits pronounced prior-knowledge
+bias, in which errors from particular modalities
+are disproportionately amplified and propagated
+to the final decision. Third, although statistical
+aggregation mechanisms such as majority voting
+can mitigate semantic bias, they break down in re-
+alistic sensing settings, where missing or unreliable
+sensor inputs can distort voting outcomes. Taken
+together, these observations expose a fundamental
+trade-off between semantic and statistical fusion,
+motivating a collaboration protocol that balances
+their complementary strengths and failure modes.
+Based on these insights, we present ConSensus,
+a training-free multi-agent framework for multi-
+modal sensing. We define modality agents as LLM
+instances that operate under modality-specific roles
+and generate independent semantic interpretations
+of the same task. To aggregate these interpreta-
+tions into a final decision, we propose a principled
+hybrid fusion strategy. A semantic fusion agent per-
+forms reasoning-level aggregation to integrate the
+semantic outputs of modality agents and produce
+an initial prediction, while a statistical fusion agent
+anchors its decision to a majority-voted outcome
+across modality agents, providing complementary
+perspective against prior-driven semantic bias. A
+final hybrid fusion agent is instructed to jointly
+observe the semantic and statistical fusion outputs
+to produce the final prediction as a coordinator role.
+We evaluate ConSensus across five diverse mul-
+timodal sensing tasks, covering a broad range of
+heterogeneous sensor modalities. Experimental
+results demonstrate that ConSensus consistently
+achieves a 7.1% accuracy improvement over the
+single-agent baseline.
+Ablation studies further
+show that the proposed hybrid fusion mechanism
+effectively navigates the trade-off between seman-
+tic and statistical fusion, adaptively favoring the
+more reliable reasoning path under varying sen-
+sor conditions. Compared to state-of-the-art multi-
+agent debate baselines applied to the same modality
+agents, ConSensus matches or outperforms accu-
+racy while reducing average fusion token cost by
+12.7× (Figure 2). This efficiency directly follows
+from our architectural design: while existing multi-
+agent frameworks depend on costly iterative de-
+bates to refine predictions, ConSensus employs a
+single-round, structured fusion protocol, achiev-
+ing substantially lower inference overhead without
+sacrificing accuracy.
+Our primary contributions are as follows:
+• We propose ConSensus, the first multi-agent
+framework for multimodal sensing that decom-
+poses heterogeneous sensor inputs into special-
+ized, modality-aware agents. ConSensus oper-
+ates without additional training, enabling direct
+deployment across diverse tasks.
+• We present a hybrid fusion strategy that balances
+the trade-off between semantic aggregation and
+statistical consensus under sensor uncertainty.
+• We evaluate ConSensus across five diverse multi-
+modal sensing tasks, demonstrating an accuracy
+gain of 7.1% over the single-agent baseline.
+32951

@@ -1,0 +1,5 @@
+# This repository stores only the engagement research project.
+# Keep other datasets, course reports, literature tooling and temporary files local.
+/*
+!/.gitignore
+!/engagement_baseline/

@@ -1,0 +1,112 @@
+these methods typically apply the same paradigm to all in-
+put samples, neglecting the fact that the importance of each
+modality can vary depending on the specific sample. In a
+different line of research, Hazarika et al. [14] proposed
+decomposing multimodal features into modality-invariant
+and modality-specific components, enabling the learning
+of refined multimodal representations.
+Subsequent ap-
+proaches addressing modality heterogeneity have primarily
+followed modality decoupling strategies. However, these
+methods often neglect individual modality strengths, while
+adding channels may cause conflicts and redundancies. Our
+method tackles this by dynamically weighting modalities
+and using single modalities to guide fused features, ensur-
+ing a balanced multimodal emotion prediction.
+2.2. Imbalanced multimodal learning
+Recent studies have highlighted the issue of imbalanced
+multimodal learning, where models tend to favor certain
+modalities over others, negatively impacting overall perfor-
+mance [21, 36]. Various strategies have been proposed to
+address this challenge, with the aim of balancing the op-
+timization of individual modalities [8, 27, 49, 50]. Peng
+et al. [36] introduced a gradient modulation strategy that
+dynamically adjusts the contributions of different modali-
+ties during training, thereby reducing the influence of dom-
+inant modalities.
+However, in this approach, modalities
+with weaker expressive capabilities often hinder the learn-
+ing process of stronger modalities. In response, Wei et al.
+[51] proposed ”Diagnosing and Re-learning,” adaptively re-
+training weaker modalities for better balance. In contrast,
+we tackle the issue from the sample level, recognizing im-
+balances across modalities for specific samples. When a
+dominant modality drives learning, it risks inaccurate pre-
+dictions due to information bias. To solve this, we propose a
+dynamic modality weighting approach to optimize modality
+weights during training, preventing over-reliance on domi-
+nant modalities and preserving the predictive power of each
+modality, thus improving predictions.
+2.3. Mixture-of-Experts
+Mixture-of-Experts (MoE) replicates certain components
+of a network into multiple instances, known as experts
+[5, 23, 24]. Initially proposed to enhance model prediction
+performance, MoE leverages the cooperation and compe-
+tition between multiple expert models. However, activat-
+ing all experts increases computational costs. Sparse MoE
+(SMoE) [26, 28, 42, 70, 71] addresses this by activating
+only some experts, enhancing efficiency.
+SMoE is used
+in multi-task learning [6] for task-specific expert activation
+and in model compression [28] to cut computational de-
+mands. In multimodal learning, recent efforts replace dense
+layers with MoE structures to lower costs [68] or manage
+missing modalities [61]. Inspired by prior studies, we treat
+networks for different modalities as experts and use a router
+network to learn their importance weights, enhancing data-
+level personalization in multimodal learning.
+3. The Proposed Method
+3.1. Preliminaries
+Following the typical multimodal emotion recognition [14,
+44], our goal is to detect sentiments in videos by leveraging
+multimodal signals. For a given utterance U, the input con-
+tains three sequences of low-level features corresponding to
+language (l), visual (v), and acoustic (a) modalities. These
+sequences are represented as Ul ∈RTl×dl, Uv ∈RTv×dv,
+Ua ∈RTa×da. Here Tm represents the length of the utter-
+ance in modality m (e.g., Tl denotes the number of tokens
+in the language modality), and dm corresponds to the di-
+mensionality of the features for each modality. Given these
+sequences Um, m ∈{l, v, a}, the primary task is to predict
+the affective orientation of the utterance U. The prediction
+is either from a predefined set of C categories (y ∈RC) or
+as a continuous intensity variable (y ∈R).
+3.2. Mixture of Modality Experts
+We consider three modalities: language (L), visual (V), and
+acoustic (A). Initially, three distinct 1D temporal convo-
+lutional layers are used to capture temporal patterns and
+extract raw features for each modality, denoted as Xm ∈
+RTm×dm, where m ∈{l, v, a}. After this, each modality
+obtains a shallow tensor representation, and a simple en-
+coder fm = Em(Xm) is used to extract the feature infor-
+mation of each modality. Here, fm represents the low-level
+features of the modality, facilitating subsequent learning in
+the router network and modality fusion.
+Router network.
+In order to obtain importance weights
+for various samples across each modality, we design an ad-
+vanced router network that outputs a refined set of weights
+conditioned on the input. Formally,
+f = [fl, fv, fa],
+W = G(f; θ) = σ
+
+αi hi(f) · 1
+t
+
+,
+(1)
+where [·, ·] denotes feature concatenation, σ means scal-
+ing function (e.g., softmax) and G represents the router
+network, parameterized by θ, composed of multiple linear
+layers interleaved with batch normalization and activation
+functions such. Here, W = {wt, wv, wa} represents the
+weights associated with each modality, dynamically learned
+to capture modality-specific contributions.
+We introduce
+a temperature value t in the router network to control the
+magnitude of the weights and to allow fine-grained adjust-
+ments for sharper or softer weight distributions. Of par-
+ticular note, in contrast to other MoE models that employ
+single networks as experts, we consider each modality as a
+14316
+Authorized licensed use limited to: Shanghai Univ of Intl Business & Economics. Downloaded on November 19,2026 at 06:55:59 UTC from IEEE Xplore.  Restrictions apply. 

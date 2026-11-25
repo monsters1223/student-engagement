@@ -1,0 +1,38 @@
+in student engagement recognition. While Video Transformer such as EngageFormer
+andViViTovercomethislimitationbyleveragingself-attentionmechanismstosimul-
+taneouslymodelspatiotemporalcharacteristicsacrossthesequence—allowingthemto
+reach 63.9%—they still rely solely on a general visual modality.
+These results indicate that while advanced spatiotemporal modeling is essential,
+depending on general visual behaviors neglects crucial affective information, which
+restricts further improvements in complex education environments. Our proposed
+method overcomes this limitation by systematically integrating general visual behav-
+iors with explicit affective states, allowing the dual-stream architecture to construct a
+more comprehensive representation of student engagement.
+The ablation studies further validate the contributions of each feature. The spa-
+tiotemporal feature stream reaches an accuracy of 65.0%, already surpassing all
+baselinemethods.Itisalsoworthnotingthatitexhibitsanimprovementof4.2%over
+the Swin-Im1K (60.8%), confirming that the image-video joint pretraining combined
+with the Video Swin Transformer effectively captures robust temporal dynamics and
+spatialvariations,ratherthanrelyingsolelyonstaticspatialpriors.Thefusionofboth
+streamsgeneratesclearimprovementovertheindividualspatiotemporal(+1.4%)and
+affective (+5.1%) feature streams. This synergistic enhancement demonstrates that
+these two types of features are not redundant, but highly complementary.
+5.1.2 Effectiveness of Sequence Aggregation
+After extracting frame-level affective features via EmoFAN, an appropriate sequence
+aggregation strategy is required to fuse these localized representations into a global
+affective feature. This process is essential for effectively modeling the dynamic evolu-
+tion of students’ psychological states throughout the online video. As shown in Table
+3, the selection of aggregation strategy significantly impacts the final recognition per-
+formance. The Gated Recurrent Unit (GRU) achieves the optimal accuracy of 66.4%,
+generating improvements of 1.2%, 3.3%, and 4.0% over TCN, Attention pooling and
+Average pooling.
+Table 3 Performancecomparisonofdifferenttemporalaggregation
+strategies.
+Aggregationstrategy Accuracy
+GRU 66.4%
+TCN 65.2%
+Averagepooling 62.4%
+Attentionpooling 63.1%
+The performance difference among these strategies highlights the critical impor-
+tanceofsequentialdependencyinaffectivemodeling.Staticaggregationmethodssuch
+14

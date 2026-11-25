@@ -1,0 +1,28 @@
+Fig. 4 Representativeframesillustratingthefourlevelsofstudentengagement.
+Table 1 Distributionofvideosacrossfourengagementlevels.
+Engagement Trainingset Validationset Testingset Total
+Verylow 34 23 4 61
+Low 213 143 84 440
+High 2617 813 882 4312
+Veryhigh 2494 450 814 3758
+Total 5358 1429 1784 8571
+decay of 0.002 is applied to mitigate overfitting. To enhance training stability in the
+early stages, we implement a linear warmup strategy over the first 3 epochs. Follow-
+ing this warmup phase, a cosine annealing schedule is adopted to smoothly decay the
+learning rate as training progresses.
+Intheaffectivefeaturestream,weutilizethepretrainedEmoFANtoextractframe-
+levelaffectivefeatures.EmoFANusestheofficiallyprovidedpretrainedmodelwithits
+defaultconfiguration.Theextractedfeaturesequencesarethentemporallyaggregated
+usingatwo-layerGRUwithhiddendimensionof128.Topreventoverfitting,adropout
+layer with a probability of 0.2 is applied as regularization.
+Following the fusion of these two streams, the hidden dimensions of classifier are
+set to 256 and 64. We conduct the training process for 90 epochs using the AdamW
+optimizer and a Cross-Entropy loss function, with the learning rate set to 0.001.
+For the margin calibration in classification, Stochastic Gradient Descent (SGD)
+is utilized as the optimizer, with a momentum of 0.9 and a weight decay of 0.001.
+The initial learning rate is set to 0.005 with the cosine annealing schedule that grad-
+ually decays it to 0 during the training process. To achieve optimal class balance, we
+retrained the classifier for 20 epochs. All other configurations use default settings.
+To ensure a fair comparison between different methods, we follow the evaluation
+setup specified in the work of these compared methods.
+12

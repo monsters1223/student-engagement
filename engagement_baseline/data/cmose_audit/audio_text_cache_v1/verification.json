@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "sample_rows_checked": 12197,
+  "exact_transcripts_checked": 11811,
+  "unknown_null_texts": 386,
+  "scaler_fit_train_observed_visual_rows": 1974,
+  "batch_rows": 17,
+  "batch_shapes": {
+    "bert_masked": [
+      17,
+      768
+    ],
+    "ac6_scaled_masked": [
+      17,
+      6
+    ],
+    "audio_mask": [
+      17
+    ],
+    "text_mask": [
+      17
+    ],
+    "metadata_known": [
+      17
+    ],
+    "labels": [
+      17
+    ],
+    "split_codes": [
+      17
+    ],
+    "visual_mask": [
+      17
+    ],
+    "visual_chunks": [
+      17,
+      147,
+      20
+    ],
+    "i3d": [
+      17,
+      1024
+    ],
+    "visual_chunk_valid_counts": [
+      17,
+      20
+    ]
+  },
+  "source_build_metadata_sha256": "a82c90d71e3e925451a7ddaf3fe3fb8e0fbf4266dec9be7f12e2530889fdd8ad",
+  "scope": "All cached row masks, ac6 hashes, exact text hashes, train-only scaler, original protocol indices, output hashes and real batch checked. No training or speaker validation."
+}

@@ -1,0 +1,42 @@
+Thisclass-specificlearnablecalibrationallowsthemodeltoadaptivelyadjustdeci-
+sionboundariesfordifferentlevelsof engagement,thusgeneratingmorebalancedand
+practical recognition performance.
+4 Experiment Setting
+4.1 Dataset
+The real data in online learning is characterized by its unconstraint and complex-
+ity, and student engagement recognition in practice is often challenged by diverse
+factorsincludinglighting,background,andobstruction.Forthesimilaritytorealcon-
+ditions,weevaluateourmethodontheDatasetforAffectiveStatesinE-Environments
+(DAiSEE) [21].
+The dataset is designed for e-learning scenarios, capturing natural responses from
+studentswatchingvariousvideostorecognizefouraffectivestates:boredom,confusion,
+engagement, and frustration. Each state is annotated with four intensity levels: very
+low, low, high, and very high. Our research focuses on recognizing the varying levels
+of student engagement within online learning environments.
+Thedatasetconsistsof8,571validvideoclipscollectedfrom112universitystudents
+(80 males and 32 females) aged between 18 and 30. During the data collection, the
+students watched a combination of educational and entertaining videos for a total of
+20 minutes, which was designed to induce natural transitions between focused and
+relaxed states, thereby revealing dynamic engagement patterns.
+All videos were recorded using standard webcams with a resolution of 640×480
+at 30 frames per second, which is close to the conditions used by general learners.
+The recording scenarios cover typical learning environments, including dormitories,
+laboratories, and libraries, under three different lighting conditions such as bright,
+dark, and moderate. These characteristics allow this dataset to capture diversity in
+both environmental conditions and internal states of students, effectively reflecting
+the complexity of real online learning processes.
+Figure 4 presents typical frame examples corresponding to different engagement
+levelswithinthedataset.Itcanbeobservedthattherearesignificantvisualdifferences
+in facial orientation, gaze focus, and body posture between the ”very low” and ”very
+high”. However, inter-class ambiguity also exists such as the high visual similarity
+between the ”high” and ”very high”, which increases the difficulty of fine-grained
+recognition.
+The data distribution is illustrated in Table 1. It is worth noting that the dataset
+presents severe class imbalance, specifically the number of samples in ”very low” and
+”low” is exceedingly limited compared to other classes.
+4.2 Implementation Details
+In the spatiotemporal feature stream, we fine-tune the pretrained Video Swin Trans-
+former on the DAiSEE dataset for 30 epochs. Limited by computational constraints,
+the batch size is set to 4. We employ the Cross-Entropy loss function and utilize
+AdamWastheoptimizer,withaninitiallearningrateof0.0001.Furthermore,aweight
+11

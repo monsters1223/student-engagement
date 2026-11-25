@@ -1,0 +1,213 @@
+Method
+WE-
+SAD
+Sleep
+EDF
+Action
+Sense
+MM-
+Fit
+PA-
+MAP2
+Avg.
+gpt-oss-120B
+Single agent
+Single-Agent
+0.807
+0.580
+0.564
+0.730
+0.592
+0.654
+Modality agents
++ ReConcile
+0.887
+0.588
+0.604
+0.980
+0.636
+0.739
++ Semantic Fusion
+0.793
+0.572
+0.600
+0.967
+0.633
+0.713
++ Statistical Fusion
+0.880
+0.580
+0.572
+0.960
+0.572
+0.713
+ConSensus
+0.833
+0.572
+0.584
+0.967
+0.611
+0.713
+Llama-3.1-8B-Instruct
+Single agent
+Single-Agent
+0.493
+0.292
+0.288
+0.167
+0.225
+0.293
+Modality agents
++ ReConcile
+0.673
+0.304
+0.296
+0.390
+0.231
+0.379
++ Semantic Fusion
+0.773
+0.368
+0.288
+0.493
+0.344
+0.453
++ Statistical Fusion
+0.787
+0.416
+0.324
+0.543
+0.342
+0.482
+ConSensus
+0.780
+0.368
+0.296
+0.487
+0.347
+0.456
+Llama-4-Scout-17B-16E
+Single agent
+Single-Agent
+0.660
+0.416
+0.268
+0.293
+0.386
+0.405
+Modality agents
++ ReConcile
+0.853
+0.556
+0.572
+0.877
+0.497
+0.671
++ Semantic Fusion
+0.833
+0.536
+0.588
+0.900
+0.525
+0.676
++ Statistical Fusion
+0.860
+0.568
+0.604
+0.910
+0.531
+0.695
+ConSensus
+0.860
+0.548
+0.592
+0.903
+0.542
+0.689
+Table 2: Performance comparison of Single-Agent base-
+line, ReConcile, Semantic Fusion, Statistical Fusion,
+and ConSensus across four LLM backbones.
+statistical certainty drops. Consequently, ConSen-
+sus outperforms the statistical fusion by 9.1% at
+30% and 18.4% at 50% missingness, effectively
+mitigating catastrophic degradation by selectively
+following the semantic fusion agent.
+We additionally examine robustness to sensor
+corruption in Appendix E by evaluating ConSen-
+sus under additive white Gaussian noise (AWGN)
+at 10 dB SNR. The results show broadly similar
+performance trends to those in the main setting, in-
+dicating that ConSensus is robust to both modality
+missingness and moderate signal perturbation.
+Effect of LLM. We evaluate ConSensus across
+diverse open-sourced LLMs, including gpt-oss-
+120B, Llama-3.1-8B-Instruct, and the Mixture-
+of-Experts (MoE) based Llama-4-Scout-17B-
+16E (109B total parameters). Table 2 compares
+ConSensus against the Single-Agent baseline, the
+best-performing debate baseline ReConcile, and
+the semantic and statistical fusion agents.
+Across all LLMs, ConSensus consistently out-
+performs the Single-Agent baseline and exhibits
+robust hybrid fusion behavior, effectively balancing
+semantic and statistical fusion results. For gpt-
+oss-120B, semantic and statistical fusion achieve
+comparable performance, and ReConcile outper-
+forms ConSensus, suggesting that the prior knowl-
+edge in larger parameters benefit the fusion and
+further debates.
+In contrast, on Llama models,
+ConSensus consistently outperforms ReConcile
+while requiring fewer tokens (up to 13.1×), indi-
+cating that ReConcile’s advantages are not robust
+across LLMs. Notably, on the small Llama-3.1-
+8B-Instruct model, the Single-Agent baseline
+performs poorly (29.3%), and ReConcile yields
+limited improvement (+8.6%), whereas ConSensus
+achieves a substantially larger gain (+16.3%). This
+highlights the strong potential of ConSensus to en-
+hance multimodal sensing capabilities for smaller,
+resource-constrained LLMs. Overall, ConSensus
+delivers consistent performance gains across model
+families while maintaining high token efficiency.
+5
+Related Work
+5.1
+LLM-based Sensing
+Grounding LLMs with sensor data enables a broad
+spectrum of sensing tasks by leveraging world
+knowledge and semantic reasoning to interpret rich
+real-world contexts. Early works (Xu et al., 2024;
+Liu et al., 2023) demonstrated that LLMs can in-
+terpret raw or processed sensor data to solve real-
+world sensing problems. Subsequent studies have
+explored broader reasoning capabilities over sensor
+inputs (Ouyang and Srivastava, 2024) , conversa-
+tional analysis over long-term sensor traces (Yu
+et al., 2025). To improve sensor understanding, re-
+cent works proposed transforming sensor data into
+visual representations (Yoon et al., 2024), align-
+ing LLMs with modality-specific encoders (Imran
+et al., 2025), or pre-training large-scale sensor lan-
+guage models (Zhang et al., 2025b; Langer et al.,
+2025; Chan et al., 2024). Additionally, agentic
+approaches have been proposed to decompose com-
+plex sensor analysis into modular actions or work-
+flows (Shen et al., 2025; Heydari et al., 2025).
+However, most existing studies focus on single
+or a small number of sensor modalities and do not
+explicitly address the challenges of heterogeneous
+sensors. DriveAgent (Hou et al., 2025) extends this
+direction to driving scenarios through a multi-agent
+framework with specialized agents for perception,
+reasoning, and decision making over multimodal
+sensor streams. In this work, we instead study gen-
+eral multimodal sensing, identifying fundamental
+challenges related to dense inputs and the absence
+of effective semantic-level fusion mechanisms, and
+propose a solution to address these limitations.
+5.2
+Multi-Agent Collaboration
+Multi-agent collaboration enables complex task
+execution by assigning specialized roles and co-
+32957

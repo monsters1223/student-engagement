@@ -1,0 +1,152 @@
+Method
+WESAD
+SleepEDF
+ActionSense
+MMFit
+PAMAP2
+Avg.
+Single-agent baselines
+Single-Agent
+0.793 ± 0.033
+0.519 ± 0.031
+0.577 ± 0.032
+0.819 ± 0.022
+0.551 ± 0.027
+0.652 ± 0.027
++ Self-Consistency
+0.786 ± 0.035
+0.541 ± 0.031
+0.555 ± 0.031
+0.862 ± 0.019
+0.547 ± 0.027
+0.658 ± 0.027
++ Self-Refine
+0.747 ± 0.035
+0.551 ± 0.031
+0.566 ± 0.031
+0.822 ± 0.022
+0.563 ± 0.026
+0.650 ± 0.026
+Modality agents + multi-agent debate baselines, requiring 76K additional tokens per sample
++ Debate
+0.873 ± 0.027
+0.548 ± 0.032
+0.609 ± 0.031
+0.984 ± 0.007
+0.561 ± 0.028
+0.715 ± 0.028
++ MAD
+0.847 ± 0.029
+0.562 ± 0.031
+0.613 ± 0.031
+0.960 ± 0.011
+0.589 ± 0.026
+0.714 ± 0.026
++ CMD
+0.840 ± 0.030
+0.578 ± 0.031
+0.589 ± 0.034
+0.962 ± 0.011
+0.539 ± 0.025
+0.702 ± 0.025
++ ReConcile
+0.880 ± 0.027
+0.571 ± 0.030
+0.640 ± 0.031
+0.964 ± 0.011
+0.579 ± 0.026
+0.727 ± 0.026
+Modality agents + fusion agents (ours), requiring 6K additional tokens per sample
++ Semantic Fusion
+0.825 ± 0.031
+0.580 ± 0.031
+0.605 ± 0.033
+0.964 ± 0.011
+0.559 ± 0.026
+0.707 ± 0.026
++ Statistical Fusion
+0.927 ± 0.021
+0.592 ± 0.032
+0.597 ± 0.033
+0.960 ± 0.011
+0.534 ± 0.026
+0.722 ± 0.026
+ConSensus
+0.880 ± 0.029
+0.600 ± 0.031
+0.611 ± 0.031
+0.967 ± 0.010
+0.558 ± 0.026
+0.723 ± 0.026
+Table 1: Comparison of ConSensus with baseline methods. Ablation results for the individual semantic and
+statistical fusion agents are reported for comparison. The best and second-best accuracies are bold and underlined.
+2023), which samples multiple reasoning paths
+and selects the most consistent prediction (with
+temp= 0.7), and (iii) Self-Refine (SR) (Madaan
+et al., 2023), which iteratively generates feedback
+and refines an initial response. For SC, we use three
+LLM instances, and for SR, we perform two refine-
+ment steps to ensure a comparable inference budget
+with ConSensus, which involves two intermediate
+fusion steps prior to the final hybrid decision.
+To further evaluate the effectiveness of our hy-
+brid fusion design, we compare ConSensus against
+state-of-the-art multi-agent debate frameworks
+adapted to operate over the same set of modal-
+ity agents: (i) Debate (Du et al., 2024), where
+agents iteratively refine responses by observing
+the outputs of other agents, with the final decision
+determined by majority voting; (ii) MAD (Liang
+et al., 2024), which follows a similar protocol to
+Debate but employs a judge agent to steer the final
+decision; (iii) CMD (Wang et al., 2024), where
+agents are partitioned into groups (we use two
+groups) such that agents within each group share
+full responses, while only prediction counts are ex-
+changed across groups; and (iv) ReConcile (Chen
+et al., 2024), where agents output an explicit con-
+fidence score and arrive at a final decision via
+confidence-weighted voting. As SC and SR, we fix
+the number of debate rounds to two. We emphasize
+that, while these baselines are designed for multi-
+round debates, ConSensus performs aggregation in
+a single round, highlighting a fundamental differ-
+ence in both efficiency and interaction structure.
+Importantly, ConSensus is a training-free frame-
+work. By leveraging the world knowledge and
+reasoning capabilities of pre-trained LLMs, our
+method bypasses the need for large-scale data col-
+lection and task-specific model training. Conse-
+quently, we do not include traditional learning-
+based sensor fusion methods (Radu et al., 2018)
+as direct baselines, since they rely on supervised
+training over substantial task-specific data. Nev-
+ertheless, to contextualize performance against a
+supervised reference, we provide a comparison in
+Appendix D.
+4.2
+Results
+Effect of Modality Agents. We first evaluate the
+impact of modality agents by comparing ConSen-
+sus against single-agent reasoning baselines. As
+shown in Table 1, ConSensus consistently outper-
+forms the Single-Agent baseline by an average ac-
+curacy margin of 7.1%. Notably, even without hy-
+brid fusion, both semantic-only and statistical-only
+fusion variants achieve substantial performance
+gains, indicating that modality-specific agent de-
+composition alone yields strong improvements.
+While Self-Consistency yields only marginal im-
+provements (an average gain of 0.6%), its perfor-
+mance remains substantially below that of ConSen-
+sus. Qualitative analysis (Appendix G) shows that
+the Single-Agent baseline often omits modality-
+specific interpretations, consistent with Observa-
+tion 1. In contrast, ConSensus ensures complete
+modality coverage, resulting in more reliable and
+well-grounded decisions.
+Effect of Hybrid Fusion. Table 1 further compares
+ConSensus with semantic-only and statistical-only
+fusion variants. While statistical fusion outper-
+forms semantic fusion by an average margin of
+32955

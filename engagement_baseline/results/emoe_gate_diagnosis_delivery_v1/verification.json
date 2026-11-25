@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "scope": "CPU inference eight VAT rows only",
+  "checkpoints": 3,
+  "conditions": 3,
+  "full_replay_matches": true,
+  "visual_expert_invariant": true,
+  "mask_checked": true,
+  "damaged_checkpoint_rejected": true,
+  "artifacts": {
+    "cmose_colab_bundle_v1.zip": "5dcf962d0375444e53cee47d10c25b2b34d5f8eb7631fcaa30bcff4f75bca697",
+    "cmose_emoe_gate_diagnosis_patch_v1.zip": "b8836c39fc483a82004c0fb84eaf180ddcefcabc34926b87127c6f42245274c9"
+  },
+  "notebook_sha256": "74c4005f31a63661e16dd3294964698238035e7f901d359c6491d3c4c41e356f"
+}

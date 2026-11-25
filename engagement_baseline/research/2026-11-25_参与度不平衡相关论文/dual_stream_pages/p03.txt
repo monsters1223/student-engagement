@@ -1,0 +1,41 @@
+Keywords:Studentengagementrecognition,Classimbalance,Decoupledlearning,
+Affectivestate,Onlinelearning
+1 Introduction
+Student engagement is a multi-dimensional construct that encompasses behavioral,
+emotional, and cognitive dimensions, which collectively reflect the involvement in
+the learning process [1]. Accurate recognition of student engagement is essential
+for evaluating and optimizing learning outcomes [2]. With the rapid expansion of
+online learning, traditional evaluation frameworks based on attendance or observa-
+tion are increasingly insufficient for quantifying student engagement in this context
+[3]. The shift from physical to online paradigm prompted extensive exploration into
+computer-based recognition methods.
+Neural networks have demonstrated their effectiveness in feature representation
+for recognizing student engagement in online learning. Convolutional neural network
+(CNN) architectures such as ResNet, MobileNet and ShuffleNet are adept at captur-
+ing local spatial features (e.g., expressions and posture) and have been extensively
+employedinstudentengagementrecognitiontask[4–6].Someresearchersalsointegrate
+CNNs with sequence modeling networks, such as Long Short-Term Memory (LSTM)
+and Temporal Convolutional Network (TCN), to capture both spatial and temporal
+features [7, 8]. Additionally, as a new network architecture that extracts global con-
+textual information, Transformer has also been widely applied in recognizing student
+engagement [9–11]. It supports sequence data processing, and retains temporal and
+spatialinformationaboutstudentengagementthroughpositionencoding,thusaiding
+in the understanding of the continuous evolution of behavior patterns.
+Despite the effective representation capabilities of these neural network architec-
+tures, most existing methods rely solely on spatiotemporal features, insufficiently
+representing student engagement. In student engagement representation, psychologi-
+cal research has demonstrated the validity of incorporating affective states [12, 13].
+Spatiotemporal features capture broad engagement patterns from external behav-
+ioral dynamics such as head postures and body movements, while affective features
+reflect the understanding of internal emotional states. The integration of these two
+features allows for the construction of more comprehensive representation of student
+engagement, particularly in the complex context of online learning.
+Beyond the necessity for comprehensive feature representations, the practical per-
+formance of student engagement recognition is often compromised by severe class
+imbalance in unconstrained online learning environments. The accurate recognition
+of minority classes such as disengaged students, is crucial for allowing immediate
+interventions to redirect students’ attention and provide pedagogical support. To
+alleviate the decision bias caused by the long-tail distribution, one major research
+direction focuses on data distribution rebalancing, which is achieved by adjusting
+the sample proportions of different classes within the training dataset [14–16]. These
+2

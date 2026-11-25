@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "group_train_indices": 8180,
+  "train_observed_audio_fit": 1934,
+  "audio_scaler_recomputed": true,
+  "train_validation_ids_disjoint": true,
+  "interrupted_recovery_exact_match": true,
+  "selected_epoch1_predictions_preserved_after_epoch2": true,
+  "scope": "CPU two-epoch smoke, 8 train and 16 validation rows; GPU full runs pending."
+}

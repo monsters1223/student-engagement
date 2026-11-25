@@ -1,0 +1,71 @@
+surement, our approach leverages and integrates the ordinality B. Experimental Setup
+of the engagement variable, thereby viewing engagement
+measurement as an ordinal classification problem followed
+by contrastive learning. In the ordinal framework [39], a C- To extract the behavioral features (see Section III), the pre-
+class classification problem is transformed into (C−1) binary trained OpenFace [57] was utilized. Additionally, the pre-
+trained Emotion Face Alignment Network (EmoFAN) [60] on
+classification problems, each differentiating between samples
+theAffectfromtheInterNet(AffectNet)dataset[61]wasused
+above or below a particular class; the first binary classifier
+to extract the affect features and latent affective features.
+differentiates between samples in class 0 and those with
+class labels greater than 0, the second differentiates between In the supervised contrastive learning and ordinal frame-
+samples in classes 0 and 1 and the remaining samples with work (see Section III), the auxiliary fully-connected network
+class labels greater than 1, and so forth. At inference time responsible for the joint fusion of the latent affective feature
+for a sample x i , the probability estimates of the (C−1) vectorswastrainedinthefirstphasealongsidetheencoderand
+binaryclassifiers f c (.),c=0,1,...,C−2arecombinedtoyield projection head. This network consisted of two layers of sizes
+C probability estimates for C classes, thereby facilitating 256×128 and 128×32. The performance of two sequential
+appropriate inferences. The probabilities are calculated as: models was evaluated to serve as the encoder. In Long Short
+Term Memory (LSTM), the best results were obtained with
+ two layers with 256 hidden units. The optimal parameters for
+1−f(y >0), if c=0,
+ t
+Temporal Convolution Network (TCN) were 8,256,16, and
+f(y t =c)= f(y t >c−1)−f(y t >c), if 0<c<C−1, 0.1 for the number of levels, hidden units, kernel size, and
+f(y
+t >C−2), if c=C−1. dropout, respectively. The output of the final hidden state of
+(2) the encoder was fed to a fully connected layer with 256×128
+neurons as the projection head. In the second phase described
+IV. EXPERIMENTSANDRESULTS
+in Section III, two fully connected layers with 256×128
+This section introduces the dataset used for evaluation, and 128×num classes neurons are used for inference. For non-
+details the experimental setup, and presents the results under ordinalfour-classclassification,num classes was4,theactivation
+differentconfigurations,alongsideacomparisonwithprevious functionwasSoftmax,andthelossfunctionwascross-entropy
+methods. loss. Furthermore, a performance evaluation of the weighted
+cross-entropy loss was conducted, where the weights were
+A. DAiSEE Dataset determinedinverselyproportionaltothepercentageofsamples
+in the dataset [35], [42]. For ordinal classification, where the
+The dataset used in this study is DAiSEE [40], which
+four-class classification problem is divided into three binary
+comprises 9,068 video samples from 112 students, each last-
+classificationproblems,num ,activationfunction,andthe
+ing 10 seconds and recorded at a resolution of 640 × 480 classes
+loss function for each binary classifiers were 1, sigmoid, and
+pixels at 30 frames per second.The videos are annotated for
+binary cross-entropy loss, respectively.
+four affective states—engagement, boredom, confusion, and
+frustration—eachcategorizedintofourlevelsofintensity.The Time-series augmentation techniques were applied to the
+distribution of samples across engagement levels within the sequences of feature vectors including jittering, magnitude
+train, validation, and test sets is detailed in Table II. This scaling, time shifting, permutation, and flipping [38]. Jittering
+dataset has four engagement levels, labelled as 0,1,2 and 3. isachievedbyaddingGaussiannoisewithameanofzeroand
+The distribution of samples for engagement levels 0 and 1 a standard deviation of one-tenth of the peak-to-peak value of
+across train, validation, and test sets show high imbalance, the feature over consecutive frames. Magnitude scaling was
+(e.g., only 4.93% of the test samples have levels 0 and 1). applied randomly with a relative scale of 0.75. Time shifting
+The dataset’s train and validation sets are combined and are was implemented with five units at random. These parameters
+used for model training, while the testing was conducted on wereselectedinsuchawayasnottochangethenatureofthe
+1,784 video samples from the test set. signal in terms of engagement level. These techniques were
+appliedrandomlytothesamplesinthetrainingandvalidation
+TABLEII sets of the DAiSEE dataset to increase the total number of
+DISTRIBUTIONOFSAMPLESACROSSVARIOUSENGAGEMENTLEVELSIN samples in the minority classes of 0 and 1 by a factor of ten,
+THETRAINING,VALIDATION,ANDTESTINGSUBSETSOFTHEDAISEE
+and the majority classes of 2 and 3 by a factor of one and
+DATASET[40].
+a half, giving the most optimal result. No data augmentation
+level train validation test was applied to the test set to avoid information leakage.
+0 2 23 4
+The evaluation metrics were accuracy, class-specific preci-
+1 213 143 84
+2 2617 813 882 sion and recall, and confusion matrix. The experiments were
+3 2494 450 814 implementedinPyTorch[62]andscikit-learn[63]onaserver
+total 5358 1429 1784 with 64 GB of RAM and NVIDIA Tesla P100 PCIe 12 GB
+GPU.

@@ -1,0 +1,45 @@
+asAveragepooling(62.4%)andAttentionpooling(63.1%),inevitablydiscardthetem-
+poral order of emotional shifts, resulting in the loss of behavioral context. Although
+TCN(65.2%)mitigatesthislimitationbycapturingtemporalpatternsthroughcausal
+convolutions, it still falls short of GRU. The superiority of GRU may be attributed
+to its recurrent architecture: unlike the fixed receptive fields of causal convolutions,
+GRU dynamically updates its hidden states to model temporal dependencies across
+frames, making it capable of encoding the continuous trajectory of affective states.
+Thissequentialmemorymechanismensuresthemorecoherentaffectiverepresentation
+for the final engagement classification.
+5.1.3 Generalization on Different Engagement
+The above experiments focus on changes in overall metrics. We know that not every
+improvement in overall accuracy will translate into practical assistance in real-world
+teaching, though it may reflect a more optimized model. In decision-sensitive tasks
+such as student engagement recognition, teachers prioritize the reliable identification
+of specific engagement states. For instance, when teachers rely on automated recog-
+nition to dynamically adjust instructional strategies, accurately identifying highly
+engaged student groups—enabling the timely introduction of in-depth pedagogical
+content—holds more practical value than the overall accuracy metric. Conversely, the
+accurate recognition of low engagement allows for immediate interventions to redirect
+students’ attention.
+Wefurtheranalyzethebalancebetweenprecisionandrecallacrossdifferentclasses.
+Precision reflects the risk of false positives (FP), whereas recall indicates the risk of
+falsenegatives(FN).Misclassifyingastudentaslowengagement(FP)canunnecessar-
+ily disrupt the teaching rhythm and undermine the teacher’s trust in the automated
+system,whilemisseddetections(FN)resultinlostopportunitiesfortimelypedagogical
+intervention.
+As shown in Table 4, the proposed dual-stream feature exhibits superior general-
+izationacrossmostcategoriescomparedtoexistingbaselines.Forthemajorityclasses
+(”High” and ”Very high”), our method maintains highly competitive and balanced
+performance, achieving a precision of 65.8% and 67.8%, respectively. Crucially, in
+the challenging ”Low” engagement class, the dual-stream feature achieves the highest
+recall of 19.0% with a strong precision of 72.7%.
+ForCNN-basedmethods,whilearchitecturessuchasEfficientNet+LSTMshowcer-
+tain capability in recognizing this minority category, their recall consistently remains
+below10%(peakingat9.5%).Thisindicatesthattheymissthemajorityofdistracted
+students, rendering them less effective for real-time pedagogical intervention. Simi-
+larly, Transformer-based methods exhibit limitations on the minority class. ViT and
+ViViT entirely miss the ”Low” engagement class, and EngageFormer achieves only
+9.5% recall, highlighting their vulnerability to scarce and imbalanced training data.
+The analysis of individual feature streams validates the necessity of our dual-
+stream design. Relying solely on the spatiotemporal feature generates high precision
+(75.0%) for the ”Low” class but constrains the recall to 14.3%. Meanwhile, the affec-
+tive feature stream captures some low-engagement instances but suffers from limited
+precision (29.2%). By systematically fusing the two types of features, the dual-stream
+15

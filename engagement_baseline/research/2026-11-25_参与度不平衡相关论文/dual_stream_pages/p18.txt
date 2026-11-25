@@ -1,0 +1,44 @@
+and compare three distinct features: the spatiotemporal feature, the affective feature,
+and the dual-stream feature. The results are illustrated in Figure 5.
+For ”Very low” engagement, both spatiotemporal feature and affective feature
+completelymisclassifysamplesintothe”High”or”Veryhigh”engagement.Although
+the fused dual-stream feature still fails to achieve correct recognition, it successfully
+shifts a portion of these misclassified samples back to the semantically closer ”Low”
+engagement. For ”Low” engagement, the dual-stream feature achieves higher recogni-
+tion accuracy than either individual feature. This demonstrates that the dual-stream
+featureeffectivelyenhancestheinter-classseparabilityamongclasseswithsubstantial
+differences such as low versus high engagement.
+Regardingthe”High”and”Veryhigh”engagement,thedual-streamfeaturesignif-
+icantlyreducesclassificationerrorsbetweenthesevisuallyconfusableclassescompared
+to using only the affective feature. This indicates that spatiotemporal dynamics pro-
+vide effective supplementary information. Conversely, integrating the affective feature
+also generates superior performance compared to relying solely on the spatiotemporal
+feature.
+The above results collectively demonstrate that the dual-stream architecture pro-
+vides the high-quality representations necessary for mitigating decision bias in the
+subsequent decoupled classification phase.
+However,itcanbeobservedthatallevaluatedmethodsretain0%forbothprecision
+andrecallinthe”Verylow”class.Wefocusonmargincalibrationindecoupledlearning
+for class imbalance in the subsequent analysis.
+5.2 Imbalanced Learning Analysis
+5.2.1 Effectiveness of Margin Calibration in Decoupled Learning
+ToevaluatetheeffectivenessoftheMarginCalibrationinDecoupledLearning(MCDL)
+method for class imbalance, we compare it with two representative imbalanced learn-
+ing methods: Class-Balanced Sampling (CBS) for data distribution rebalancing, and
+Label-Distribution-Aware Margin (LDAM) loss for cost-sensitive loss reweighting.
+The results of overall accuracy and macro F1-score are presented in Tables 5 and
+6, respectively. MCDL consistently generates performance improvements across all
+evaluatedarchitectures,includingtraditionalCNN-basedandTransformer-basedbase-
+lines. This result indicates that while maintaining the original representation learning
+capabilities, adjusting the decision boundaries enables the correct identification of
+misclassified marginal samples. It also highlights the extensive applicability of MCDL
+across diverse backbones. It is worth noting that when applied to the proposed dual-
+stream feature, MCDL achieves the highest accuracy of 67.4% and macro F1-score
+of 0.557, realizing further improvement of 1.0% and 0.144 over the standard coupled
+training baseline (66.4% and 0.413). Additionally, the spatiotemporal feature stream
+exhibits significant 1.8% and 0.087 improvement after MCDL.
+RegardingtheperformanceofLDAM,itbenefitsTransformer-basedbackboneslike
+ViT and Swin-Im1K by raising accuracy by 0.8% and 0.7%, and Macro F1-scores by
+0.030 and 0.006, respectively. However, it performs unstably on CNN-based architec-
+tures, resulting in performance declines for ResNet+LSTM and EfficientNet+LSTM.
+17

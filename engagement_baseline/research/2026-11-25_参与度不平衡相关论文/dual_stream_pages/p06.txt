@@ -1,0 +1,44 @@
+coupling between engagement and internal emotional states, [24] further devel-
+oped an affect-driven method, demonstrating that incorporating affective dimensions
+significantly enhances the discriminative capacity across different engagement levels.
+These hand-crafted representations rely on manually designed rules to extract
+semantically meaningful patterns, successfully capturing cues closely associated with
+studentengagement.However,thedesignoftheserulesheavilydependsonthedomain
+knowledge and empirical expertise, limiting their adaptability to diverse and com-
+plex educational scenarios. To construct more robust and generalized representations,
+researchers also explore the potential of data-driven deep learning architectures, such
+as CNN and Transformer.
+2.1.2 CNN-Based Representations
+Driven by the advancement of deep learning, methods based on CNN have emerged
+as the mainstream for automated student engagement recognition. These methods
+construct end-to-end architectures to extract visual cues including facial expressions,
+headposturesandbodymovementsfromrawdata,therebyenablingtheclassification
+of engagement states. Initial research established architectures from general image
+and video understanding domains, highlighting the potential of deep learning in the
+recognition of student engagement. For instance, [25] transferred the well-known I3D
+modeltothestudentengagementrecognitiontaskandachievedhighrecognitionaccu-
+racy. [26] used C3D to learn spatiotemporal features from video clips, improving the
+accuracy of engagement recognition.
+Recognizing the advantages of sequence modeling networks such as LSTM and
+TCN in processing temporal dimension, some researchers focused on modeling the
+temporal evolution of learning states by integrating spatial backbones with them. For
+instance, [17] combined ResNet with attention-enhanced LSTM while [7] integrated
+ResNet with TCN, to capture long-term dependency in behavioral sequences.
+Inaddition,giventhedeploymentrequirementsofreal-worldeducationalpractices,
+researchershaveexploredlightweightarchitecturestobalancecomputationalefficiency
+and recognition accuracy. For instance, [27] enhanced ShuffleNetV2 with attention
+mechanismtoensurecomputationalefficiency,while[28]integratedMobileNetV2with
+LSTM,achievingacceptablerecognitionaccuracywithonly0.67Mparameters.These
+studies collectively demonstrate the potential for real-time recognition of student
+engagement in resource-constrained environments.
+2.1.3 Transformer-Based Representations
+The effectiveness of Transformer in computer vision introduces a novel technical
+paradigm for student engagement recognition. Driven by the positional encoding and
+self-attention mechanism, Transformer transcends the local reception limitations in
+convolution networks, enabling the simultaneous modeling of diverse characteristics
+across the long sequence, which captures the complex context in the learning process.
+Building on these advantages, recent studies have applied Transformer to engage-
+ment recognition. Early works focused on spatial features from facial images [29].
+Recognizing the limitations of neglecting temporal dynamics, subsequent research
+integrated temporal dimensions to enhance dynamic perception. For instance, [30]
+5

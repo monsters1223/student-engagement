@@ -1,0 +1,67 @@
+TABLEI
+ANOVERVIEWOFFEATURES,MODELS,ANDSTRATEGIESUSEDTODEALWITHCLASSCONFUSIONANDCLASSIMBALANCEINTHERELATEDWORKS.
+Ref., Year Features Model Class Imbalance Method
+[40], 2016 None (end-to-end) 3D-CNN and LRCN None
+[41], 2019 None (end-to-end) 3D CNN None
+[42], 2019 None (end-to-end) Inflated 3D-CNN Weighted Loss Function
+[15], 2021 None (end-to-end) ResNet-50 with LSTM Attention Mechanism
+[10], 2021 None (end-to-end) ResNet with TCN Weighted Loss Function
+[43], 2022 None (end-to-end) ShuffleNet None
+[16], 2022 None (end-to-end) Video Transformer Attention Mechanism
+[44], 2022 None (end-to-end) 3D DenseNet Attention Mechanism
+[45], 2022 None (end-to-end) EfficientNet and TCN Attention Mechanism
+[18], 2014 Box and Gabor filter SVM None
+[19], 2017 FAU,OpticalFlow,andHeadPose SVM None
+[20], 2018 LBP-TOP Fully-connect Network None
+[22], 2018 BodyPose,FacialEmbedding,Eye Logistic Regression SMOTE
+Gaze, Speech
+[23], 2018 Gaze, Head Pose, AU TCN None
+[24], 2019 Gaze, Blink, Head Pose, Embed- RNN None
+ding
+[25], 2020 Gaze,Headpose,BodyPose,C3D LSTM, GRU None
+[26], 2021 Gaze, Head Pose, FAU, and C3D Neural Turing Machines None
+[27], 2022 Eye Gaze, Head Pose, and FAU LSTM None
+[12], 2021 Valence,Arousal,Blink,andHand Ordinal TCN and LSTM None
+Pose
+[5], 2022 FAU, Micro-Macro-Motion TCN None
+[11], 2023 Valence,Arousal,Blink,andHand TCN Autoencoder None
+Pose
+[46], 2023 FAU, Eye Gaze, and Head Pose TCN and LSTM None
+[47], 2023 None (end-to-end) ConvNeXtLarge + ensem- None
+ble GRU and Bi-GRU
+[48], 2024 Visual, Textual, Acoustic Haar-MGL (Multimodal None
+Graph Learning)
+[49], 2024 None (end-to-end) SFRNet (ResNet-18 + None
+ModernTCN)
+[50], 2024 Eye State, Head posture, Writing MSC-Trans (Multi-feature- None
+Status, Mobile Phone Usage fusion Network)
+[51], 2024 None (end-to-end) Hybrid models None
+(EfficientNetV2-L +
+LSTM/GRU/Bi-LSTM/Bi-
+GRU)
+[52], 2024 Facial landmarks, Head Pose, SVM, kNN, and Random None
+Gaze, Hand Pose, Valence, Forest
+Arousal
+[28], 2024 Facial Features Begging Ensemble Hybrid SMOTE
+(1D ResNet +1D CNN)
+[53], 2024 Facial Regions Facial Masked None
+Autoencoder (FMAE)
+[54], 2024 Facial landmarks ST-GCN, Ordinal ST-GCN None
+Proposed Valence, Arousal, Blink, Hand Ordinal TCN and LSTM Supervised Contrastive Learning
+Pose
+III. METHOD behavioralfeaturesareextractedfromsuccessivevideoframes
+[12]. This approach allows constructing a sequence of feature
+Theproposedmethodforengagementmeasurementutilizes
+vectors or a multi-variate time series for each input video
+a video sample as input, capturing a person sitting in front
+sample. Affect features include values of valence and arousal
+of a webcam during a virtual learning session. The method
+(2 features) and a 256-element latent affective feature vector
+outputs a discrete ordinal level representing the individual’s
+[12]. Twelve behavioral features include eye-closure facial
+engagement in the video. . The intermediates steps are as
+actionunitintensity(1feature)[56],[57],xandycomponents
+follows:
+of eye gaze direction (2 features), x, y, and z components of
+a) Feature extraction: In accordance with the definition headlocation(3features),pitch,yaw,androllasheadpose(3
+of engagement in learning settings [8], [9], affective and

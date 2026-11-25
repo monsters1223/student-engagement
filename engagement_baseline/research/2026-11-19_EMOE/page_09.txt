@@ -1,0 +1,121 @@
+References
+[1] Yang Bai, Yucheng Ji, Min Cao, Jinqiao Wang, and Mang
+Ye. Chat-based person retrieval via dialogue-refined cross-
+modal alignment. In CVPR, 2025. 1
+[2] Tadas Baltrusaitis, Peter Robinson, and Louis-Philippe
+Morency. Openface: an open source facial behavior anal-
+ysis toolkit. In WACV, pages 1–10. IEEE, 2016. 6
+[3] Weilin Cai, Juyong Jiang, Fan Wang, Jing Tang, Sunghun
+Kim, and Jiayi Huang. A survey on mixture of experts. arXiv
+preprint arXiv:2407.06204, 2024. 2
+[4] Feiyu Chen, Jie Shao, Shuyuan Zhu, and Heng Tao Shen.
+Multivariate, multi-frequency and multimodal: Rethinking
+graph neural networks for emotion recognition in conversa-
+tion. In CVPR, pages 10761–10770, 2023. 2
+[5] Ke Chen, Lei Xu, and Huisheng Chi.
+Improved learning
+algorithms for mixture of experts in multiclass classification.
+Neural networks, 12(9):1229–1252, 1999. 3
+[6] Tianlong Chen, Xuxi Chen, Xianzhi Du, Abdullah Rashwan,
+Fan Yang, Huizhong Chen, Zhangyang Wang, and Yeqing
+Li.
+Adamv-moe: Adaptive multi-task vision mixture-of-
+experts. In ICCV, pages 17346–17357, 2023. 2, 3
+[7] Gilles Degottex, John Kane, Thomas Drugman, Tuomo
+Raitio, and Stefan Scherer. Covarep—a collaborative voice
+analysis repository for speech technologies.
+In ICASSP,
+pages 960–964. IEEE, 2014. 6
+[8] Yunfeng Fan, Wenchao Xu, Haozhao Wang, Junxiao Wang,
+and Song Guo. Pmr: Prototypical modal rebalance for mul-
+timodal learning. In CVPR, pages 20029–20038, 2023. 3
+[9] Yunfeng Fan, Wenchao Xu, Haozhao Wang, Junhong Liu,
+and Song Guo. Detached and interactive multimodal learn-
+ing. In ACM MM, pages 5470–5478, 2024. 2
+[10] Tommaso Furlanello, Zachary Lipton, Michael Tschannen,
+Laurent Itti, and Anima Anandkumar. Born again neural net-
+works. In ICML, pages 1607–1616, 2018. 2
+[11] Itai Gat, Idan Schwartz, Alexander Schwing, and Tamir
+Hazan. Removing bias in multi-modal classifiers: Regular-
+ization by maximizing functional entropies. NeurIPS, 33:
+3197–3208, 2020. 2
+[12] Qiushan Guo, Xinjiang Wang, Yichao Wu, Zhipeng Yu, Ding
+Liang, Xiaolin Hu, and Ping Luo. Online knowledge distil-
+lation via collaborative learning. In CVPR, pages 11020–
+11029, 2020. 2
+[13] Wei Han, Hui Chen, and Soujanya Poria. Improving mul-
+timodal fusion with hierarchical mutual information maxi-
+mization for multimodal sentiment analysis. arXiv preprint
+arXiv:2109.00412, 2021. 6
+[14] Devamanyu Hazarika, Roger Zimmermann, and Soujanya
+Poria.
+Misa: Modality-invariant and-specific representa-
+tions for multimodal sentiment analysis. In ACM MM, pages
+1122–1131, 2020. 2, 3, 5, 6, 7
+[15] Geoffrey Hinton, Oriol Vinyals, and Jeff Dean. Distilling the
+knowledge in a neural network. In NeurIPS Workshop, 2015.
+2, 5
+[16] Ming Hu, Zeke Xia, Dengke Yan, Zhihao Yue, Jun Xia,
+Yihao Huang, Yang Liu, and Mingsong Chen.
+Gitfl:
+Uncertainty-aware real-time asynchronous federated learn-
+ing using version control. In RTSS, pages 145–157. IEEE,
+2023. 2
+[17] Wenke Huang, Mang Ye, and Bo Du. Learn from others and
+be yourself in heterogeneous federated learning. In CVPR,
+2022.
+[18] Wenke Huang, Mang Ye, Zekun Shi, and Bo Du. Generaliz-
+able heterogeneous federated cross-correlation and instance
+similarity learning. IEEE PAMI, 2023. 2
+[19] Wenke Huang, Mang Ye, Zekun Shi, He Li, and Bo Du. Re-
+thinking federated learning with domain shift: A prototype
+view. In CVPR, 2023. 1
+[20] Wenke Huang, Mang Ye, Zekun Shi, Guancheng Wan, He
+Li, Bo Du, and Qiang Yang. A federated learning for gen-
+eralization, robustness, fairness: A survey and benchmark.
+IEEE PAMI, 2024. 1
+[21] Yu Huang, Junyang Lin, Chang Zhou, Hongxia Yang,
+and Longbo Huang.
+Modality competition: What makes
+joint training of multi-modal network fail in deep learn-
+ing?(provably). In ICML, pages 9226–9259. PMLR, 2022.
+3
+[22] Zhijian Huang, Sihao Lin, Guiyu Liu, Mukun Luo, Chao-
+qiang Ye, Hang Xu, Xiaojun Chang, and Xiaodan Liang.
+Fuller: Unified multi-modality multi-task 3d perception via
+multi-level gradient calibration. In ICCV, pages 3502–3511,
+2023. 2
+[23] Robert A Jacobs, Michael I Jordan, Steven J Nowlan, and
+Geoffrey E Hinton. Adaptive mixtures of local experts. Neu-
+ral computation, 3(1):79–87, 1991. 3
+[24] Michael I Jordan and Robert A Jacobs. Hierarchical mixtures
+of experts and the em algorithm. Neural computation, 6(2):
+181–214, 1994. 3
+[25] Jacob Devlin Ming-Wei Chang Kenton and Lee Kristina
+Toutanova. Bert: Pre-training of deep bidirectional trans-
+formers for language understanding. In NAACL, pages 4171–
+4186, 2019. 6
+[26] Dmitry Lepikhin, HyoukJoong Lee, Yuanzhong Xu, Dehao
+Chen, Orhan Firat, Yanping Huang, Maxim Krikun, Noam
+Shazeer, and Zhifeng Chen. Gshard: Scaling giant models
+with conditional computation and automatic sharding. arXiv
+preprint arXiv:2006.16668, 2020. 3
+[27] Hong Li, Xingyu Li, Pengbo Hu, Yinuo Lei, Chunxiao Li,
+and Yi Zhou. Boosting multi-modal model performance with
+adaptive gradient modulation. In ICCV, pages 22214–22224,
+2023. 3
+[28] Pingzhi Li, Zhenyu Zhang, Prateek Yadav, Yi-Lin Sung, Yu
+Cheng, Mohit Bansal, and Tianlong Chen. Merge, then com-
+press: Demystify efficient smoe with hints from its routing
+policy. arXiv preprint arXiv:2310.01334, 2023. 3
+[29] Yong Li, Yuanzhi Wang, and Zhen Cui. Decoupled multi-
+modal distilling for emotion recognition. In CVPR, pages
+6631–6640, 2023. 2, 5, 6
+[30] Paul Pu Liang, Yiwei Lyu, Xiang Fan, Jeffrey Tsaw,
+Yudong Liu, Shentong Mo, Dani Yogatama, Louis-Philippe
+Morency, and Ruslan Salakhutdinov. High-modality multi-
+modal transformer: Quantifying modality & interaction het-
+erogeneity for high-modality representation learning. arXiv
+preprint arXiv:2203.01311, 2022. 2
+14322
+Authorized licensed use limited to: Shanghai Univ of Intl Business & Economics. Downloaded on November 19,2026 at 06:55:59 UTC from IEEE Xplore.  Restrictions apply. 

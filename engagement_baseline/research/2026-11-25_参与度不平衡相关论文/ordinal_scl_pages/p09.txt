@@ -1,0 +1,41 @@
+L. Liu, S. Bhattacharya, and U. Pal, Eds. Cham: Springer Nature
+Switzerland,2025,pp.321–338.
+[55] A.Abedi,C.Thomas,D.B.Jayagopi,andS.S.Khan,“Bagofstates:
+A non-sequential approach to video-based engagement measurement,”
+arXivpreprintarXiv:2301.06730,2023.
+[56] C.Ranti,W.Jones,A.Klin,andS.Shultz,“Blinkratepatternsprovidea
+reliablemeasureofindividualengagementwithscenecontent,”Scientific
+reports,vol.10,no.1,pp.1–10,2020.
+[57] T. Baltrusaitis et al., “Openface 2.0: Facial behavior analysis toolkit,”
+in 2018 13th IEEE International Conference on Automatic Face and
+GestureRecognition(FG2018),2018.
+[58] F.WangandH.Liu,“Understandingthebehaviourofcontrastiveloss,”
+in Proceedings of the IEEE/CVF conference on computer vision and
+patternrecognition,2021,pp.2495–2504.
+[59] G. N. Yannakakis, R. Cowie, and C. Busso, “The ordinal nature of
+emotions: An emerging approach,” IEEE Transactions on Affective
+Computing,vol.12,no.1,pp.16–35,2018.
+[60] A. Toisoul, A. Dhall, R. Goecke, T. Gedeon, and M. Wagner,
+“Estimation of continuous valence and arousal levels from faces in
+naturalisticconditions,”NatureMachineIntelligence,vol.3,no.1,pp.
+42–50, 2021. [Online]. Available: https://doi.org/10.1038/s42256-020-
+00285-2
+[61] A.Mollahosseini,B.Hasani,andM.H.Mahoor,“Affectnet:Adatabase
+for facial expression, valence, and arousal computing in the wild,” in
+IEEE,2017.
+[62] A. Paszke, S. Gross, F. Massa, A. Lerer, J. Bradbury, G. Chanan,
+T. Killeen, Z. Lin, N. Gimelshein, L. Antiga et al., “Pytorch: An
+imperative style, high-performance deep learning library,” Advances in
+neuralinformationprocessingsystems,vol.32,2019.
+[63] F. Pedregosa, G. Varoquaux, A. Gramfort, V. Michel, B. Thirion,
+O. Grisel, M. Blondel, P. Prettenhofer, R. Weiss, V. Dubourg et al.,
+“Scikit-learn: Machine learning in python,” the Journal of machine
+Learningresearch,vol.12,pp.2825–2830,2011.
+[64] G.Sathisha,C.K.Subbaraya,andG.K.Ravikumar,“FacialExpression
+Recognition in Video Using 3D-CNN Deep Features Discrimination,”
+in 2024 3rd International Conference for Innovation in Technology,
+INOCON2024. InstituteofElectricalandElectronicsEngineersInc.,
+2024.
+[65] R. Su, L. He, and M. Luo, “Leveraging part-and-sensitive attention
+networkandtransformerforlearnerengagementdetection,”Alexandria
+EngineeringJournal,vol.107,pp.198–204,112024.

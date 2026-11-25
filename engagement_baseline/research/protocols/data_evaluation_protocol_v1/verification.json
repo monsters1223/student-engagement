@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "checks": {
+    "shared_clip_cross_split_groups": 0,
+    "visual_csv_cross_split_groups": 0,
+    "observed_acoustics_cross_split_groups": 0
+  },
+  "cmose_main_rows": 11896,
+  "cmose_group_rows": 11896,
+  "daisee_main_rows": 8570,
+  "daisee_sampling_rows_checked": 8570,
+  "metrics_random_cases_against_sklearn": 20,
+  "frozen_manifest_sha256": "7d69c756680bf7ff592f3e852d9f3438799a7d19cb45a6072d2d3d6883d9e070",
+  "scope": "No training. Group isolation is input-group isolation, not unseen-person or unseen-session evaluation."
+}

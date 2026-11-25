@@ -1,0 +1,74 @@
+[14] D. Dresvyanskiy, W. Minker, and A. Karpov, “Deep learning based Conference on Artificial Intelligence, vol. 37, no. 4, 2023, pp. 4534–
+engagementrecognitioninhighlyimbalanceddata,”inSpeechandCom- 4542.
+puter: 23rd International Conference, SPECOM 2021, St. Petersburg, [33] K. Zha, P. Cao, Y. Yang, and D. Katabi, “Supervised contrastive
+Russia,September27–30,2021,Proceedings23. Springer,2021,pp. regression,”arXivpreprintarXiv:2210.01189,2022.
+166–178. [34] V. Suresh and D. C. Ong, “Not all negatives are equal: Label-aware
+[15] J.Liao,Y.Liang,andJ.Pan,“Deepfacialspatiotemporalnetworkfor contrastive loss for fine-grained text classification,” arXiv preprint
+engagementpredictioninonlinelearning,”AppliedIntelligence,vol.51, arXiv:2109.05427,2021.
+no.10,pp.6609–6621,2021. [35] Z.Jiang,T.Chen,T.Chen,andZ.Wang,“Improvingcontrastivelearning
+[16] X. Ai, V. S. Sheng, and C. Li, “Class-attention video transformer on imbalanced data via open-world sampling,” Advances in Neural
+forengagementintensityprediction,”arXivpreprintarXiv:2208.07216, InformationProcessingSystems,vol.34,pp.5997–6009,2021.
+2022. [36] J. A. Russell, “A circumplex model of affect.” Journal of personality
+[17] T. Huang, Y. Mei, H. Zhang, S. Liu, and H. Yang, “Fine-grained andsocialpsychology,vol.39,no.6,p.1161,1980.
+engagementrecognitioninonlinelearningenvironment,”in2019IEEE [37] M. Dewan, M. Murshed, and F. Lin, “Engagement detection in online
+9thInternationalConferenceonElectronicsInformationandEmergency learning: a review,” Smart Learning Environments, vol. 6, no. 1, pp.
+Communication(ICEIEC). IEEE,2019,pp.338–341. 1–20,2019.
+[18] J. Whitehill, Z. Serpell, Y.-C. Lin, A. Foster, and J. Movellan, “The [38] B.K.IwanaandS.Uchida,“Anempiricalsurveyofdataaugmentation
+facesofengagement:Automaticrecognitionofstudentengagementfrom for time series classification with neural networks,” Plos one, vol. 16,
+facialexpressions,”IEEETransactionsonAffectiveComputing,vol.5, no.7,p.e0254841,2021.
+no.1,pp.86–98,2014. [39] E.FrankandM.Hall,“Asimpleapproachtoordinalclassification,”in
+[19] B.Booth,A.Ali,S.Narayanan,I.Bennett,andA.Farag,“Towardactive MachineLearning:ECML2001:12thEuropeanConferenceonMachine
+and unobtrusive engagement assessment of distance learners,” in 2017 Learning Freiburg, Germany, September 5–7, 2001 Proceedings 12.
+SeventhInternationalConferenceonAffectiveComputingandIntelligent Springer,2001,pp.145–156.
+Interaction(ACII). IEEE,2017,pp.470–476. [40] A. Gupta et al., “Daisee: Towards user engagement recognition in
+[20] A. Kaur, A. Mustafa, L. Mehta, and A. Dhall, “Prediction and lo- thewild,”arXivpreprintarXiv:1609.01885,2016.[Online].Available:
+calization of student engagement in the wild,” in 2018 Digital Image https://arxiv.org/abs/1609.01885
+Computing: Techniques and Applications (DICTA). IEEE, 2018, pp. [41] L.Geng,M.Xu,Z.Wei,andX.Zhou,“Learningdeepspatiotemporal
+1–8. feature for engagement recognition of online courses,” in 2019 IEEE
+[21] X. Niu, H. Han, J. Zeng, X. Sun, S. Shan, Y. Huang, S. Yang, SymposiumSeriesonComputationalIntelligence(SSCI). IEEE,2019,
+and X. Chen, “Automatic engagement prediction with gap feature,” in pp.442–447.
+Proceedingsofthe20thACMInternationalConferenceonMultimodal [42] H. Zhang, X. Xiao, T. Huang, S. Liu, Y. Xia, and J. Li, “An novel
+Interaction,2018,pp.599–603. end-toend network for automatic student engagement recognition,” in
+[22] D. Fedotov, O. Perepelkina, E. Kazimirova, M. Konstantinova, and 2019IEEE9thInternationalConferenceonElectronicsInformationand
+W. Minker, “Multimodal approach to engagement and disengagement EmergencyCommunication(ICEIEC). IEEE,2019,pp.342–345.
+detection with highly imbalanced in-the-wild data,” in Proceedings of [43] Y.Hu,Z.Jiang,andK.Zhu,“Anoptimizedcnnmodelforengagement
+theWorkshoponModelingCognitiveProcessesfromMultimodalData, recognition in an e-learning environment,” Applied Sciences, vol. 12,
+2018,pp.1–9. no.16,p.8007,2022.
+[23] C.Thomas,N.Nair,andD.Jayagopi,“Predictingengagementintensity [44] N. Mehta, S. Prasad, S. Saurav, R. Saini, and S. Singh, “Threedimen-
+inthewildusingtemporalconvolutionalnetwork,”inProceedingsofthe sionaldensenetself-attentionneuralnetworkforautomaticdetectionof
+20th ACM International Conference on Multimodal Interaction, 2018, student’sengagement,”AppliedIntelligence,pp.1–21,2022.
+pp.604–610. [45] T. Selim, I. Elkabani, and M. Abdou, “Students engagement level
+[24] X. Chen, L. Niu, A. Veeraraghavan, and A. Sabharwal, “Faceen- detectioninonlinee-learningusinghybridefficientnetb7togetherwith
+gage:robustestimationofgameplayengagementfromuser-contributed tcn,lstm,andbi-lstm,”IEEEAccess,vol.10,pp.99573–99583,2022.
+(youtube)videos,”IEEETransactionsonAffectiveComputing,2019. [46] M. Singh, X. Hoque, D. Zeng, Y. Wang, K. Ikeda, and A. Dhall, “Do
+[25] J. Wu, B. Yang, Y. Wang, and G. Hattori, “Advanced multi-instance ihaveyourattention:Alargescaleengagementpredictiondatasetand
+learningmethodwithmulti-featuresengineeringandconservativeopti- baselines,”arXivpreprintarXiv:2302.00431,2023.
+mization for engagement intensity prediction,” in Proceedings of the [47] F.M.Shiri,T.Perumal,N.Mustapha,R.Mohamed,M.A.B.Ahmadon,
+2020 International Conference on Multimodal Interaction, 2020, pp. and S. Yamaguchi, “Recognition of student engagement and affective
+777–783. states using convnextlarge and ensemble gru in e-learning,” Preprint,
+[26] X.Ma,M.Xu,Y.Dong,andZ.Sun,“Automaticstudentengagementin 2023.
+onlinelearningenvironmentbasedonneuralturingmachine,”Interna- [48] M. Li, X. Zhuang, L. Bai, and W. Ding, “Multimodal graph learning
+tionalJournalofInformationandEducationTechnology,vol.11,no.3, basedon3dhaarsemi-tightframeletforstudentengagementprediction,”
+pp.107–111,2021. InformationFusion,vol.105,p.102224,2024.
+[27] O. Copur, M. Nakıp, S. Scardapane, and J. Slowack, “Engagement [49] X. Li, W. Zhu, Q. Li, C. Hou, and Y. Zhang, “Re-distributing
+detection with multi-task training in e-learning environments,” in In- facialfeaturesforengagementpredictionwithmoderntcn,”Computers,
+ternational Conference on Image Analysis and Processing. Springer, Materials & Continua, vol. 81, no. 1, pp. 369–391, 2024. [Online].
+2022,pp.411–422. Available:https://www.techscience.com/cmc/v81n1/58326
+[28] S.Mandia,R.Mitharwal,andK.Singh,“Automaticstudentengagement [50] Y. Liu, W. Tan, and L. He, “Msc-trans: A multi-feature-fusion
+measurement using machine learning techniques: A literature study of network with encoding structure for student engagement detection,”
+dataandmethods,”MultimediaToolsandApplications,vol.83,no.16, IEEETransactionsonLearningTechnologies,2024,preprint.[Online].
+pp.49641–49672,2024. Available:https://www.ivysci.com/journals/1939-1382
+[29] T.Chen,S.Kornblith,M.Norouzi,andG.Hinton,“Asimpleframework [51] F. M. Shiri, E. Ahmadi, M. Rezaee, and T. Perumal, “Detection of
+forcontrastivelearningofvisualrepresentations,”inProceedingsofthe student engagement in e-learning environments using efficientnetv2-
+InternationalConferenceonMachineLearning(ICML). PMLR,2020, l together with rnn-based models,” Journal on Artificial Intelligence,
+pp.1597–1607. vol.6,2024.
+[30] S. S. Khan, Z. Shen, H. Sun, A. Patel, and A. Abedi, “Supervised [52] R. Das and S. Dev, “Enhancing frame-level student engagement clas-
+contrastive learning for detecting anomalous driving behaviours from sificationthroughknowledgetransfertechniques,”AppliedIntelligence,
+multimodal videos,” in 2022 19th Conference on Robots and Vision vol.54,pp.2263–2276,2024.
+(CRV). IEEE,2022,pp.16–23. [53] W.L.Zhang,R.S.Jia,H.Wang,C.Y.Che,andH.M.Sun,“Aself-
+[31] P. Khosla, P. Teterwak, C. Wang, A. Sarna, Y. Tian, P. Isola, supervised learning network for student engagement recognition from
+A. Maschinot, C. Liu, and D. Krishnan, “Supervised contrastive facialexpressions,”IEEETransactionsonCircuitsandSystemsforVideo
+learning,”2020.[Online].Available:https://arxiv.org/abs/2004.11362 Technology,2024.
+[32] D. Luo, W. Cheng, Y. Wang, D. Xu, J. Ni, W. Yu, X. Zhang, [54] A. Abedi and S. S. Khan, “Engagement measurement based on facial
+Y. Liu, Y. Chen, H. Chen et al., “Time series contrastive learning landmarks and spatial-temporal graph convolutional networks,” in Pat-
+with information-aware augmentations,” in Proceedings of the AAAI ternRecognition,A.Antonacopoulos,S.Chaudhuri,R.Chellappa,C.-

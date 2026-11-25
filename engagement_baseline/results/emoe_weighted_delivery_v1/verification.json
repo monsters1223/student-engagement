@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "stage": "CPU smoke only",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "modes": [
+    "uniform",
+    "routed"
+  ],
+  "train_rows": 8,
+  "validation_rows": 16,
+  "epochs": 2,
+  "updates": 4,
+  "initialization_shared_within_seed": true,
+  "initialization_differs_between_seeds": true,
+  "completed_reuse": true,
+  "damaged_file_rejected": true,
+  "artifacts": {
+    "cmose_colab_bundle_v1.zip": "5dcf962d0375444e53cee47d10c25b2b34d5f8eb7631fcaa30bcff4f75bca697",
+    "cmose_emoe_weighted_patch_v1.zip": "a93acc5e9ba500fcd05a2bc62e6617bef8587e601b3b7b2f0adda297a2c20063"
+  },
+  "notebook_sha256": "e5025e74d6ece65a450f7b352b2c6c1b0e0e1ec80b388cb324aeec2926daffa6"
+}

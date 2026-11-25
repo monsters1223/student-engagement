@@ -1,0 +1,36 @@
+Table5 Accuracyevaluationofdifferentimbalancelearningmethodsacrossvariousbackbones.
+Rebalanced Change
+Method Baseline
+MCDL CBS LDAM MCDL CBS LDAM
+ResNet+TCN[7] 62.6% 64.0% 59.1% 63.1% +1.4%↑ -3.5%↓ +0.5%↑
+ResNet+LSTM[7] 60.2% 61.4% 54.8% 59.1% +1.2%↑ -5.4%↓ -1.1%↓
+EfficientNet+LSTM[8] 63.9% 65.0% 59.8% 63.2% +1.1%↑ -4.1%↓ -0.7%↓
+ShuffleNetv2[6] 61.2% 62.1% 57.9% 62.3% +0.9%↑ -3.3%↓ +1.1%↑
+ViT[11] 55.9% 56.1% 53.1% 56.7% +0.2%↑ -2.8%↓ +0.8%↑
+Swin-Im1K 60.8% 62.3% 54.3% 61.5% +1.5%↑ -6.5%↓ +0.7%↑
+Spatiotemporalfeature 65.0% 66.8% 59.6% 65.8% +1.8%↑ -5.4%↓ +0.8%↑
+Dual-streamfeature 66.4% 67.4% 58.1% 64.8% +1.0%↑ -8.3%↓ -1.6%↓
+Table 6 MacroF1-scoreevaluationofdifferentimbalancelearningmethodsacrossvarious
+backbones.
+Rebalanced Change
+Method Baseline
+MCDL CBS LDAM MCDL CBS LDAM
+ResNet+TCN[7] 0.355 0.421 0.323 0.420 +0.066↑ -0.032↓ +0.065↑
+ResNet+LSTM[7] 0.339 0.348 0.292 0.324 +0.009↑ -0.047↓ -0.015↓
+EfficientNet+LSTM[8] 0.367 0.436 0.332 0.346 +0.069↑ -0.035↓ -0.021↓
+ShuffleNetv2[6] 0.348 0.366 0.303 0.366 +0.018↑ -0.045↓ +0.018↑
+ViT[11] 0.287 0.304 0.272 0.317 +0.017↑ -0.015↓ +0.030↑
+Swin-Im1K 0.342 0.419 0.289 0.348 +0.077↑ -0.053↓ +0.006↑
+Spatiotemporalfeature 0.391 0.478 0.341 0.399 +0.087↑ -0.050↓ +0.008↑
+Dual-streamfeature 0.413 0.557 0.314 0.437 +0.144↑ -0.099↓ +0.024↑
+Comparing ResNet+TCN with ResNet+LSTM, this is likely because LSTM is highly
+sensitive to gradient scales during the optimization of temporal modeling. The gra-
+dient amplification effect of LDAM on minority classes easily interferes with this
+optimization stability, resulting in the lack of effective temporal features. This result
+indicates that the LDAM loss has certain dependence on the backbone’s representa-
+tion,presentinglimitationswhendealingwithclassimbalanceinlearningengagement
+recognition.
+Regarding the performance of CBS, the significant drop in accuracy and macro
+F1-score are observed across all methods. This directly indicates that in complex
+online video data, increasing the frequency of minority classes through resampling
+18

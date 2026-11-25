@@ -1,0 +1,111 @@
+Findings of the Association for Computational Linguistics: ACL 2026, pages 32950–32969
+July 2-7, 2026 ©2026 Association for Computational Linguistics
+ConSensus: Multi-Agent Collaboration for Multimodal Sensing
+Hyungjun Yoon1*
+Mohammad Malekzadeh2
+Sung-Ju Lee1
+Fahim Kawsar2,3
+Lorena Qendro2
+1KAIST
+2Nokia Bell Labs
+3University of Glasgow
+Abstract
+Large language models (LLMs) are increas-
+ingly grounded in sensor data to perceive and
+reason about human physiology and the phys-
+ical world. However, accurately interpreting
+heterogeneous multimodal sensor data remains
+a fundamental challenge.
+We show that a
+single monolithic LLM often fails to reason
+coherently across modalities, leading to in-
+complete interpretations and prior-knowledge
+bias. We introduce ConSensus, a training-free
+multi-agent collaboration framework that de-
+composes multimodal sensing tasks into spe-
+cialized, modality-aware agents. To aggregate
+agent-level interpretations, we propose a hybrid
+fusion mechanism that balances semantic aggre-
+gation, which enables cross-modal reasoning
+and contextual understanding, with statistical
+consensus, which provides robustness through
+agreement across modalities. While each ap-
+proach has complementary failure modes, their
+combination enables reliable inference under
+sensor noise and missing data.
+We evalu-
+ate ConSensus on five diverse multimodal
+sensing benchmarks, demonstrating an aver-
+age accuracy improvement of 7.1% over the
+single-agent baseline. Furthermore, ConSensus
+matches or exceeds the performance of iterative
+multi-agent debate methods while achieving a
+12.7× reduction in average fusion token cost
+through a single-round hybrid fusion protocol,
+yielding a robust and efficient solution for real-
+world multimodal sensing tasks. The source
+code is available at https://github.com/n
+okia/multi-agent-collaboration-for-m
+ultimodal-sensing.
+1
+Introduction
+Large language models (LLMs) are being ex-
+tended beyond text to perceive and reason about
+the physical world and human physiology, moti-
+vated by emerging applications in embodied in-
+*Work done during the author’s internship at Nokia Bell
+Labs. Email: hyungjun.yoon@kaist.ac.kr.
+IMU
+EEG
+TEMP
+EMG
+What is the current activity?
+Modality Agents
+Cooking. Multiple sensors 
+indicate food preparation.
+Standing + hand
+motion → cooking
+Nearby stove
+→ cooking
+Stirring something
+→ cooking
+Focused attention
+→ reading
+Semantic Fusion
+Agent
+Statistical
+Fusion Agent
+Hybrid
+Fusion Agent
+LLM
+Figure 1: Illustration of ConSensus. Modality-aware
+agents provide specialized interpretations aggregated
+via hybrid fusion for multimodal sensing.
+teractions (Driess et al., 2023) and health moni-
+toring (Kim et al., 2024). This requires LLMs
+to be systematically grounded in sensor data that
+encodes underlying motions, biosignals, and en-
+vironmental measurements. Recent studies have
+explored diverse grounding strategies, including
+transforming raw signals into descriptive or visual
+prompts (Liu et al., 2023; Yoon et al., 2024) and
+jointly aligning learned sensor encoders with LLM
+representations (Zhang et al., 2025b). In contrast
+to traditional deep learning for sensing (Radu et al.,
+2018), integration with LLMs enables the resolu-
+tion of diverse sensing tasks in an interpretable,
+training-free manner by utilizing the models’ inter-
+nal world knowledge.
+Physical and physiological tasks are inherently
+multimodal, with distinct and complementary as-
+pects captured by heterogeneous sensors (Radu
+et al., 2018). As a result, multimodal sensing is
+crucial for combining complementary information
+across modalities. It becomes particularly impor-
+tant in real-world settings where individual sen-
+sors might be unreliable or missing.
+However,
+this necessity introduces the challenge of sensor
+fusion: how to systematically integrate heteroge-
+neous modalities into a coherent decision process.
+32950

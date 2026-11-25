@@ -1,0 +1,119 @@
+Dataset
+Task
+#Classes
+Sensor modalities
+WESAD
+Affective state recognition
+3
+ACC
+ECG
+EMG
+EDA
+TEMP
+RESP ( Chest )
+ACC
+PPG
+EDA
+TEMP ( Wrist )
+SleepEDF
+Sleep stage classification
+5
+EEG ( Fpz-Cz ) EEG ( Pz-Oz ) EOG
+EMG
+RESP
+ActionSense
+Kitchen activity recognition
+5
+ACC
+ANG
+EMG ( Left arm ), ACC
+ANG
+EMG ( Right arm )
+MMFit
+Gym exercise recognition
+10
+ACC
+GYR ×( Ear
+Left wrist
+Right wrist
+Waist )
+MAG ( Waist ) HR ×( Left wrist
+Right wrist )
+PAMAP2
+Daily activity recognition
+12
+ACC
+GYR ×( Hand
+Chest
+Ankle )
+Table 3: Summary of multimodal sensing datasets and their respective sensor modalities.
+Sensor
+Extracted features
+ACC
+GYR
+Mean, std, and absolute integral for each axis (x, y, z) and magnitude. Peak frequency per axis.
+MAG
+ANG
+ECG
+PPG
+Heart rate (HR): Mean and std of HR derived from inter-beat intervals.
+HR variability (HRV): RMSSD, pNN50, TINN, and std.
+Frequency domain: Power in ULF (0.01–0.04 Hz), LF (0.04–0.15 Hz), HF (0.15–0.4 Hz), and UHF (0.4–1.0
+Hz). Total power, LF/HF ratio, relative powers, and normalized LF/HF components.
+EDA
+Mean, std, min, max, slope, and dynamic range (5 Hz low-pass filtered).
+Tonic (SCL): Mean, std, and correlation with time.
+Phasic (SCR): Mean, std, event count, sum of magnitudes, total duration, and area under curve (AUC).
+EMG
+Chain 1 (high-pass): Mean, std, dynamic range, absolute integral, median, 10th/90th percentiles. Mean/me-
+dian/peak frequency and spectral energy across seven bands (0–350 Hz).
+Chain 2 (50 Hz low-pass): Peak count, mean/std/sum of peak amplitudes, and normalized sum of amplitudes.
+RESP
+Inhalation/exhalation durations (mean, std, ratio), stretch, inspiration volume, respiration rate, and average
+cycle duration (0.1–0.35 Hz bandpass).
+TEMP
+Mean, std, min, max, slope, and dynamic range.
+EEG
+Frequency bands: Delta, theta, alpha, beta, spindle, K-complex, and sawtooth.
+Band features: Mean, std, variance, dynamic range, peak count, zero-crossing rate, variance of first-order
+difference, and absolute power (Welch’s method).
+Ratios: Delta/theta, theta/alpha, alpha/beta, and (delta+theta)/(alpha+beta).
+EOG
+Time Domain: Mean, std, variance, dynamic range, zero-crossings, and first-order difference variance.
+Eye movements: Large movement count (> 120µV within 1.5s) and difference variance (clean signal).
+Spectral: Slow (0.5–2 Hz) and rapid (2–5 Hz) power ratios relative to total power (0.5–30 Hz).
+Table 4: Summary of features extracted for different sensor types.
+A
+Dataset Details
+Overview. Table 3 summarizes the tasks and sensor
+modalities for each dataset. The datasets include
+five to eleven modalities per task, covering 12 dis-
+tinct sensor types collected from diverse devices
+and body locations, demonstrating broad diversity
+in sensing configurations.
+Data Preprocessing.
+Following the protocols
+established in the original publications (Schmidt
+et al., 2018; Kemp et al., 2000; DelPreto et al.,
+2022; Strömbäck et al., 2020; Reiss and Stricker,
+2012), raw sensor data were segmented using slid-
+ing windows. To prevent data leakage between few-
+shot examples and target samples, we employed
+non-overlapping windows (where step size equals
+window size). For WESAD, we focused on three
+affective states: baseline, stress, and amusement.
+For SleepEDF, we utilized the standard sleep stages
+(W, N1, N2, N3, and REM), excluding infrequent
+classes. In ActionSense, we grouped the labels into
+five high-level categories (spreading, peeling/slic-
+ing, jar operations, wiping, and tableware tasks) fol-
+lowing the categorization in DelPreto et al. (2022);
+“pouring” was excluded due to insufficient samples.
+We utilized data from both the left and right arm-
+bands. For MMFit, we excluded data from the left
+smartphone due to sample sparsity. For PAMAP2,
+we selected 12 of the 18 original activity classes
+(e.g., walking, cycling, ironing) that provided suffi-
+cient sample density.
+Feature Extraction. Features were extracted ac-
+32962

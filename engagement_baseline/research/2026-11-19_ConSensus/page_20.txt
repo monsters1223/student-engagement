@@ -1,0 +1,16 @@
+tics that align closely with published N1 val-
+ues. These two signals agree on light sleep
+(N1). Other modalities provide conflicting or
+weaker cues: the Pz-Oz channel suggests REM
+but its intermediate (delta+theta)/(alpha+beta)
+ratio and higher alpha/beta ratio point to noise;
+the EOG horizontal channel indicates minimal
+rapid eye movements, which is typical of both
+N1 and N2 and not decisive; the respiration sig-
+nal is consistent with N2 but respiration alone
+is a poor discriminator. Given the consensus of
+the most reliable modalities and the known un-
+reliability of single-modality cues in isolation,
+the most robust conclusion is that the subject
+is in the N1 stage.", "ANSWER":"N1"}
+32969

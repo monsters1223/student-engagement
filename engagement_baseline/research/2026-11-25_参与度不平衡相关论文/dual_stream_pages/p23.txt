@@ -1,0 +1,36 @@
+7 Conclusion
+Inthisresearch,weaddresstwocriticalchallengesinonlinestudentengagementrecog-
+nition: class imbalance and insufficient exploitation of affective cues. We propose a
+novel decoupled learning method featuring a dual-stream architecture that effectively
+synergizes spatiotemporal features with affective features. By decoupling represen-
+tation learning from classification, our method allows the dual-stream backbone to
+extract comprehensive and unbiased features from the imbalanced data distribution.
+The implementation of margin calibration in classification adaptively adjusts the
+decision boundaries, effectively mitigating the decision bias towards majority classes.
+Extensiveexperimentsconducteddemonstratetheeffectivenessandgeneralization
+of our proposed method. It achieves superior overall accuracy while simultaneously
+improving the recognition capabilities for challenging minority classes, encourag-
+ing future work to extend the decoupled learning paradigm to incorporate broader
+multimodal representations that further enhance imbalanced student engagement
+recognition.
+Declarations
+Funding
+This research was supported in part by the Philosophy and Social Science Planning
+Project of Guangdong Province under Grant GD26YJY41.
+Availability of Data and Materials
+The dataset analyzed during the current research is available in
+the Indian Institute of Technology Hyderabad (IITH) repository,
+https://people.iith.ac.in/vineethnb/resources/daisee.
+Competing Interests
+Allauthorsdeclarethattheyhavenocompetinginterests.Noneoftheauthorsofthis
+researchisregisteredtotheeditorialsystemasaneditororreviewer,norisanyauthor
+included in the editorial board members of the journal.
+Authors’ Contributions
+Wenhao Liao: design of the study, implementation of experiments and result anal-
+ysis. Yuanyuan Wang: development of the study, critical review and revision of the
+manuscript. Xinwei Zhai: data processing, assisting in the implementation of feature
+extraction. Sineng Yan: data processing, assisting in the literature review. Eugene
+Yujun Fu: development of the study, critical review and revision of the manuscript.
+Acknowledgements
+Not applicable.
+22

@@ -1,0 +1,45 @@
+methodsincludingoversampling,undersamplingandtheSyntheticMinorityOversam-
+pling Technique (SMOTE), serve as a universal preprocessing step that is compatible
+with a wide variety of algorithmic frameworks. Unlike data distribution rebalancing,
+cost-sensitive loss reweighting is assigning higher penalties for misclassification to the
+minorityclasswithinthelossfunction,whichguidesthemodeltoprioritizetheminor-
+ityclassduringtraining.Someresearchersexploredthisdirectionwithoutalteringthe
+original data distribution, thereby avoiding potential overfitting or information loss
+that may arise from resampling [7, 17].
+However,theseprevalentimbalancelearningmethodsinstudentengagementrecog-
+nition present specific limitations when applied to deep neural networks. Resampling
+frequentlyleadstooverfittingonminorityclasses[18],whileincreasingthelossweights
+for minority classes may induce instability during the optimization process, particu-
+larly in severe class imbalance [19]. Therefore, it is necessary to explore more effective
+methodsforaddressingthisissueinstudentengagementrecognition.Decoupledlearn-
+ing, as an emerging paradigm that separates representation learning from classifier
+optimization, builds on the insight of classifier-centric imbalance effects [20]. This
+two-stage paradigm enables the backbone to capture high-quality features from the
+originaldatadistributionwhileoptimizingclassifierforbalancedprediction,avoidsthe
+potential representation degradation induced by existing coupled imbalance learning
+methods, thus is more effectively alleviate the impact of class imbalance.
+In this research, we propose a novel decoupled learning method with dual-stream
+architecture that extracts and fuses both spatiotemporal and affective features for
+student engagement recognition. The overall learning process is decoupled into rep-
+resentation learning and classification. In representation learning, the backbone is
+standardlytrainedontheoriginaldatadistributiontoobtainthefusedfeature.Specif-
+ically, the spatiotemporal feature stream employs Video Transformer initialized with
+joint image-video pretraining to capture spatiotemporal information from videos of
+students’ online learning. Considering the high dimensionality of these extracted fea-
+tures,averagepoolingacrosstemporalandspatialdimensionsisthenappliedtoobtain
+theaggregatedvideorepresentationasthespatiotemporalfeature.Simultaneously,the
+affective feature stream extracts representations based on both continuous affective
+dimensions and discrete emotion categories. The features from these two streams are
+fused to construct comprehensive representations of student engagement. In classifi-
+cation, the fused features extracted by the frozen dual-stream backbone are leveraged
+to retrain the classifier through margin calibration. By focusing optimization solely
+on the classification boundary, this stage enables more balanced prediction without
+compromising representation generalization.
+Experimental results and analysis demonstrate that our method has the following
+contributions:
+•
+Effectivedual-streamfeatureofstudentengagementrecognition.Wesystematically
+integrate spatiotemporal features and affective features to construct more compre-
+hensive representations, achieving remarkable performance and improvements over
+single-stream baselines.
+3

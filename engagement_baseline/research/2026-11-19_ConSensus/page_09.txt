@@ -1,0 +1,102 @@
+ordinating interactions among multiple agents (Li
+et al., 2023; Hong et al., 2024). Prior work has
+demonstrated the effectiveness of multi-agent col-
+laboration in coding (Qian et al., 2024), scien-
+tific research (Lu et al., 2024), and tool use (Wu
+et al., 2024). Recent works employ multi-agent
+debate mechanisms to improve reasoning accuracy
+by leveraging iterative deliberation to converge on
+more robust solutions (Du et al., 2024; Liang et al.,
+2024; Chen et al., 2024; Wang et al., 2024). GAM-
+Agent (Zhang et al., 2025a) extends this direc-
+tion to multimodal visual reasoning by introducing
+uncertainty-aware control over multi-round debate.
+Nevertheless, existing frameworks are designed for
+text-centric or vision-language benchmarks, rather
+than sensor-driven settings with heterogeneous
+time-series modalities. In this work, we extend the
+scope of multi-agent collaboration to multimodal
+sensing by introducing a role-specialized frame-
+work tailored to heterogeneous sensor inputs.
+6
+Discussion
+6.1
+Practical Applications
+We present ConSensus as a practical framework
+that can be built on commodity devices such as
+smartphones, smartwatches, and earbuds. For ex-
+ample, ConSensus can support context-aware as-
+sistance by integrating IMU from smartphones and
+smartwatches to infer situations (e.g., driving, be-
+ing in the office, staying at home), and health mon-
+itoring by jointly interpreting ECG and PPG to
+provide early feedback on abnormal conditions.
+In these scenarios, synchronized sensor streams
+can be collected, segmented into recent sliding
+windows, and converted into standardized features
+using established preprocessing pipelines (Schmidt
+et al., 2018). To facilitate practical adoption, Ap-
+pendix F provides task- and modality-agnostic
+prompt configurations, allowing practitioners to
+adapt ConSensus to new applications by replac-
+ing placeholders with their own task definitions,
+modality descriptions, and sensor metadata.
+6.2
+Uncertainty-Aware Fusion
+ConSensus addresses sensor uncertainty implic-
+itly through semantic interpretation and statistical
+agreement. This enables arbitration without requir-
+ing additional supervision or external reliability
+models. At the same time, explicit reliability-aware
+fusion could further improve performance by in-
+corporating reliability signals as fusion weights.
+Promising directions include confidence-weighted
+voting, tool-augmented modality agents that es-
+timate signal quality through data processing
+tools, and historical reliability modeling when data
+streams are available. We leave these extensions
+to future work and focus here on establishing a
+general, training- and model-free hybrid reasoning
+protocol under unknown uncertainty.
+7
+Conclusion
+We propose a multi-agent collaboration framework
+for multimodal sensing that decomposes sensing
+tasks into modality-aware agents, enabling indepen-
+dent interpretation of heterogeneous sensor streams.
+Our hybrid fusion mechanism navigates the trade-
+off between semantic aggregation and statistical
+consensus of the modality-specific outputs. While
+semantic reasoning remains robust under sensor
+failures, the statistical anchor mitigates the knowl-
+edge bias often observed in LLM-based judges
+that over-prioritize specific modalities. Evaluations
+across five diverse sensing benchmarks confirm that
+ConSensus outperforms the single-agent baseline
+by an average of 7.1% in accuracy. Furthermore,
+by employing a single-round hybrid fusion pro-
+tocol, ConSensus achieves a 12.7× reduction in
+fusion token costs while matching the performance
+of state-of-the-art multi-agent debate methods. In
+conclusion, ConSensus provides a scalable, effi-
+cient, and robust solution for grounding LLMs in
+the physical world.
+Acknowledgments
+This work is partially supported by the Institute of
+Information & communications Technology Plan-
+ning & Evaluation (IITP) grant funded by the Korea
+government (MSIT) (No. RS-2025-02263169, De-
+tection and Prediction of Emerging and Undiscov-
+ered Voice Phishing). This work was also partially
+supported by the National Research Foundation
+of Korea (NRF) grant funded by the Korea gov-
+ernment (MSIT) (RS-2024-00337007). ※ MSIT:
+Ministry of Science and ICT.
+Limitations
+The scale of our experiments was constrained by
+the computational costs associated with multimodal
+sensing and multi-agent collaboration. In particular,
+processing heterogeneous sensor features through
+role-specified multi-agent collaboration incurs non-
+trivial inference overhead. To prioritize breadth
+32958

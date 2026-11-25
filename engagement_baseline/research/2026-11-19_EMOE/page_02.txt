@@ -1,0 +1,107 @@
+information each modality contains across different video
+segments, there arises modality balance dilemma in multi-
+modal learning. Additionally, when different modalities are
+fused, there tends to be a focus on invariant features [30],
+which often leads to the neglect of modality-specific as-
+pects, resulting in modality specialization disappearance.
+Existing relative methods primarily focus on naively in-
+corporating different modality information through popular
+combination techniques [36, 69], such as simple concatena-
+tion [14, 35], tensor fusion [63] and so on. Although pre-
+vious work has attempted to address the modality balance
+dilemma using approaches such as modality imbalance reg-
+ularization [11], multimodal contrastive learning[9], and hi-
+erarchical modality fusion [22, 53], these methods employ a
+unified fusion paradigm to process all samples, which fails
+to account for ❶the varying importance of different modal-
+ities for distinct samples. In fact, the differences between
+modalities in conveying information are more pronounced
+in emotion recognition compared to other multimodal learn-
+ing tasks. As shown in Fig. 1(a), individuals express emo-
+tions inconsistently across different samples using all three
+modalities. For instance, one person may express emotions
+more through text and tone, while another might use facial
+expressions more predominantly. Consequently, different
+modalities possess varying abilities to predict emotions, and
+the significance of each modality during fusion fluctuates
+based on the specific input. On the other hand, to address
+modality specialization disappearance, related methodolo-
+gies introduce various modality decoupling solutions to pre-
+serve modality-specific information [14, 29, 55], separating
+each modality into invariant and specific spaces before fu-
+sion. However, these methods often ❷overlook the predic-
+tive capability of unimodal data, as illustrated in Fig. 1(b).
+Although unimodal data may be less comprehensive, its sta-
+bility and reliability can exceed that of multimodal data in
+certain contexts [16–18, 48]. This makes it a valuable addi-
+tion to complex tasks, improving model robustness.
+In this paper, we propose Modality-Specific Enhanced
+Dynamic Emotion Experts (EMOE), which consists of two
+primary components. First, due to ❶, we consider design-
+ing a method that allows the model to autonomously learn
+the modality importance distribution for each sample. In-
+spired by the Mixture of Experts [3, 6], we introduce Mix-
+ture of Modality Experts. Here, a Router Network assesses
+the importance of each modality based on input features,
+treating each modality channel as an expert rather than a
+single network. Additionally, the dominant modalities tend
+to steer the learning process during model training, resulting
+in insufficient training of other modalities [36, 46, 47, 51]
+and an overestimation of the dominant modality’s weight.
+Therefore, we also propose an experts balancing mecha-
+nism based on router entropy loss to optimize the weight
+distribution and address modality dominance. Second, we
+propose Unimodal Distillation with Router Selection to ad-
+dress ❷. In this approach, we incorporate a single-modality
+classification head into the model and calculate the predic-
+tion loss to ensure that the unimodal features possess predic-
+tive capabilities. Subsequently, we implement one-way dis-
+tillation [10, 12, 15, 34] by aligning the multimodal predic-
+tive features with the unimodal features, weighted by their
+importance. This method allows the modality-specific fea-
+tures to guide the learning of multimodal features, ensuring
+that the prediction results consider both modality-invariant
+and modality-specific aspects.
+We conducted relevant experiments to validate this ap-
+proach. Given the similarities between Multimodal Intent
+Recognition (MIR) and MER [43, 57, 58], we applied our
+method to the MIR task. The main contributions of this
+work can be summarized as follows:
+• We tackle the challenge of modality importance varying
+across samples in fusion. Using Mixture of Modality Ex-
+perts, we derive a distinct weight distribution per sample,
+facilitating adaptive multimodal fusion.
+• Recognizing that modality fusion often neglects single
+modality predictive ability, we propose Unimodal Distil-
+lation with Router Selection. This method uses the pre-
+dictive information of each modality to guide the fused
+features, preserving modality-specific characteristics in
+the multimodal fusion.
+• We conduct experiments on various datasets, including
+CMU-MOSI [62], CMU-MOSEI [65], and MIntRec [66],
+and achieve superior or comparable results to state-of-the-
+art methods. We also extend our approach from MER to
+MIR, validating the effectiveness of our method.
+2. Related Works
+2.1. Multimodal Emotion Recognition
+Multimodal emotion recognition (MER) aims to leverage
+multiple data sources—such as visual, acoustic, and text
+modalities—to more accurately identify and classify human
+emotions. Previous work in MER [4, 56, 67, 69] can gen-
+erally be categorized into two main directions: optimizing
+modality fusion and enhancing feature representation.
+The first direction focuses on improving the integration
+of different modalities to ensure effective combination of
+complementary information [69]. Early fusion techniques
+primarily relied on simple operations like feature concate-
+nation [35]. Zadeh et al. [63] later introduced tensor fu-
+sion, which enhanced performance by using trilinear tensor
+decomposition to capture high-order interaction features.
+More recently, the focus has shifted toward neural network-
+based methods, such as MulT [44], which proposes a mul-
+timodal transformer incorporating a cross-modal attention
+mechanism to effectively learn the underlying adaptations
+and correlations between different modalities.
+However,
+14315
+Authorized licensed use limited to: Shanghai Univ of Intl Business & Economics. Downloaded on November 19,2026 at 06:55:59 UTC from IEEE Xplore.  Restrictions apply. 

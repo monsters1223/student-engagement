@@ -1,0 +1,71 @@
+{
+  "status": "passed_with_limitations",
+  "archive_sha256": "e797b3439994c5fa7bd15644221d56448d3ac131b6633bd9402c22eaeec37305",
+  "all_epochs_and_metrics_verified": true,
+  "selection_and_stopping_verified": true,
+  "frozen_reference_consistent": true,
+  "original_reference_predictions_match": true,
+  "shared_initialization_verified": true,
+  "all_epoch_sklearn_check": true,
+  "checks": {
+    "42": {
+      "inner_sha256": "c5bbe2179458920031194aca21a77efceede974a8a96e374baae74a2a44c55c2",
+      "members": 22,
+      "modes": {
+        "full": {
+          "replayed_rows": 8,
+          "max_gate_difference": 0.0
+        },
+        "half": {
+          "replayed_rows": 8,
+          "max_gate_difference": 0.0
+        },
+        "learned": {
+          "replayed_rows": 8,
+          "max_gate_difference": 4.470348358154297e-08
+        }
+      }
+    },
+    "43": {
+      "inner_sha256": "b3335052d16c15a4c9ecb5c8fa6d71fb4e44da029249d9804ac17edeb03893d4",
+      "members": 22,
+      "modes": {
+        "full": {
+          "replayed_rows": 8,
+          "max_gate_difference": 0.0
+        },
+        "half": {
+          "replayed_rows": 8,
+          "max_gate_difference": 0.0
+        },
+        "learned": {
+          "replayed_rows": 8,
+          "max_gate_difference": 1.4901161193847656e-08
+        }
+      }
+    },
+    "44": {
+      "inner_sha256": "99dbd664028016c62224a48276b0ba50fe33707ce46f35dcb112fc966f884a0e",
+      "members": 22,
+      "modes": {
+        "full": {
+          "replayed_rows": 8,
+          "max_gate_difference": 0.0
+        },
+        "half": {
+          "replayed_rows": 8,
+          "max_gate_difference": 0.0
+        },
+        "learned": {
+          "replayed_rows": 8,
+          "max_gate_difference": 5.960464477539063e-08
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Original visual best.pt bytes were not included; original SHA cannot be independently rehashed.",
+    "Frozen reference tensors reconstructed from returned checkpoints; compared across all best/resume states.",
+    "CPU replay covers eight validation rows per run; validation loss not independently recomputed from full logits."
+  ]
+}

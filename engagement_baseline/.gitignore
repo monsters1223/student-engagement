@@ -6,6 +6,9 @@ __pycache__/
 .venv/
 venv/
 .env
+.env.*
+!.env.example
+node_modules/
 
 # Raw datasets and feature caches; keep the small audit reports under version control.
 /data/*
@@ -35,3 +38,16 @@ Thumbs.db
 /results/cmose_mocorank_check_v1/
 /results/cmose_mocorank_check_v2/
 /results/cmose_joint_training_v1/
+
+# Local bundle replays and cached context inputs are generated artifacts.
+/colab/local_verification/
+/colab/bundle_smoke_cpu/
+/context_gate_inputs/
+
+# Keep concise experiment reports; full predictions and training histories stay local.
+/results/**/*
+!/results/**/
+!/results/**/*.md
+!/results/**/summary.json
+!/results/**/comparison.json
+!/results/**/verification.json

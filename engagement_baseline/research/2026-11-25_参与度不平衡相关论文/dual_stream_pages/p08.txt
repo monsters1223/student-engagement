@@ -1,0 +1,26 @@
+Motivated by this finding, they established a critical decoupled baseline by freez-
+ing the backbone trained on the original distribution and retraining the classifier via
+class-balanced sampling to recalibrate decision boundaries.
+Inthecontextofstudentengagementrecognition,prevalentmethodsforaddressing
+class imbalance rely on data distribution rebalancing or loss function reweighting. To
+alleviate the negative impacts on minority class recognition, these methods typically
+intervene in the optimization process, which is achieved by rebalancing the data dis-
+tribution through oversampling and augmentation [16], or by applying cost-sensitive
+loss reweighting such as Focal Loss [7] and weighted Cross-Entropy [17], to explicitly
+guidethemodeltofocusonlow-engagementclasses.Thesemethodscoupleimbalance
+adjustment with representation learning, which inevitably restricts the network from
+acquiring unbiased representations.
+3 Methodology
+Fig.1 Theoverallarchitectureofdecoupledlearningforimbalancedstudentengagementrecognition.
+To effectively recognize student engagement in imbalanced online learning envi-
+ronments, this research investigates a decoupled learning method that integrates
+spatiotemporal feature and affective feature. The overall architecture of our proposed
+method is illustrated in Figure 1. The learning process is divided into two stages:
+representationlearningandclassification.Inrepresentationlearning,themodelisstan-
+dardly trained on the original data distribution using the instance-balanced sampling
+and Cross-Entropy Loss. This stage focuses on optimizing the feature separability
+of each engagement, ensuring the generalization of the subsequent classification. In
+classification, the parameters of the trained backbone are frozen, and the classifier is
+retrained via margin calibration to obtain balanced logits. Finally, these calibrated
+logits are passed through Softmax to compute the confidence for each engagement.
+7

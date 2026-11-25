@@ -1,0 +1,128 @@
+Method
+WESAD
+SleepEDF
+ActionSense
+MMFit
+PAMAP2
+Avg.
+Single-Agent
+0.780 ± 0.033
+0.512 ± 0.033
+0.544 ± 0.031
+0.907 ± 0.017
+0.578 ± 0.026
+0.664 ± 0.028
+Semantic Fusion
+0.833 ± 0.030
+0.536 ± 0.032
+0.556 ± 0.031
+0.963 ± 0.011
+0.564 ± 0.026
+0.691 ± 0.026
+Statistical Fusion
+0.913 ± 0.023
+0.528 ± 0.032
+0.616 ± 0.031
+0.980 ± 0.008
+0.542 ± 0.025
+0.716 ± 0.024
+ConSensus
+0.860 ± 0.028
+0.528 ± 0.032
+0.580 ± 0.031
+0.967 ± 0.010
+0.561 ± 0.026
+0.699 ± 0.025
+Table 8: Performance under additive white Gaussian noise (AWGN) at 10 dB SNR. Results show that ConSensus
+preserves similar relative performance trends to the clean setting under moderate sensor corruption.
+SleepEDF (Kemp et al., 2000) dataset. We present
+the SYSTEM and USER prompts for each special-
+ized agent. To maintain brevity, recurring content
+or dataset-specific parameters are represented as
+placeholders (e.g., <classes>).
+Single-Agent Baseline. The system prompt as-
+signs the agent’s role and details the task context.
+The user prompt provides a one-shot example and
+the multimodal features. It mandates a structured
+JSON output to facilitate automated parsing of the
+agent’s reasoning.
+System prompt
+You are multimodal sensing agent that solves
+a sensing task.
+You have the following
+information about the task:
+Task:
+Classify
+the
+user’s
+sleep
+stage:
+<classes>, based on physiological signals
+collected from wearable sensors.
+Classes: <description of the classes>
+You will receive sensor features from multiple
+modalities,
+and you have the following
+information about the modality: {<modality
+1>: {"Data collection": <data collection
+protocol>, "Feature extraction": <feature
+extraction methods>}, <modality 2>: ...,
+(repeated for all modalities)}
+Your goal is to analyze the features and
+provide
+a
+reasoned
+answer
+using
+your
+knowledge.
+User prompt
+You have received sensor features from
+multiple modalities:
+Examples:
+Sensor values might not always align with
+your inherent knowledge due to differences
+in data collection or processing.
+So, we
+included a few labeled examples to help your
+interpretation:
+Example of <class 1>:
+- <feature name>: <value>
+- (repeated for all modality features)
+Example of <class 2>: ...
+(repeated for all examples)
+Current sample features: ...
+Please provide your answer for the task
+among <classes> and the reasoning for your
+answer. Note that the sensor features might be
+wrong due to the data collection or processing.
+You can evaluate the quality of the features by
+checking the examples you have.
+Respond
+in
+the
+following
+strict
+JSON
+format: {"REASON": "<Reasoning for the
+answer>", "ANSWER": "<Answer among
+<classes>>"}
+Do not include any additional text outside of
+the JSON.
+Modality Agents. We provide a modality agent
+prompt for EEG-Pz-Oz in the SleepEDF dataset.
+This agent has a modality-specific role while using
+the same task template as the single-agent baseline.
+It follows the same user prompt structure as the
+single-agent baseline; the only difference is that
+it includes only the EEG-Pz-Oz features instead of
+the full multimodal feature set.
+System prompt
+You are EEG-Pz-Oz agent that solves a sensing
+task.
+<task description prompt>
+User prompt
+You have received sensor features from
+EEG-Pz-Oz modality:
+<modality-specific example prompt>
+32965

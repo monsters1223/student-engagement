@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "archive_sha256": "ae95068217f11b76fd38349b57d4e052634fd96b660a4ba6c8459b730afe49c4",
+  "crc_members": 4,
+  "validation_rows": 424,
+  "runs": 3,
+  "conditions": 3,
+  "metrics_and_pairs_recomputed": true,
+  "original_VAT_predictions_match": true,
+  "visual_expert_invariant": true,
+  "cpu_replay_rows_per_condition": 8
+}

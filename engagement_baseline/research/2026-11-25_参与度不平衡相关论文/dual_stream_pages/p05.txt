@@ -1,0 +1,43 @@
+•
+Novel margin calibration in decoupled learning for class imbalance. To the best of
+our knowledge, our work is the first to address class imbalance in student engage-
+mentrecognitionfromtheperspectiveofdecoupledlearning.Byfreezingthetrained
+backboneandadaptivelyadjustingdecisionboundariesthroughmargincalibration,
+this method effectively mitigates decision bias towards majority classes.
+•
+Comprehensive evaluations on the effectiveness and generalization of the proposed
+method. Experimental results validate that our method maintains superior overall
+accuracy while improving the recognition of challenging minority classes.
+2 Related Works
+2.1 Student Engagement Recognition
+Research on student engagement recognition has evolved from traditional manual
+assessments to automated recognition methods. Before the integration of artificial
+intelligence into educational settings, researchers relied heavily on manual evalua-
+tions, including self-reports, rating scales, and observation checklists. Although these
+methodseffectivelycapturestudentengagementinsmall-scalesettings,theyareoften
+subjective and time-consuming. With the rapid expansion of online education, real-
+timeobservationforengagementassessmenthasbecomeincreasinglyimpractical.This
+pedagogicalshiftpromptedextensiveexplorationintoautomatedrecognitionmethods,
+transitioning the field into the data-driven era.
+In the early stages of student engagement recognition, constrained by limited
+data availability, researchers primarily used self-constructed or small-scale datasets.
+Inconsistencies in data collection environments and annotation standards resulted in
+insufficient model generalization and unfair baseline comparisons. Considering these
+limitations, the large-scale public video dataset specifically designed for online learn-
+ingwasintroduced,providingareplicablebenchmarkfortheevaluationofalgorithms
+[21]. Researchers have extensively explored automated student engagement recogni-
+tion based on hand-crafted representations or deep learning architectures, such as
+Convolutional Neural Network (CNN) and Transformer.
+2.1.1 Hand-Crafted Representations
+The methods of student engagement recognition based on hand-crafted features are
+driven by prior knowledge, where researchers manually design and extract features
+that represent engagement according to disciplinary foundations such as pedagogi-
+cal and psychological theories. These features are subsequently fed into classifiers for
+automated identification, which commonly include Support Vector Machine (SVM),
+Random Forests (RF), and Hidden Markov Models (HMM). The methods based on
+hand-crafted features present significant advantages in interpretability. For instance,
+early studies demonstrated the effectiveness of extracting Facial Action Units (FAUs)
+to correlate expressions with student engagement [22]. Building on this, [23] proposed
+a more comprehensive representation by integrating multi-dimensional behavioral
+dynamics, including gaze tracking, FAUs, and head posture. Recognizing the deep
+4

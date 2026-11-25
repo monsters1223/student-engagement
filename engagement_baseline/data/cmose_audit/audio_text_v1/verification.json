@@ -1,0 +1,1924 @@
+{
+  "status": "passed",
+  "checks": 479,
+  "sample_rows_checked": 12197,
+  "details": [
+    {
+      "check": "unique manifest IDs",
+      "passed": true
+    },
+    {
+      "check": "row count equals reported total",
+      "passed": true
+    },
+    {
+      "check": "current script matches recorded hash",
+      "passed": true
+    },
+    {
+      "check": "all/all denominator",
+      "passed": true
+    },
+    {
+      "check": "all/all/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "all/all/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "all/all/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "all/all/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "all/all/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "all/all/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "all/all/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "all/all/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "all/all/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "all/all/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "all/all/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "all/all/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "all/all/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "all/all/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "all/all/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "all/all/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "all/all/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "all/all/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "all/all/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "all/all/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "all/all/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "all/all/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "all/0 denominator",
+      "passed": true
+    },
+    {
+      "check": "all/0/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "all/0/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "all/0/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "all/0/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "all/0/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "all/0/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "all/0/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "all/0/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "all/0/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "all/0/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "all/0/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "all/0/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "all/0/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "all/0/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "all/0/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "all/0/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "all/0/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "all/0/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "all/0/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "all/0/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "all/0/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "all/0/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "all/1 denominator",
+      "passed": true
+    },
+    {
+      "check": "all/1/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "all/1/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "all/1/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "all/1/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "all/1/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "all/1/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "all/1/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "all/1/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "all/1/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "all/1/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "all/1/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "all/1/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "all/1/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "all/1/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "all/1/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "all/1/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "all/1/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "all/1/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "all/1/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "all/1/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "all/1/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "all/1/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "all/2 denominator",
+      "passed": true
+    },
+    {
+      "check": "all/2/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "all/2/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "all/2/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "all/2/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "all/2/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "all/2/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "all/2/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "all/2/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "all/2/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "all/2/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "all/2/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "all/2/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "all/2/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "all/2/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "all/2/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "all/2/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "all/2/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "all/2/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "all/2/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "all/2/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "all/2/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "all/2/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "all/3 denominator",
+      "passed": true
+    },
+    {
+      "check": "all/3/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "all/3/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "all/3/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "all/3/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "all/3/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "all/3/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "all/3/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "all/3/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "all/3/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "all/3/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "all/3/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "all/3/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "all/3/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "all/3/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "all/3/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "all/3/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "all/3/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "all/3/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "all/3/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "all/3/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "all/3/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "all/3/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "train/all denominator",
+      "passed": true
+    },
+    {
+      "check": "train/all/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "train/all/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "train/all/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "train/all/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "train/all/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "train/all/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "train/all/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "train/all/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "train/all/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "train/all/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "train/all/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "train/all/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "train/all/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "train/all/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "train/all/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "train/all/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "train/all/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "train/all/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "train/all/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "train/all/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "train/all/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "train/all/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "train/0 denominator",
+      "passed": true
+    },
+    {
+      "check": "train/0/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "train/0/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "train/0/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "train/0/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "train/0/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "train/0/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "train/0/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "train/0/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "train/0/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "train/0/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "train/0/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "train/0/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "train/0/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "train/0/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "train/0/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "train/0/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "train/0/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "train/0/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "train/0/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "train/0/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "train/0/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "train/0/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "train/1 denominator",
+      "passed": true
+    },
+    {
+      "check": "train/1/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "train/1/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "train/1/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "train/1/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "train/1/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "train/1/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "train/1/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "train/1/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "train/1/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "train/1/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "train/1/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "train/1/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "train/1/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "train/1/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "train/1/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "train/1/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "train/1/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "train/1/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "train/1/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "train/1/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "train/1/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "train/1/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "train/2 denominator",
+      "passed": true
+    },
+    {
+      "check": "train/2/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "train/2/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "train/2/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "train/2/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "train/2/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "train/2/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "train/2/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "train/2/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "train/2/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "train/2/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "train/2/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "train/2/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "train/2/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "train/2/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "train/2/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "train/2/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "train/2/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "train/2/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "train/2/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "train/2/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "train/2/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "train/2/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "train/3 denominator",
+      "passed": true
+    },
+    {
+      "check": "train/3/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "train/3/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "train/3/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "train/3/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "train/3/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "train/3/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "train/3/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "train/3/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "train/3/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "train/3/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "train/3/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "train/3/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "train/3/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "train/3/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "train/3/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "train/3/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "train/3/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "train/3/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "train/3/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "train/3/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "train/3/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "train/3/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "validation/all denominator",
+      "passed": true
+    },
+    {
+      "check": "validation/all/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "validation/all/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "validation/all/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "validation/all/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "validation/all/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "validation/all/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "validation/all/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "validation/all/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "validation/all/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "validation/all/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "validation/all/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "validation/all/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "validation/all/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "validation/all/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "validation/all/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "validation/all/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "validation/all/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "validation/all/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "validation/all/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "validation/all/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "validation/all/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "validation/all/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "validation/0 denominator",
+      "passed": true
+    },
+    {
+      "check": "validation/0/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "validation/0/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "validation/0/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "validation/0/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "validation/0/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "validation/0/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "validation/0/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "validation/0/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "validation/0/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "validation/0/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "validation/0/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "validation/0/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "validation/0/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "validation/0/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "validation/0/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "validation/0/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "validation/0/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "validation/0/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "validation/0/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "validation/0/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "validation/0/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "validation/0/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "validation/1 denominator",
+      "passed": true
+    },
+    {
+      "check": "validation/1/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "validation/1/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "validation/1/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "validation/1/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "validation/1/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "validation/1/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "validation/1/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "validation/1/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "validation/1/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "validation/1/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "validation/1/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "validation/1/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "validation/1/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "validation/1/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "validation/1/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "validation/1/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "validation/1/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "validation/1/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "validation/1/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "validation/1/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "validation/1/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "validation/1/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "validation/2 denominator",
+      "passed": true
+    },
+    {
+      "check": "validation/2/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "validation/2/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "validation/2/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "validation/2/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "validation/2/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "validation/2/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "validation/2/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "validation/2/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "validation/2/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "validation/2/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "validation/2/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "validation/2/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "validation/2/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "validation/2/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "validation/2/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "validation/2/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "validation/2/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "validation/2/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "validation/2/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "validation/2/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "validation/2/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "validation/2/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "validation/3 denominator",
+      "passed": true
+    },
+    {
+      "check": "validation/3/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "validation/3/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "validation/3/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "validation/3/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "validation/3/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "validation/3/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "validation/3/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "validation/3/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "validation/3/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "validation/3/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "validation/3/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "validation/3/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "validation/3/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "validation/3/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "validation/3/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "validation/3/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "validation/3/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "validation/3/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "validation/3/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "validation/3/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "validation/3/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "validation/3/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "test/all denominator",
+      "passed": true
+    },
+    {
+      "check": "test/all/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "test/all/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "test/all/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "test/all/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "test/all/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "test/all/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "test/all/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "test/all/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "test/all/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "test/all/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "test/all/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "test/all/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "test/all/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "test/all/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "test/all/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "test/all/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "test/all/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "test/all/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "test/all/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "test/all/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "test/all/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "test/all/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "test/0 denominator",
+      "passed": true
+    },
+    {
+      "check": "test/0/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "test/0/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "test/0/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "test/0/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "test/0/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "test/0/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "test/0/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "test/0/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "test/0/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "test/0/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "test/0/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "test/0/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "test/0/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "test/0/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "test/0/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "test/0/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "test/0/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "test/0/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "test/0/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "test/0/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "test/0/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "test/0/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "test/1 denominator",
+      "passed": true
+    },
+    {
+      "check": "test/1/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "test/1/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "test/1/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "test/1/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "test/1/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "test/1/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "test/1/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "test/1/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "test/1/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "test/1/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "test/1/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "test/1/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "test/1/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "test/1/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "test/1/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "test/1/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "test/1/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "test/1/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "test/1/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "test/1/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "test/1/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "test/1/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "test/2 denominator",
+      "passed": true
+    },
+    {
+      "check": "test/2/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "test/2/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "test/2/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "test/2/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "test/2/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "test/2/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "test/2/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "test/2/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "test/2/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "test/2/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "test/2/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "test/2/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "test/2/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "test/2/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "test/2/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "test/2/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "test/2/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "test/2/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "test/2/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "test/2/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "test/2/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "test/2/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "test/3 denominator",
+      "passed": true
+    },
+    {
+      "check": "test/3/feature_record_present",
+      "passed": true
+    },
+    {
+      "check": "test/3/feature_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "test/3/metadata_record_present",
+      "passed": true
+    },
+    {
+      "check": "test/3/metadata_record_present rate",
+      "passed": true
+    },
+    {
+      "check": "test/3/bert_valid",
+      "passed": true
+    },
+    {
+      "check": "test/3/bert_valid rate",
+      "passed": true
+    },
+    {
+      "check": "test/3/ac6_valid",
+      "passed": true
+    },
+    {
+      "check": "test/3/ac6_valid rate",
+      "passed": true
+    },
+    {
+      "check": "test/3/transcript_nonempty",
+      "passed": true
+    },
+    {
+      "check": "test/3/transcript_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "test/3/raw_acoustics_nonempty",
+      "passed": true
+    },
+    {
+      "check": "test/3/raw_acoustics_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "test/3/audio_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "test/3/audio_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "test/3/text_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "test/3/text_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "test/3/joint_visual_available",
+      "passed": true
+    },
+    {
+      "check": "test/3/joint_visual_available rate",
+      "passed": true
+    },
+    {
+      "check": "test/3/released_avt_observed_mask",
+      "passed": true
+    },
+    {
+      "check": "test/3/released_avt_observed_mask rate",
+      "passed": true
+    },
+    {
+      "check": "test/3/chatroom_nonempty",
+      "passed": true
+    },
+    {
+      "check": "test/3/chatroom_nonempty rate",
+      "passed": true
+    },
+    {
+      "check": "all row-level masks recomputed",
+      "passed": true
+    },
+    {
+      "check": "empty transcript count",
+      "passed": true
+    },
+    {
+      "check": "empty transcript unique bert",
+      "passed": true
+    },
+    {
+      "check": "empty transcript unique ac6",
+      "passed": true
+    },
+    {
+      "check": "issue total",
+      "passed": true
+    },
+    {
+      "check": "supplemental IDs preserve every sample",
+      "passed": true
+    },
+    {
+      "check": "explicit modality states",
+      "passed": true
+    },
+    {
+      "check": "unknown state equals missing metadata",
+      "passed": true
+    },
+    {
+      "check": "metadata_label_conflict",
+      "passed": true
+    },
+    {
+      "check": "frame_range_conflict",
+      "passed": true
+    },
+    {
+      "check": "shared_audio_same_clip",
+      "passed": true
+    },
+    {
+      "check": "shared_audio_cross_split",
+      "passed": true
+    },
+    {
+      "check": "shared acoustic group total",
+      "passed": true
+    },
+    {
+      "check": "cross split acoustic groups",
+      "passed": true
+    },
+    {
+      "check": "shared groups sample totals",
+      "passed": true
+    },
+    {
+      "check": "unique IDs per shared group",
+      "passed": true
+    }
+  ],
+  "scope": "Independent aggregation/mask checks on saved evidence; not a second raw 9 GB parse or manual content validation."
+}

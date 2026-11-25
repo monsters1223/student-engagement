@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "path": "D:\\CV论文\\engagement_baseline\\data\\cmose_raw_data\\final_data_1.json",
+      "matches_scan_source": true
+    },
+    {
+      "path": "D:\\CV论文\\engagement_baseline\\data\\cmose_raw_data\\new_bert_ac_dict.json",
+      "matches_scan_source": true
+    },
+    {
+      "path": "D:\\CV论文\\engagement_baseline\\data\\cmose_raw_data\\label_results_w_audio_final.json",
+      "matches_scan_source": true
+    },
+    {
+      "path": "D:\\CV论文\\engagement_baseline\\data\\cmose_audit\\manifest.csv",
+      "matches_scan_source": true
+    },
+    {
+      "path": "D:\\CV论文\\engagement_baseline\\data\\cmose_audit\\visual_cache\\manifest.csv",
+      "matches_scan_source": true
+    }
+  ]
+}

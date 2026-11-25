@@ -1,0 +1,115 @@
+OpenAI, :, Sandhini Agarwal, Lama Ahmad, Jason
+Ai, Sam Altman, Andy Applebaum, Edwin Arbus,
+Rahul K. Arora, Yu Bai, Bowen Baker, Haiming Bao,
+Boaz Barak, Ally Bennett, Tyler Bertao, Nivedita
+Brett, Eugene Brevdo, Greg Brockman, Sebastien
+Bubeck, and 108 others. 2025. gpt-oss-120b & gpt-
+oss-20b model card. Preprint, arXiv:2508.10925.
+Xiaomin Ouyang and Mani Srivastava. 2024. Llmsense:
+Harnessing llms for high-level reasoning over spa-
+tiotemporal sensor traces. In 2024 IEEE 3rd Work-
+shop on Machine Learning on Edge in Sensor Sys-
+tems (SenSys-ML), pages 9–14.
+Chen Qian, Wei Liu, Hongzhang Liu, Nuo Chen, Yufan
+Dang, Jiahao Li, Cheng Yang, Weize Chen, Yusheng
+Su, Xin Cong, Juyuan Xu, Dahai Li, Zhiyuan Liu,
+and Maosong Sun. 2024. ChatDev: Communicative
+agents for software development. In Proceedings
+of the 62nd Annual Meeting of the Association for
+Computational Linguistics (Volume 1: Long Papers),
+pages 15174–15186, Bangkok, Thailand. Association
+for Computational Linguistics.
+Valentin Radu, Catherine Tong, Sourav Bhattacharya,
+Nicholas D. Lane, Cecilia Mascolo, Mahesh K. Ma-
+rina, and Fahim Kawsar. 2018. Multimodal deep
+learning for activity and context recognition. Proc.
+ACM Interact. Mob. Wearable Ubiquitous Technol.,
+1(4).
+Attila Reiss and Didier Stricker. 2012. Introducing a
+new benchmarked dataset for activity monitoring.
+In 2012 16th International Symposium on Wearable
+Computers, pages 108–109.
+Philip Schmidt, Attila Reiss, Robert Duerichen, Claus
+Marberger, and Kristof Van Laerhoven. 2018. In-
+troducing wesad, a multimodal dataset for wearable
+stress and affect detection. In Proceedings of the
+20th ACM International Conference on Multimodal
+Interaction, ICMI ’18, page 400–408, New York, NY,
+USA. Association for Computing Machinery.
+Leming Shen, Qiang Yang, Yuanqing Zheng, and Mo Li.
+2025.
+AutoIOT: LLM-Driven Automated Natural
+Language Programming for AIoT Applications, page
+468–482. Association for Computing Machinery,
+New York, NY, USA.
+David Strömbäck, Sangxia Huang, and Valentin Radu.
+2020. Mm-fit: Multimodal deep learning for auto-
+matic exercise logging across sensing devices. Proc.
+ACM Interact. Mob. Wearable Ubiquitous Technol.,
+4(4).
+Jindong Wang, Yiqiang Chen, Shuji Hao, Xiaohui Peng,
+and Lisha Hu. 2019. Deep learning for sensor-based
+activity recognition: A survey. Pattern Recognition
+Letters, 119:3–11. Deep Learning for Pattern Recog-
+nition.
+Qineng Wang, Zihao Wang, Ying Su, Hanghang Tong,
+and Yangqiu Song. 2024. Rethinking the bounds of
+LLM reasoning: Are multi-agent discussions the key?
+In Proceedings of the 62nd Annual Meeting of the
+Association for Computational Linguistics (Volume 1:
+Long Papers), pages 6106–6131, Bangkok, Thailand.
+Association for Computational Linguistics.
+Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc V Le,
+Ed H. Chi, Sharan Narang, Aakanksha Chowdhery,
+and Denny Zhou. 2023. Self-consistency improves
+chain of thought reasoning in language models. In
+The Eleventh International Conference on Learning
+Representations.
+Qingyun Wu, Gagan Bansal, Jieyu Zhang, Yiran Wu,
+Beibin Li, Erkang Zhu, Li Jiang, Xiaoyun Zhang,
+Shaokun Zhang, Jiale Liu, Ahmed Hassan Awadallah,
+Ryen W White, Doug Burger, and Chi Wang. 2024.
+Autogen: Enabling next-gen LLM applications via
+multi-agent conversations. In First Conference on
+Language Modeling.
+Huatao Xu, Liying Han, Qirui Yang, Mo Li, and Mani
+Srivastava. 2024. Penetrative ai: Making llms com-
+prehend the physical world. In ACL (Findings), pages
+7324–7341.
+Xin Xu, Bei Zhang, Tingting Xu, and Junyi Tang. 2025.
+An effective and interpretable sleep stage classifica-
+tion approach using multi-domain electroencephalo-
+gram and electrooculogram features. Bioengineering,
+12(3).
+Hyungjun Yoon, Biniyam Aschalew Tolera, Taesik
+Gong, Kimin Lee, and Sung-Ju Lee. 2024. By my
+eyes: Grounding multimodal large language models
+with sensor data via visual prompting. In Proceed-
+ings of the 2024 Conference on Empirical Methods
+in Natural Language Processing, pages 2219–2241,
+Miami, Florida, USA. Association for Computational
+Linguistics.
+Xiaofan Yu, Lanxiang Hu, Benjamin Reichman, Dy-
+lan Chu, Rushil Chandrupatla, Xiyuan Zhang, Larry
+Heck, and Tajana S. Rosing. 2025. Sensorchat: An-
+swering qualitative and quantitative questions dur-
+ing long-term multimodal sensor interactions. Proc.
+ACM Interact. Mob. Wearable Ubiquitous Technol.,
+9(3).
+Jusheng Zhang, Yijia Fan, Wenjun Lin, Ruiqi Chen,
+Haoyi Jiang, Wenhao Chai, Jian Wang, and Keze
+Wang. 2025a.
+GAM-agent: Game-theoretic and
+uncertainty-aware collaboration for complex visual
+reasoning. In The Thirty-ninth Annual Conference
+on Neural Information Processing Systems.
+Yuwei Zhang, Kumar Ayush, Siyuan Qiao, A. Ali Hey-
+dari, Girish Narayanswamy, Maxwell A Xu, Ahmed
+Metwally, Jinhua Xu, Jake Garrison, Xuhai Xu, Tim
+Althoff, Yun Liu, Pushmeet Kohli, Jiening Zhan,
+Mark Malhotra, Shwetak Patel, Cecilia Mascolo, Xin
+Liu, Daniel McDuff, and Yuzhe Yang. 2025b. Sen-
+sorLM: Learning the language of wearable sensors.
+In The Thirty-ninth Annual Conference on Neural
+Information Processing Systems.
+32961

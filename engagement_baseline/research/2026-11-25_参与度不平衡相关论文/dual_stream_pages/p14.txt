@@ -1,0 +1,39 @@
+5 Experimental Results and Analysis
+5.1 Representation Learning Analysis
+5.1.1 Effectiveness of Dual-Stream Feature
+Tovalidatetheeffectivenessoftheproposeddual-streamfeature,weconductcompara-
+tiveexperimentswithexistingadvancedCNN-basedandTransformer-basedmethods,
+as well as ablation studies on both spatiotemporal feature and affective feature. The
+results are presented in Table 2.
+Table 2 Performancecomparisonofdifferentmethods.
+Type Method Accuracy
+ResNet+TCN[7] 62.6%
+ResNet+LSTM[7] 60.2%
+CNN-based
+EfficientNet+LSTM[8] 63.9%
+ShuffleNetv2[6] 61.2%
+ViT[11] 55.9%
+Transformer-based EngageFormer[9] 63.9%
+ViViT[10] 63.9%
+Swin-Im1K 60.8%
+Spatiotemporalfeature 65.0%
+Ours
+Affectivefeature 61.3%
+Dual-streamfeature 66.4%
+*Swin-Im1KreferstotheVideoSwinTransformerpretrainedonImageNet-
+1K.
+In comparative experiments, it can be observed that the proposed dual-stream
+feature achieves the overall accuracy of 66.4%, consistently outperforming all CNN-
+based and Transformer-based compared methods. Specifically, compared to the best
+baselinemethodsuchasEfficientNet+LSTM,EngageFormer,andViViT,ourmethod
+realizes significant improvement of 2.5%.
+ForCNN-basedmethods,architecturesthatcombinespatialfeatureextractorwith
+temporal sequence network (e.g., ResNet+TCN and EfficientNet+LSTM) demon-
+strate acceptable performance, peaking at 63.9%. Their performance bottleneck may
+be attributed to the local reception limitations of convolution networks when mod-
+eling the global context of the learning process, coupled with the lack of affective
+information critical for fine-grained engagement understanding.
+The results of Transformer-based methods highlight the critical role of temporal
+dynamics.Specifically,theimage-basedarchitectureViTachievesthelowestaccuracy
+of55.9%,revealingthattrainingsolelyonstaticframesmayseverelyrestrictaccuracy
+13

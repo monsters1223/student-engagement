@@ -1,0 +1,13 @@
+﻿split,label_id,audio_and_text_observed,audio_observed_text_empty,metadata_unknown,no_speech_marked
+test,0,14,0,0,21
+test,1,41,0,1,179
+test,2,161,0,33,653
+test,3,68,0,7,43
+train,0,72,0,2,176
+train,1,314,0,19,1258
+train,2,1134,0,211,4754
+train,3,479,0,41,323
+validation,0,16,0,0,46
+validation,1,80,0,5,312
+validation,2,288,1,54,1181
+validation,3,115,0,13,82

@@ -1,0 +1,128 @@
+[31] Zhentao Liu, Min Wu, Weihua Cao, Luefeng Chen, Jianping
+Xu, Ri Zhang, Mengtian Zhou, and Junwei Mao. A facial
+expression emotion recognition based human-robot interac-
+tion system. IEEE/CAA Journal of Automatica Sinica, 4(4):
+668–676, 2017. 1
+[32] Zhun
+Liu,
+Ying
+Shen,
+Varun
+Bharadhwaj
+Lakshmi-
+narasimhan, Paul Pu Liang, Amir Zadeh, and Louis-
+Philippe Morency.
+Efficient low-rank multimodal fusion
+with modality-specific factors. In ACL, 2018. 6
+[33] Prem Melville, Wojciech Gryc, and Richard D Lawrence.
+Sentiment analysis of blogs by combining lexical knowledge
+with text classification. In KDD, pages 1275–1284, 2009. 1
+[34] Seyed Iman Mirzadeh, Mehrdad Farajtabar, Ang Li, Nir
+Levine, Akihiro Matsukawa, and Hassan Ghasemzadeh. Im-
+proved knowledge distillation via teacher assistant. In AAAI,
+pages 5191–5198, 2020. 2
+[35] Louis-Philippe Morency, Rada Mihalcea, and Payal Doshi.
+Towards multimodal sentiment analysis: Harvesting opin-
+ions from the web. In ICMI, pages 169–176, 2011. 2
+[36] Xiaokang Peng, Yake Wei, Andong Deng, Dong Wang, and
+Di Hu. Balanced multimodal learning via on-the-fly gradient
+modulation. In CVPR, pages 8238–8247, 2022. 2, 3
+[37] Jeffrey Pennington, Richard Socher, and Christopher D Man-
+ning.
+Glove: Global vectors for word representation.
+In
+EMNLP, pages 1532–1543, 2014. 6
+[38] Sintija Petrovica, Alla Anohina-Naumeca, and Hazim Kemal
+Ekenel. Emotion recognition in affective tutoring systems:
+Collection of ground-truth data. Procedia Computer Science,
+104:437–444, 2017. 1
+[39] Hai Pham, Paul Pu Liang, Thomas Manzini, Louis-Philippe
+Morency, and Barnab´as P´oczos. Found in translation: Learn-
+ing robust joint representations by cyclic translations be-
+tween modalities. In AAAI, pages 6892–6899, 2019. 6
+[40] Soujanya Poria, Devamanyu Hazarika, Navonil Majumder,
+and Rada Mihalcea. Beneath the tip of the iceberg: Current
+challenges and new directions in sentiment analysis research.
+pages 108–132. IEEE, 2020. 1
+[41] Wasifur Rahman, Md Kamrul Hasan, Sangwu Lee, Amir
+Zadeh, Chengfeng Mao, Louis-Philippe Morency, and Ehsan
+Hoque.
+Integrating multimodal information in large pre-
+trained transformers. In ACL, page 2359. NIH Public Access,
+2020. 6
+[42] Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy
+Davis, Quoc Le, Geoffrey Hinton, and Jeff Dean. Outra-
+geously large neural networks: The sparsely-gated mixture-
+of-experts layer. arXiv preprint arXiv:1701.06538, 2017. 3
+[43] Kaili Sun, Zhiwen Xie, Mang Ye, and Huyin Zhang. Contex-
+tual augmented global contrast for multimodal intent recog-
+nition. In CVPR, pages 26963–26973, 2024. 2, 6
+[44] Yao-Hung Hubert Tsai, Shaojie Bai, Paul Pu Liang, J Zico
+Kolter, Louis-Philippe Morency, and Ruslan Salakhutdinov.
+Multimodal transformer for unaligned multimodal language
+sequences. In ACL, 2019. 2, 3, 6
+[45] Yao-Hung Hubert Tsai, Paul Pu Liang, Amir Zadeh, Louis-
+Philippe Morency, and Ruslan Salakhutdinov. Learning fac-
+torized multimodal representations. In ICLR, 2019. 6
+[46] An Wang, Xingwu Sun, Ruobing Xie, Shuaipeng Li, Jiaqi
+Zhu, Zhen Yang, Pinxue Zhao, JN Han, Zhanhui Kang, Di
+Wang, et al. Hmoe: Heterogeneous mixture of experts for
+language modeling. arXiv preprint arXiv:2408.10681, 2024.
+2
+[47] Lean Wang, Huazuo Gao, Chenggang Zhao, Xu Sun, and
+Damai Dai. Auxiliary-loss-free load balancing strategy for
+mixture-of-experts. arXiv preprint arXiv:2408.15664, 2024.
+2
+[48] Weiyao Wang, Du Tran, and Matt Feiszli. What makes train-
+ing multi-modal classification networks hard?
+In CVPR,
+pages 12695–12705, 2020. 2
+[49] Yake Wei and Di Hu.
+Mmpareto: Boosting multimodal
+learning with innocent unimodal assistance. arXiv preprint
+arXiv:2405.17730, 2024. 3
+[50] Yake Wei, Ruoxuan Feng, Zihe Wang, and Di Hu. Enhancing
+multimodal cooperation via sample-level modality valuation.
+In CVPR, pages 27338–27347, 2024. 3
+[51] Yake Wei, Siwei Li, Ruoxuan Feng, and Di Hu. Diagnosing
+and re-learning for balanced multimodal learning. In ECCV,
+pages 71–86. Springer, 2025. 2, 3
+[52] Jennifer Williams, Steven Kleinegesse, Ramona Comanescu,
+and Oana Radu. Recognizing emotions in video using multi-
+modal dnn feature fusion. In Challenge-HML, pages 11–19,
+2018. 6
+[53] Xinyu Xie, Yawen Cui, Tao Tan, Xubin Zheng, and Zitong
+Yu. Fusionmamba: Dynamic feature enhancement for mul-
+timodal image fusion with mamba. Visual Intelligence, 2(1):
+37, 2024. 2
+[54] Yingjia Xu, Mengxia Wu, Zixin Guo, Min Cao, Mang Ye,
+and Jorma Laaksonen. Efficient text-to-video retrieval via
+multi-modal multi-tagger derived pre-screening. Visual In-
+telligence, 3(1):1–13, 2025. 1
+[55] Dingkang Yang, Shuai Huang, Haopeng Kuang, Yangtao Du,
+and Lihua Zhang. Disentangled representation learning for
+multimodal emotion recognition. In ACM MM, pages 1642–
+1651, 2022. 2
+[56] Dingkang Yang, Zhaoyu Chen, Yuzheng Wang, Shunli
+Wang, Mingcheng Li, Siao Liu, Xiao Zhao, Shuai Huang,
+Zhiyan Dong, Peng Zhai, et al. Context de-confounded emo-
+tion recognition. In CVPR, pages 19005–19015, 2023. 2
+[57] Qu Yang, Mang Ye, and Dacheng Tao.
+Synergy of sight
+and semantics: visual intention understanding with clip. In
+ECCV, pages 144–160. Springer, 2024. 2
+[58] Qu Yang, Qinghongya Shi, Tongxin Wang, and Mang Ye.
+Uncertain multimodal intention and emotion understanding
+in the wild. In CVPR, 2025. 2
+[59] Mang Ye, Jianbing Shen, Gaojie Lin, Tao Xiang, Ling
+Shao, and Steven CH Hoi.
+Deep learning for person re-
+identification: A survey and outlook. IEEE transactions on
+pattern analysis and machine intelligence, 44(6):2872–2893,
+2021. 1
+[60] Wenmeng Yu, Hua Xu, Ziqi Yuan, and Jiele Wu. Learning
+modality-specific representations with self-supervised multi-
+task learning for multimodal sentiment analysis. In AAAI,
+pages 10790–10797, 2021. 6
+14323
+Authorized licensed use limited to: Shanghai Univ of Intl Business & Economics. Downloaded on November 19,2026 at 06:55:59 UTC from IEEE Xplore.  Restrictions apply. 

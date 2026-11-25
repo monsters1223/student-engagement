@@ -1,0 +1,29 @@
+3.1 Representation Learning
+Video is utilized as input for its accessibility and informativeness in online learning
+environments. The input video is sent to two different streams to extract spatiotem-
+poral feature and affective feature. The overall architecture of representation learning
+is illustrated in Figure 2.
+Fig. 2 Theoverallarchitectureofdual-streamrepresentationlearningnetwork.
+3.1.1 Spatiotemporal Feature Stream
+Video Swin Transformer [37] is adopted as the backbone. Its shifted window atten-
+tion mechanism enables cross-window interaction, capturing both global and local
+features while maintaining linear computational complexity, thus contributing to the
+applicability in real online environments.
+For improving the adaptability of the model to both static and dynamic videos,
+theBERTPretrainingofVideoTransformers(BEVT)[38]frameworkisintroducedto
+provideVideoSwinTransformerwithinitializationweightsjointlypretrainedonlarge-
+scale image and video datasets. This framework adopts a collaborative dual-stream
+architecture: the image stream performs masked image modeling on ImageNet-1K
+to focus on learning generalized spatial priors, while the video stream shares partial
+network parameters and jointly optimizes the masked modeling of images and videos
+on Kinetics-400.
+WethenadaptthepretrainedVideoSwinTransformertoextracthigh-dimensional
+features from videos. Specifically, the output of the last layer (stage 4) is taken as
+the video representation. This output preserves the global and local spatiotemporal
+information of the original video, thus providing a comprehensive understanding of
+the students’ dynamic learning behaviors, which can be expressed as:
+f
+∈RT′×H′×W′×C
+(1)
+video
+8

@@ -1,0 +1,91 @@
+<modality-specific sample prompt>
+<instruction prompt>
+<formatting prompt>
+Semantic Fusion Agent. We assign the role of a
+fusion agent and instruct it to aggregate multiple
+outputs from the modality agents to solve the task.
+The outputs from all modality agents are merged
+and passed to the prompt. It is then instructed to
+generate a final output based on its own knowledge
+and expertise.
+System prompt
+You are a fusion agent that solves a multimodal
+sensing task based on interpretations from
+multiple sensing agents.
+<task description prompt>
+You will receive reasonings and answers from
+multiple agents based on their interpretations
+of different modalities. Your goal is to provide
+a final reasoned answer for the task.
+User prompt
+You have received responses from multiple
+sensing agents:
+{"EEG-Fpz-Cz": <modality agent output>,
+"EMG-submental":
+..., (repeated for all
+modality agents)}
+Using your own knowledge and expertise,
+analyze the reasonings and answers and
+provide a final reasoned answer.
+<formatting prompt>
+Statistical Fusion Agent. The statistical fusion
+agent shares the same system prompt as the seman-
+tic fusion agent but utilizes a distinct user prompt.
+It is provided with the <majority-voted answer>
+and tasked with justifying this consensus by iden-
+tifying potential failure modes in the dissenting
+modality agents.
+User prompt
+You have received responses from multiple
+sensing agents:
+<responses from modality agents>
+You are on the side that the correct answer
+is <majority-voted
+answer> which is
+the majority answer.
+Based on the given
+reasonings and answers, provide a final
+reasoned answer for the task.
+For agents who provided different answers
+from <majority-voted
+answer>, explain
+why their reasoning is likely affected by
+noise or unreliable signal interpretation. Stay
+consistent with the position that the correct
+answer is likely <majority-voted answer>.
+<formatting prompt>
+Hybrid Fusion Agent. The hybrid fusion agent is
+guided by a system prompt that assigns it the role
+of a coordinator for reconciling the outputs of the
+fusion agents. It is provided with (i) the modality
+agents’ outputs and (ii) the responses from both
+semantic and statistical fusion agents. Its task is
+to evaluate these responses and provide the final
+consolidated output.
+System prompt
+You are a coordinator agent that solves a multi-
+modal sensing task based on interpretations
+from multiple sensing agents.
+<task description prompt>
+You will receive reasonings and answers from
+multiple agents, each interpreting different
+modalities, as well as two fusion agents that
+have already aggregated these responses in
+different ways. Your goal is to coordinate the
+responses from the fusion agents and provide
+a final reasoned answer for the task.
+User prompt
+You have received the following information.
+1. Original responses from individual modality
+agents:
+<responses from modality agents>
+2. Responses from fusion agents:
+<response
+from
+the
+semantic
+fusion
+agent>
+<response from the statistical fusion
+agent>
+32966

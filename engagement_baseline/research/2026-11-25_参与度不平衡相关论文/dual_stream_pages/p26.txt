@@ -1,0 +1,37 @@
+[23] Niu, X., Han, H., Zeng, J., Sun, X., Shan, S., Huang, Y., Yang, S., Chen, X.:
+Automatic engagement prediction with gap feature. In: Proceedings of the 20th
+ACM International Conference on Multimodal Interaction, pp. 599–603 (2018)
+[24] Abedi,A.,Khan,S.S.:Affect-drivenordinalengagementmeasurementfromvideo.
+Multimedia Tools and Applications 83(8), 24899–24918 (2024)
+[25] Zhang, H., Xiao, X., Huang, T., Liu, S., Xia, Y., Li, J.: An novel end-to-end
+network for automatic student engagement recognition. In: 2019 IEEE 9th Inter-
+national Conference on Electronics Information and Emergency Communication
+(ICEIEC), pp. 342–345 (2019). IEEE
+[26] Geng, L., Xu, M., Wei, Z., Zhou, X.: Learning deep spatiotemporal feature for
+engagement recognition of online courses. In: 2019 IEEE Symposium Series on
+Computational Intelligence (SSCI), pp. 442–447 (2019). IEEE
+[27] Hu, Y., Jiang, Z., Zhu, K.: An optimized cnn model for engagement recognition
+in an e-learning environment. Applied Sciences 12(16), 8007 (2022)
+[28] Hoang, L., Shorten, G., O’Sullivan, B., Nguyen, H.D.: A lightweight and reliable
+frameworktowardreal-timestudentengagementpredictionsinlearninganalytics
+(2024)
+[29] Mandia, S., Singh, K., Mitharwal, R.: Vision transformer for automatic student
+engagement estimation. In: 2022 IEEE 5th International Conference on Image
+Processing Applications and Systems (IPAS), pp. 1–6 (2022). IEEE
+[30] Mandia,S.,Singh,K.,Mitharwal,R.,Mushtaq,F.,Janu,D.:Transformer-driven
+modeling of variable frequency features for classifying student engagement in
+online learning. arXiv preprint arXiv:2502.10813 (2025)
+[31] Zhang, W.-L., Jia, R.-S., Wang, H., Che, C.-Y., Sun, H.-M.: A self-supervised
+learning network for student engagement recognition from facial expressions.
+IEEE Transactions on Circuits and Systems for Video Technology 34(12),
+12399–12410 (2024)
+[32] Batista,G.E.,Prati,R.C.,Monard,M.C.:Astudyofthebehaviorofseveralmeth-
+ods for balancing machine learning training data. ACM SIGKDD explorations
+newsletter 6(1), 20–29 (2004)
+[33] Wang, S., Liu, W., Wu, J., Cao, L., Meng, Q., Kennedy, P.J.: Training deep
+neuralnetworksonimbalanceddatasets.In:2016InternationalJointConference
+on Neural Networks (IJCNN), pp. 4368–4374 (2016). IEEE
+[34] Lin, T.-Y., Goyal, P., Girshick, R., He, K., Doll´ar, P.: Focal loss for dense object
+detection. In: Proceedings of the IEEE International Conference on Computer
+Vision, pp. 2980–2988 (2017)
+25

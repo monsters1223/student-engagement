@@ -1,0 +1,439 @@
+{
+  "stage": "128_update_single_seed_validation_pilot",
+  "rows": [
+    {
+      "mode": "visual",
+      "updates": 128,
+      "validation_n": 2138,
+      "accuracy": 0.745088868101029,
+      "macro_f1": 0.43871320274812126,
+      "balanced_accuracy": 0.3922960372354093,
+      "ordinal_mae": 0.27128157156220767,
+      "seconds": 13.226668525999912,
+      "gpu": "Tesla T4",
+      "same_torch_as_visual": true,
+      "recall_0": 0.07017543859649122,
+      "f1_0": 0.13114754098360656,
+      "recall_1": 0.2551546391752577,
+      "f1_1": 0.35934664246823955,
+      "recall_2": 0.9636608344549125,
+      "f1_2": 0.8455860643637437,
+      "recall_3": 0.28019323671497587,
+      "f1_3": 0.4187725631768953
+    },
+    {
+      "mode": "visual_ac6",
+      "updates": 128,
+      "validation_n": 2138,
+      "accuracy": 0.7347988774555659,
+      "macro_f1": 0.4430268625997429,
+      "balanced_accuracy": 0.40002105839509905,
+      "ordinal_mae": 0.2792329279700655,
+      "seconds": 13.540652679999994,
+      "gpu": "Tesla T4",
+      "same_torch_as_visual": true,
+      "recall_0": 0.07017543859649122,
+      "f1_0": 0.12903225806451613,
+      "recall_1": 0.3170103092783505,
+      "f1_1": 0.3974151857835218,
+      "recall_2": 0.9327052489905787,
+      "f1_2": 0.8372093023255814,
+      "recall_3": 0.28019323671497587,
+      "f1_3": 0.4084507042253521
+    },
+    {
+      "mode": "visual_bert",
+      "updates": 128,
+      "validation_n": 2138,
+      "accuracy": 0.7418147801683816,
+      "macro_f1": 0.44684943216679973,
+      "balanced_accuracy": 0.410634367548107,
+      "ordinal_mae": 0.27268475210477083,
+      "seconds": 10.017029354000016,
+      "gpu": "Tesla T4",
+      "same_torch_as_visual": true,
+      "recall_0": 0.05263157894736842,
+      "f1_0": 0.09523809523809523,
+      "recall_1": 0.2654639175257732,
+      "f1_1": 0.35951134380453753,
+      "recall_2": 0.9427994616419919,
+      "f1_2": 0.8449939686369119,
+      "recall_3": 0.38164251207729466,
+      "f1_3": 0.4876543209876543
+    },
+    {
+      "mode": "visual_ac6_bert",
+      "updates": 128,
+      "validation_n": 2138,
+      "accuracy": 0.7427502338634238,
+      "macro_f1": 0.4354969752552794,
+      "balanced_accuracy": 0.4003892909117931,
+      "ordinal_mae": 0.27128157156220767,
+      "seconds": 10.444297882,
+      "gpu": "Tesla T4",
+      "same_torch_as_visual": true,
+      "recall_0": 0.03508771929824561,
+      "f1_0": 0.06666666666666667,
+      "recall_1": 0.2422680412371134,
+      "f1_1": 0.3375224416517056,
+      "recall_2": 0.9522207267833109,
+      "f1_2": 0.8457860131500299,
+      "recall_3": 0.3719806763285024,
+      "f1_3": 0.49201277955271566
+    }
+  ],
+  "results": {
+    "visual": {
+      "status": "complete",
+      "signature": {
+        "protocol": "cmose_main",
+        "mode": "visual",
+        "device": "cuda",
+        "steps": 128,
+        "config_sha256": "34b14dc97281931f05b663e9173215a8e111b1cdd958cb020643110cb17b6900",
+        "protocol_sha256": "7d69c756680bf7ff592f3e852d9f3438799a7d19cb45a6072d2d3d6883d9e070",
+        "trainer_sha256": "93055d3466339427ff40c958df29de293710db4b8814eb656250f295460a830c",
+        "inputs_sha256": "1bf9e6f8b198912bbba19a3fb7edf67c78a01ce4a096d625f4dd1714e9d7395b",
+        "backbone_sha256": "864dcc3897c8cfbff86c6b98143a07868d41e7fa9f2695084be849debcebd67f"
+      },
+      "updates": 128,
+      "last_training_loss": 0.462770015001297,
+      "elapsed_seconds": 13.226668525999912,
+      "validation": {
+        "n": 2138,
+        "accuracy": 0.745088868101029,
+        "macro_f1": 0.43871320274812126,
+        "balanced_accuracy": 0.3922960372354093,
+        "all_four_classes_present": true,
+        "ordinal_mae": 0.27128157156220767,
+        "confusion_matrix_true_rows": [
+          [
+            4,
+            20,
+            33,
+            0
+          ],
+          [
+            0,
+            99,
+            288,
+            1
+          ],
+          [
+            0,
+            43,
+            1432,
+            11
+          ],
+          [
+            0,
+            1,
+            148,
+            58
+          ]
+        ],
+        "per_class": [
+          {
+            "label": 0,
+            "support": 57,
+            "predicted": 4,
+            "precision": 1.0,
+            "recall": 0.07017543859649122,
+            "f1": 0.13114754098360656
+          },
+          {
+            "label": 1,
+            "support": 388,
+            "predicted": 163,
+            "precision": 0.6073619631901841,
+            "recall": 0.2551546391752577,
+            "f1": 0.35934664246823955
+          },
+          {
+            "label": 2,
+            "support": 1486,
+            "predicted": 1901,
+            "precision": 0.7532877432930036,
+            "recall": 0.9636608344549125,
+            "f1": 0.8455860643637437
+          },
+          {
+            "label": 3,
+            "support": 207,
+            "predicted": 70,
+            "precision": 0.8285714285714286,
+            "recall": 0.28019323671497587,
+            "f1": 0.4187725631768953
+          }
+        ]
+      },
+      "torch": "2.14.1+cu130",
+      "gpu": "Tesla T4",
+      "stage": "one_epoch_capped_pilot"
+    },
+    "visual_ac6": {
+      "status": "complete",
+      "signature": {
+        "protocol": "cmose_main",
+        "mode": "visual_ac6",
+        "device": "cuda",
+        "steps": 128,
+        "config_sha256": "34b14dc97281931f05b663e9173215a8e111b1cdd958cb020643110cb17b6900",
+        "protocol_sha256": "7d69c756680bf7ff592f3e852d9f3438799a7d19cb45a6072d2d3d6883d9e070",
+        "trainer_sha256": "93055d3466339427ff40c958df29de293710db4b8814eb656250f295460a830c",
+        "inputs_sha256": "1bf9e6f8b198912bbba19a3fb7edf67c78a01ce4a096d625f4dd1714e9d7395b",
+        "backbone_sha256": "864dcc3897c8cfbff86c6b98143a07868d41e7fa9f2695084be849debcebd67f"
+      },
+      "updates": 128,
+      "last_training_loss": 0.38118040561676025,
+      "elapsed_seconds": 13.540652679999994,
+      "validation": {
+        "n": 2138,
+        "accuracy": 0.7347988774555659,
+        "macro_f1": 0.4430268625997429,
+        "balanced_accuracy": 0.40002105839509905,
+        "all_four_classes_present": true,
+        "ordinal_mae": 0.2792329279700655,
+        "confusion_matrix_true_rows": [
+          [
+            4,
+            25,
+            28,
+            0
+          ],
+          [
+            1,
+            123,
+            263,
+            1
+          ],
+          [
+            0,
+            82,
+            1386,
+            18
+          ],
+          [
+            0,
+            1,
+            148,
+            58
+          ]
+        ],
+        "per_class": [
+          {
+            "label": 0,
+            "support": 57,
+            "predicted": 5,
+            "precision": 0.8,
+            "recall": 0.07017543859649122,
+            "f1": 0.12903225806451613
+          },
+          {
+            "label": 1,
+            "support": 388,
+            "predicted": 231,
+            "precision": 0.5324675324675324,
+            "recall": 0.3170103092783505,
+            "f1": 0.3974151857835218
+          },
+          {
+            "label": 2,
+            "support": 1486,
+            "predicted": 1825,
+            "precision": 0.7594520547945205,
+            "recall": 0.9327052489905787,
+            "f1": 0.8372093023255814
+          },
+          {
+            "label": 3,
+            "support": 207,
+            "predicted": 77,
+            "precision": 0.7532467532467533,
+            "recall": 0.28019323671497587,
+            "f1": 0.4084507042253521
+          }
+        ]
+      },
+      "torch": "2.14.1+cu130",
+      "gpu": "Tesla T4",
+      "stage": "one_epoch_capped_pilot"
+    },
+    "visual_bert": {
+      "status": "complete",
+      "signature": {
+        "protocol": "cmose_main",
+        "mode": "visual_bert",
+        "device": "cuda",
+        "steps": 128,
+        "config_sha256": "34b14dc97281931f05b663e9173215a8e111b1cdd958cb020643110cb17b6900",
+        "protocol_sha256": "7d69c756680bf7ff592f3e852d9f3438799a7d19cb45a6072d2d3d6883d9e070",
+        "trainer_sha256": "93055d3466339427ff40c958df29de293710db4b8814eb656250f295460a830c",
+        "inputs_sha256": "1bf9e6f8b198912bbba19a3fb7edf67c78a01ce4a096d625f4dd1714e9d7395b",
+        "backbone_sha256": "864dcc3897c8cfbff86c6b98143a07868d41e7fa9f2695084be849debcebd67f"
+      },
+      "updates": 128,
+      "last_training_loss": 0.3154747188091278,
+      "elapsed_seconds": 10.017029354000016,
+      "validation": {
+        "n": 2138,
+        "accuracy": 0.7418147801683816,
+        "macro_f1": 0.44684943216679973,
+        "balanced_accuracy": 0.410634367548107,
+        "all_four_classes_present": true,
+        "ordinal_mae": 0.27268475210477083,
+        "confusion_matrix_true_rows": [
+          [
+            3,
+            29,
+            25,
+            0
+          ],
+          [
+            3,
+            103,
+            278,
+            4
+          ],
+          [
+            0,
+            51,
+            1401,
+            34
+          ],
+          [
+            0,
+            2,
+            126,
+            79
+          ]
+        ],
+        "per_class": [
+          {
+            "label": 0,
+            "support": 57,
+            "predicted": 6,
+            "precision": 0.5,
+            "recall": 0.05263157894736842,
+            "f1": 0.09523809523809523
+          },
+          {
+            "label": 1,
+            "support": 388,
+            "predicted": 185,
+            "precision": 0.5567567567567567,
+            "recall": 0.2654639175257732,
+            "f1": 0.35951134380453753
+          },
+          {
+            "label": 2,
+            "support": 1486,
+            "predicted": 1830,
+            "precision": 0.7655737704918033,
+            "recall": 0.9427994616419919,
+            "f1": 0.8449939686369119
+          },
+          {
+            "label": 3,
+            "support": 207,
+            "predicted": 117,
+            "precision": 0.6752136752136753,
+            "recall": 0.38164251207729466,
+            "f1": 0.4876543209876543
+          }
+        ]
+      },
+      "torch": "2.14.1+cu130",
+      "gpu": "Tesla T4",
+      "stage": "one_epoch_capped_pilot"
+    },
+    "visual_ac6_bert": {
+      "status": "complete",
+      "signature": {
+        "protocol": "cmose_main",
+        "mode": "visual_ac6_bert",
+        "device": "cuda",
+        "steps": 128,
+        "config_sha256": "34b14dc97281931f05b663e9173215a8e111b1cdd958cb020643110cb17b6900",
+        "protocol_sha256": "7d69c756680bf7ff592f3e852d9f3438799a7d19cb45a6072d2d3d6883d9e070",
+        "trainer_sha256": "93055d3466339427ff40c958df29de293710db4b8814eb656250f295460a830c",
+        "inputs_sha256": "1bf9e6f8b198912bbba19a3fb7edf67c78a01ce4a096d625f4dd1714e9d7395b",
+        "backbone_sha256": "864dcc3897c8cfbff86c6b98143a07868d41e7fa9f2695084be849debcebd67f"
+      },
+      "updates": 128,
+      "last_training_loss": 0.29588526487350464,
+      "elapsed_seconds": 10.444297882,
+      "validation": {
+        "n": 2138,
+        "accuracy": 0.7427502338634238,
+        "macro_f1": 0.4354969752552794,
+        "balanced_accuracy": 0.4003892909117931,
+        "all_four_classes_present": true,
+        "ordinal_mae": 0.27128157156220767,
+        "confusion_matrix_true_rows": [
+          [
+            2,
+            29,
+            26,
+            0
+          ],
+          [
+            1,
+            94,
+            291,
+            2
+          ],
+          [
+            0,
+            44,
+            1415,
+            27
+          ],
+          [
+            0,
+            2,
+            128,
+            77
+          ]
+        ],
+        "per_class": [
+          {
+            "label": 0,
+            "support": 57,
+            "predicted": 3,
+            "precision": 0.6666666666666666,
+            "recall": 0.03508771929824561,
+            "f1": 0.06666666666666667
+          },
+          {
+            "label": 1,
+            "support": 388,
+            "predicted": 169,
+            "precision": 0.5562130177514792,
+            "recall": 0.2422680412371134,
+            "f1": 0.3375224416517056
+          },
+          {
+            "label": 2,
+            "support": 1486,
+            "predicted": 1860,
+            "precision": 0.760752688172043,
+            "recall": 0.9522207267833109,
+            "f1": 0.8457860131500299
+          },
+          {
+            "label": 3,
+            "support": 207,
+            "predicted": 106,
+            "precision": 0.7264150943396226,
+            "recall": 0.3719806763285024,
+            "f1": 0.49201277955271566
+          }
+        ]
+      },
+      "torch": "2.14.1+cu130",
+      "gpu": "Tesla T4",
+      "stage": "one_epoch_capped_pilot"
+    }
+  }
+}

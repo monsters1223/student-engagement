@@ -1,0 +1,20 @@
+Dual-Stream Decoupled Learning for Imbalanced
+Student Engagement Recognition
+Wenhao Liao
+Shenzhen University
+Yuanyuan Wang
+Shenzhen University
+Xinwei Zhai
+Shenzhen University
+Sineng Yan
+Shenzhen University
+Eugene Yujun Fu
+Education University of Hong Kong
+Research Article
+Keywords: Student engagement recognition, Class imbalance, Decoupled learning, Affective state, Online
+learning
+Posted Date: April 24th, 2026
+DOI: https://doi.org/10.21203/rs.3.rs-9268918/v1
+License:   This work is licensed under a Creative Commons Attribution 4.0 International License.
+Read Full License
+Additional Declarations: No competing interests reported.

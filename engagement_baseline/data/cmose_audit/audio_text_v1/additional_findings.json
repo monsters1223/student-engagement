@@ -1,0 +1,85 @@
+{
+  "inputs": [
+    {
+      "path": "D:\\CV论文\\engagement_baseline\\data\\cmose_audit\\audio_text_v1\\manifest.csv",
+      "sha256": "1e96bebfb311a28e561c9c0def04121c9ca9a878f9feec495cb18af6cd199288"
+    },
+    {
+      "path": "D:\\CV论文\\engagement_baseline\\data\\cmose_audit\\audio_text_v1\\issues.csv",
+      "sha256": "7c58ede8b14c19f6fec252143a9a8e900e2fd84b04422329818ae4b195ede1b9"
+    },
+    {
+      "path": "D:\\CV论文\\engagement_baseline\\data\\cmose_audit\\full_csv_quality\\csv_quality.csv",
+      "sha256": "00bd9c4a4191ffbef6a48b59ca7b850c49c28a41504e0328a2c9a3e77f248b9a"
+    }
+  ],
+  "modality_states": {
+    "no_speech_marked": 9028,
+    "audio_and_text_observed": 2782,
+    "metadata_unknown": 386,
+    "audio_observed_text_empty": 1
+  },
+  "missing_metadata_by_session": {
+    "18": 386
+  },
+  "unknown_matching_known_no_speech_default_bert": 386,
+  "unknown_matching_known_no_speech_default_ac6": 386,
+  "metadata_label_conflicts": 200,
+  "metadata_label_conflicts_in_structural_avt": 59,
+  "frame_range_conflicts": 263,
+  "frame_range_conflicts_by_session": {
+    "1": 263
+  },
+  "acoustic_metadata_abs_delta_thresholds": {
+    "0.1": 64,
+    "0.25": 63,
+    "0.5": 63,
+    "1": 56,
+    "5": 23
+  },
+  "acoustic_visual_duration_delta": {
+    "count": 2783.0,
+    "mean": 0.045390799047790906,
+    "std": 0.014330899670293247,
+    "min": 0.012218750000000611,
+    "25%": 0.0350937499999997,
+    "50%": 0.045718750000000696,
+    "75%": 0.056281249999999616,
+    "max": 0.07753125000000338
+  },
+  "nonempty_text_unique": 1069,
+  "nonempty_text_unique_bert": 1069,
+  "one_bert_to_multiple_text_groups": 0,
+  "one_text_to_multiple_bert_groups": 0,
+  "shared_audio_same_clip_groups": 616,
+  "shared_audio_sample_rows": 2328,
+  "shared_audio_cross_split_groups": 388,
+  "shared_audio_cross_split_rows": 1722,
+  "max_persons_sharing_same_audio_in_clip": 15,
+  "shared_audio_pair_overlap": {
+    "train__validation": {
+      "unique_shared_audio": 280,
+      "train_sample_rows": 864,
+      "validation_sample_rows": 386
+    },
+    "train__test": {
+      "unique_shared_audio": 165,
+      "train_sample_rows": 503,
+      "test_sample_rows": 200
+    },
+    "validation__test": {
+      "unique_shared_audio": 85,
+      "validation_sample_rows": 132,
+      "test_sample_rows": 108
+    }
+  },
+  "pitch_minus1_values": 1950789,
+  "pitch_positive_values": 1933479,
+  "pitch_other_nonpositive_values": 0,
+  "utterance_length_differs_from_whitespace_word_count": 1738,
+  "limits": [
+    "Acoustic duration comparison checks lengths, not lip synchronization or correct speaker identity.",
+    "Same-clip repeated features do not prove duplicate videos or erroneous speaking labels.",
+    "0.25 second threshold is diagnostic only; no samples have been removed."
+  ]
+}

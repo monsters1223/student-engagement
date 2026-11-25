@@ -1,0 +1,34 @@
+Dual-Stream Decoupled Learning for Imbalanced
+Student Engagement Recognition
+Wenhao Liao1, Yuanyuan Wang1*, Xinwei Zhai1, Sineng Yan1,
+Eugene Yujun Fu2
+1Shenzhen University, Shenzhen, China.
+2The Education University of Hong Kong, Hong Kong S.A.R., China.
+*Corresponding author(s). E-mail(s): yywang@szu.edu.cn;
+Contributing authors: liaowenhao23@email.szu.edu.cn;
+zhaixinwei2022@email.szu.edu.cn; yansineng2023@email.szu.edu.cn;
+eugenefu@eduhk.hk;
+Abstract
+Accurate recognition of student engagement in online learning is essential for
+evaluating and optimizing learning outcomes. Although extensive psychologi-
+cal research has demonstrated the validity of incorporating affective states into
+engagement assessment, most existing methods rely solely on spatiotemporal
+features,insufficientlyrepresentingstudentengagementparticularlyinthecom-
+plex context of online learning. To bridge this gap, the proposed dual-stream
+architecture integrates spatiotemporal and affective features, jointly contribut-
+ing to more comprehensive representations for student engagement recognition.
+Beyondtheissueofengagementrepresentation,theclassimbalanceprevalentin
+unconstrained online learning often leads to the severe misclassification of dis-
+engagedminoritystudents,therebycompromisingeducators’trustinautomated
+recognition. Recognizing that class imbalance primarily affects the discrimi-
+native weights of classification rather than underlying feature representations,
+we further decouple representation learning from classification in the training
+process. By freezing the dual-stream features extracted during representation
+learning and optimizing classification boundary through margin calibration,
+our decoupled learning method avoids the potential representation degrada-
+tion induced by existing coupled imbalance learning methods, and is thus more
+effective for addressing class imbalance. Extensive experiments demonstrate
+that the proposed method achieves superior overall performance while signifi-
+cantlyenhancingminorityclassrecognition,contributingtoimbalancedstudent
+engagement recognition.
+1

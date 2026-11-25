@@ -1,0 +1,90 @@
+EMOE: Modality-Specific Enhanced Dynamic Emotion Experts
+Yiyang Fang*, Wenke Huang*, Guancheng Wan*, Kehua Su†, Mang Ye†
+National Engineering Research Center for Multimedia Software,
+School of Computer Science, Wuhan University.
+{fangyiyang, wenkehuang, yemang}@whu.edu.cn
+https://github.com/fuyyyyy/EMOE
+Abstract
+Multimodal Emotion Recognition (MER) aims to predict
+human emotions by leveraging multiple modalities, such as
+vision, acoustics, and language. However, due to the het-
+erogeneity of these modalities, MER faces two key chal-
+lenges: modality balance dilemma and modality special-
+ization disappearance.
+Existing methods often overlook
+the varying importance of modalities across samples in
+tackling the modality balance dilemma. Moreover, main-
+stream decoupling methods, while preserving modality-
+specific information, often neglect the predictive capability
+of unimodal data. To address these, we propose a novel
+model, Modality-Specific Enhanced Dynamic Emotion Ex-
+perts (EMOE), consisting of: (1) Mixture of Modality Ex-
+perts for dynamically adjusting modality importance based
+on sample features, and (2) Unimodal Distillation to re-
+tain single-modality predictive ability within fused features.
+EMOE enables adaptive fusion by learning a unique modal-
+ity weight distribution for each sample, enhancing multi-
+modal predictions with single-modality predictions to bal-
+ance invariant and specific features in emotion recogni-
+tion. Experimental results on benchmark datasets show that
+EMOE achieves superior or comparable performance to
+state-of-the-art methods. Additionally, we extend EMOE to
+Multimodal Intent Recognition (MIR), further demonstrat-
+ing its effectiveness and versatility.
+1. Introduction
+Multimodal Emotion Recognition (MER) is a critical task
+in affective computing that aims to predict human emotions
+by leveraging multiple data modalities, including vision,
+acoustics, and language. Compared to a single modality,
+different modalities provide unique and complementary in-
+*Equal contributions
+†Corresponding Author
+Fusion
+Network
+unimodal
+multimodal
+(b) Multimodal Fusion Process
+Importance
+I’m fine
+Modality
+Modality
+Acoustic
+Language
+Vision
+Acoustic
+…
+…
+…
+…
+Importance
+This movie is 
+absolutely 
+amazing!
+Language
+Vision
+(a) Modality Importance Examples
+Figure 1. Illustration of modality importance examples and multi-
+modal fusion process in MER. (a) illustrates a phenomenon where
+the modality content in different samples affects the varying im-
+portance of each modality during fusion. (In this paper, sample
+refers to the inputs from all modalities for a single instance.) (b)
+shows that during fusion, the model emphasizes multimodal in-
+variant features while disregarding unimodal ability.
+formation [54], which can enhance the prediction of emo-
+tional behaviors. With the development of deep learning
+[1, 19, 20, 59], MER has emerged as a rapidly expanding re-
+search field in affective computing [40], offering numerous
+applications, like intelligent tutoring systems [38], product
+feedback assessment [33], and robotics [31].
+For MER, different modalities within the same video
+segment are often complementary, providing additional
+cues for semantic and emotional disambiguation.
+How-
+ever, due to differences in how each modality captures and
+expresses information, as well as the varying amounts of
+14314
+2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+2575-7075/25/$31.00 ©2025 IEEE
+DOI 10.1109/CVPR52734.2025.01335
+2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) | 979-8-3315-4364-8/25/$31.00 ©2025 IEEE | DOI: 10.1109/CVPR52734.2025.01335
+Authorized licensed use limited to: Shanghai Univ of Intl Business & Economics. Downloaded on November 19,2026 at 06:55:59 UTC from IEEE Xplore.  Restrictions apply. 

@@ -1,0 +1,104 @@
+of evaluation across diverse tasks, modalities, and
+baselines, we therefore conducted experiments on
+feasible subsets of each dataset rather than the full
+dataset. Future work should investigate the scal-
+ability of this framework to larger datasets and
+long-term sensing populations, as well as strategies
+for reducing inference overhead without sacrificing
+robustness.
+This work is currently limited to classification
+tasks, as there is no established benchmark for
+evaluating LLM-based multimodal sensing across
+broader task types.
+We thus curated an evalu-
+ation suite by selecting datasets with objective
+ground-truth labels enable rigorous and repro-
+ducible accuracy-based evaluation. As a result, our
+evaluation does not cover human-centric reasoning
+or subjective judgment tasks. Extending the frame-
+work to such domains would require specialized
+data collection protocols and human annotations
+to assess the quality, coherence, and usefulness of
+generated reasoning.
+This work focuses primarily on establishing
+modality-specific agents and the hybrid fusion
+protocol.
+As a result, we did not incorpo-
+rate advanced prompting strategies, such as Self-
+Consistency (SC) or iterative Self-Refinement (SR),
+applied on top of ConSensus. Similarly, while
+multi-agent collaboration protocols such as ReC-
+oncile could potentially improve performance by
+integrating confidence signals into the semantic fu-
+sion process, we prioritized isolating and validating
+the effectiveness of the core protocol without in-
+troducing additional components. These advanced
+combinations represent promising future directions
+for enhancing the reasoning capabilities of both
+modality agents and fusion agents.
+We utilized non-fine-tuned LLMs to demonstrate
+the generalizability of our framework.
+We ex-
+pect that further specialization, such as fine-tuning
+agents on modality-specific data or integrating
+Retrieval-Augmented Generation (RAG) would fur-
+ther improve performance. By demonstrating that
+role specialization and structured data instructions
+alone yield significant gains, we establish a foun-
+dational step toward more complex multimodal
+systems. As sensor-specialized LLMs continue to
+emerge, ConSensus can serve as a guideline pro-
+tocol for designing effective collaboration among
+heterogeneous, modality-aware agents.
+Ethical Considerations
+Potential Risks. ConSensus is a general multi-
+modal sensing framework that can be applied to
+domains including health-related tasks. In high-
+stakes applications such as clinical decision support
+or mental health assessment, incorrect predictions
+or misleading model-generated reasoning may lead
+to inappropriate user actions. As LLMs may pro-
+duce hallucinated or poorly calibrated interpreta-
+tions, deploying such systems without adequate
+safeguards and human oversight may introduce
+safety risks. We emphasize that ConSensus is in-
+tended for research and exploratory use only. Any
+real-world deployment in safety-critical contexts
+should incorporate rigorous validation, regulatory
+compliance, and human-in-the-loop supervision.
+Further research is required to establish reliability
+guarantees, calibration mechanisms, and domain-
+specific safeguards before applying such systems
+to precision-sensitive applications.
+Use of LLMs. We used LLMs for language polish-
+ing of the manuscript and code formatting.
+References
+Nimeesha Chan, Felix Parker, William C Bennett,
+Tianyi Wu, Mung Yao Jia, James Fackler MD, and
+Kimia Ghobadi. 2024. Leveraging LLMs for mul-
+timodal medical time series analysis. In Proceed-
+ings of the 9th Machine Learning for Healthcare
+Conference, volume 252 of Proceedings of Machine
+Learning Research. PMLR.
+Justin Chen, Swarnadeep Saha, and Mohit Bansal. 2024.
+ReConcile: Round-table conference improves rea-
+soning via consensus among diverse LLMs. In Pro-
+ceedings of the 62nd Annual Meeting of the Associa-
+tion for Computational Linguistics (Volume 1: Long
+Papers), pages 7066–7085, Bangkok, Thailand. As-
+sociation for Computational Linguistics.
+Marquis de Condorcet. 1785. Essay on the application
+of analysis to the probability of majority decisions.
+Paris: Imprimerie Royale, page 1785.
+Joseph DelPreto, Chao Liu, Yiyue Luo, Michael Fos-
+hey, Yunzhu Li, Antonio Torralba, Wojciech Matusik,
+and Daniela Rus. 2022. Actionsense: A multimodal
+dataset and recording framework for human activities
+using wearable sensors in a kitchen environment. In
+Advances in Neural Information Processing Systems,
+volume 35, pages 13800–13813. Curran Associates,
+Inc.
+Danny Driess, Fei Xia, Mehdi S. M. Sajjadi, Corey
+Lynch, Aakanksha Chowdhery, Brian Ichter, Ayzaan
+Wahid, Jonathan Tompson, Quan Vuong, Tianhe
+32959

@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "archive_sha256": "397de3051e530576dda25f49320c4615807f1cfe6913dd8bb0a3f36916fe5d69",
+  "members_crc_checked": 26,
+  "comparison_matches_colab": true,
+  "full_validation_sklearn_check": true,
+  "source_and_history_expert_support_checked": true,
+  "mode_checks": {
+    "uniform": {
+      "replayed_rows": 8,
+      "max_abs_weight_difference": 0.0,
+      "local_seed42_init_matches_export": false
+    },
+    "routed": {
+      "replayed_rows": 8,
+      "max_abs_weight_difference": 5.960464477539063e-08,
+      "local_seed42_init_matches_export": false
+    },
+    "balance": {
+      "replayed_rows": 8,
+      "max_abs_weight_difference": 8.940696716308594e-08,
+      "local_seed42_init_matches_export": false
+    },
+    "distill": {
+      "replayed_rows": 8,
+      "max_abs_weight_difference": 1.1920928955078125e-07,
+      "local_seed42_init_matches_export": false
+    },
+    "full": {
+      "replayed_rows": 8,
+      "max_abs_weight_difference": 5.960464477539063e-08,
+      "local_seed42_init_matches_export": false
+    }
+  },
+  "sample_ids": [
+    "video5_152_person5",
+    "video10_144_person9",
+    "video7_227_person0",
+    "video7_272_person0",
+    "video16_86_person4",
+    "video6_78_person4",
+    "video1_63_person3",
+    "video10_33_person26"
+  ],
+  "local_initial_sha256": "85255c2d4b1de131a8bab8a5eace0a1a8d376a7f7a578619ea642a42e30fe56f",
+  "local_torch": "2.5.1+cpu"
+}

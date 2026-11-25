@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "stage": "CPU packaged smoke only",
+  "artifacts": {
+    "cmose_colab_bundle_v1.zip": "5dcf962d0375444e53cee47d10c25b2b34d5f8eb7631fcaa30bcff4f75bca697",
+    "cmose_emoe_multiepoch_patch_v1.zip": "c58ae20c212a78bd346b86480ba80e06c24a35635291b23f22c4294b615beae2"
+  },
+  "notebook_sha256": "b117c4df9eb0c41f84d8ef8b438906b2fd48a892b8eea2112e22bdfa47a12a34",
+  "mode_names": [
+    "uniform",
+    "routed",
+    "balance",
+    "full"
+  ],
+  "train_per_mode": 8,
+  "validation_per_mode": 16,
+  "epochs_per_mode": 2,
+  "updates_per_mode": 4,
+  "comparison_pairs": 6,
+  "historical_visual_comparisons": 4,
+  "completed_run_reused": true,
+  "reordered_predictions_preserve_comparisons": true,
+  "damaged_prediction_rejected": true,
+  "verified_archive_files": 31
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "ordinal_scl",
+    "source": "D:\\downloads\\10_Supervised_Contrastive_Lear-01747929779819.pdf",
+    "pages": 9,
+    "sha256": "2c0405cb8f3990078449160c9970b2f4a3ebdb337f35ff20b65b51ee498355c7",
+    "metadata": {
+      "CreationDate": "D:20250205161300Z",
+      "Creator": "TeX",
+      "ModDate": "D:20250205161300Z",
+      "PTEX.Fullbanner": "This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) kpathsea version 6.4.0",
+      "Producer": "pdfTeX-1.40.26",
+      "Trapped": "False"
+    }
+  },
+  {
+    "name": "dual_stream",
+    "source": "D:\\downloads\\v1_covered_35e68f33-6bb7-4953-8d6f-b0f7e9075f8a.pdf",
+    "pages": 27,
+    "sha256": "a3a81b32316da21fc6dfa62b45588466e70c610b36ef6e01ab4dd1be5283332f",
+    "metadata": {
+      "Producer": "GPL Ghostscript 10.06.0",
+      "CreationDate": "D:20260424092137Z00'00'",
+      "ModDate": "D:20260424092137Z00'00'",
+      "Title": "",
+      "Creator": "LaTeX with hyperref",
+      "Author": "",
+      "Subject": "",
+      "Keywords": ""
+    }
+  }
+]

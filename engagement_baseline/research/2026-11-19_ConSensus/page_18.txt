@@ -1,0 +1,93 @@
+Your task is to determine the responses
+from the fusion agents and provide a final
+reasoned answer for the task.
+<formatting prompt>
+G
+Qualitative Analysis
+We present outputs from the single-agent base-
+line and ConSensus to illustrate the collaborative
+decision-making process, using examples from the
+SleepEDF dataset.
+Single-Agent Baseline.
+In this example, the
+ground-truth label is REM, but the single-agent
+baseline incorrectly predicts N2. While the agent
+performs plausible reasoning on the spectral fea-
+tures, it fails to integrate the subtle respiratory cues
+that output REM from light sleep.
+LLM response (Sinlge-agent)
+{"REASON": "The ratio of (delta+theta) to
+(alpha+beta) for both Fpz-Cz (9.34) and Pz-
+Oz (3.75) falls between the typical values for
+wakefulness (≈6.1 and 1.5) and stage N2
+(≈10.6 and 4.5). The delta power (86.75)
+is higher than in N1 but much lower than in
+deep sleep (N3). Alpha and beta powers are
+lower than in N1/N2 but higher than in wake-
+fulness, indicating a transition toward sleep.
+The k-complex power and EMG activity are
+low, suggesting a lighter sleep stage. EOG
+shows many large eye movements and a high
+slow-movement ratio, which is more consistent
+with wake or N1 rather than REM. Overall, the
+feature pattern best matches stage N2, the in-
+termediate sleep stage.", "ANSWER": "N2"}
+However, when isolating the respiration data via
+a specialized modality agent, the correct stage is
+identified:
+LLM response (Respiration modality agent)
+{"REASON": "The current sample shows an
+inhale duration longer than exhale (ratio 1.39)
+and an inhale mean of 2.49 s versus exhale
+mean of 1.79 s, which aligns with the REM
+example where the inhale is longer than the
+exhale (ratio 1.33). Other REM characteris-
+tics—such as a relatively high respiration rate
+(∼13 breaths/min), moderate duration (∼4.6 s),
+and moderate stretch—are also reflected in the
+current data. In contrast, the other stages (W,
+N1, N2, N3) all have inhale/exhale ratios below
+1 and different mean durations. Therefore, the
+most consistent match is REM.", "ANSWER":
+"REM"}
+Semantic Fusion Agent. In the previous exam-
+ple, while several modality agents provides incor-
+rect classifications, the EEG-Pz-Oz and respiration
+agents correctly identify the REM stage. The se-
+mantic fusion agent successfully resolves this cross-
+modal conflict by prioritizing the high-fidelity evi-
+dence correct modality agents.
+LLM response (Semantic fusion agent)
+{"REASON":
+"The most reliable indica-
+tor of sleep stage is the EEG. While
+the frontal channel (Fpz-Cz) shows a high
+(delta+theta)/(alpha+beta) ratio typical of N2,
+the posterior channel (Pz-Oz) displays a ra-
+tio (3.75) that lies between the typical REM
+value (≈2.6) and the N2 value (≈4.5), and its
+other features (lower alpha/beta, lower vari-
+ance) are more consistent with REM than with
+deeper stages. The respiratory pattern shows
+an inhale/exhale ratio >1 and a respiration
+rate (∼13 breaths/min) characteristic of REM.
+EMG amplitude is low compared with wakeful-
+ness, which aligns with REM muscle atonia, al-
+though it is not as low as would be seen in deep
+sleep. EOG indicates a high slow-movement
+ratio, but this can be influenced by sensor noise
+and is not a definitive marker for N3. Consid-
+ering the stronger evidence from EEG (poste-
+rior channel) and respiration, the overall pat-
+tern points to REM sleep. Therefore the most
+plausible classification is REM.", "ANSWER":
+"REM"}
+However, the semantic fusion agent is suscep-
+tible to prior-knowledge bias, where it may over-
+rely on a single modality output even when it is
+incorrect. For example, in an N1 stage sample,
+we observed a case where the respiration agent
+incorrectly suggested N2; despite the majority of
+other agents correctly identifying N1, the semantic
+agent erroneously followed the respiration agent.
+32967

@@ -1,0 +1,98 @@
+LLM response (Semantic fusion agent)
+{"REASON": "The most reliable signals for
+sleep staging are the EEG and respiration
+measures.
+Both EEG channels report low-
+amplitude, low-power activity, which is incon-
+sistent with deep sleep (N3) that would show
+high-amplitude slow waves, and also inconsis-
+tent with REM, which would typically show
+characteristic sawtooth activity and higher dy-
+namic range.
+The EOG channel’s lack of
+large eye movements rules out REM and is
+compatible with both light and intermediate
+stages, but does not distinguish N1 from N2.
+The respiration data shows a moderate stretch
+(≈2.2 × 109L), a respiration rate of 13.4
+bpm, and exhale/inhale durations around 2.2
+s—values that fall squarely within the typical
+range for stage N2 and are less compatible with
+the lower volume, longer duration pattern of
+N3 or the shorter, higher-rate pattern of REM.
+The EMG signal is intermediate between wake-
+fulness and deeper stages, again pointing to a
+transitional stage rather than deep sleep. Given
+that the majority of modalities (EEG, respira-
+tion, EMG) lean toward an intermediate sleep
+stage and the EOG does not provide evidence
+for REM, the most consistent classification is
+stage N2.", "ANSWER": "N2"}
+Statistical Fusion Agent. To mitigate semantic
+errors, the statistical fusion agent provides a com-
+plementary perspective by anchoring its reasoning
+to the majority consensus. In the aforementioned
+failure case, it identifies that the majority of modal-
+ity agents point to N1 and provides a justification
+for why dissenting agents are likely erroneous.
+LLM response (Statistical fusion agent)
+{"REASON": "The two modalities that are
+most directly linked to sleep stage classifica-
+tion—central EEG (Fpz-Cz) and submental
+EMG—both point to light sleep (N1). The
+Fpz-Cz feature vector shows low-amplitude,
+low-power characteristics (high variance rel-
+ative to N1, low delta power, low delta/theta
+ratio, and an alpha/beta ratio close to the N1
+mean) that match the prototypical N1 pro-
+file far better than any other stage. The sub-
+mental EMG is in the intermediate activity
+range between wakefulness and deeper stages,
+with mean and standard deviation values, per-
+centiles, and peak statistics that align with
+published N1 values. These two signals are
+the gold standards for distinguishing wake,
+N1, N2, N3, and REM, so their agreement
+strongly supports an N1 classification. The
+other modalities provide weaker or conflict-
+ing evidence. The EOG horizontal channel,
+while showing low rapid-movement power and
+high slow-movement power, also exhibits an
+unusually high dynamic range and a very low
+difference variance, which are typical of mea-
+surement artifacts or electrode misplacement.
+Because eye-movement activity is only one
+component of REM and N3, relying on it alone
+can misclassify light sleep as deep sleep. The
+EEG-Pz-Oz channel indicates REM based on
+low dynamic range and sawtooth power, yet
+its (delta+theta)/(alpha+beta) ratio is interme-
+diate and the alpha/beta ratio is higher than the
+REM prototype, suggesting noise or cross-talk
+from the adjacent frontal channel. Finally, the
+respiratory signal suggests N2 due to moderate
+breath duration and volume, but respiration
+alone is a poor discriminator between N2 and
+N3 and is highly variable across individuals.
+Given the central EEG and EMG consensus
+and the known unreliability of single-modality
+cues in isolation, the most reliable conclusion
+is that the subject is in the N1 stage.", "AN-
+SWER": "N1"}
+Hybrid Fusion Agent. The hybrid fusion agent
+then evaluates these competing reasoning paths.
+In the previous example, it follows the statistical
+consensus.
+LLM response (Hybrid fusion agent)
+{"REASON": "The most reliable evidence
+comes from the central EEG (Fpz-Cz) and
+submental EMG, both of which are the
+gold standards for distinguishing sleep stages.
+The Fpz-Cz channel shows low-amplitude,
+low-power activity with variance and delta
+power values that match the prototypical N1
+profile far better than any other stage. The
+submental EMG is in the intermediate activity
+range between wakefulness and deeper stages,
+with mean, standard deviation, and peak statis-
+32968

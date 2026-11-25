@@ -1,0 +1,32 @@
+{
+  "status": "local_smoke_passed",
+  "modes": {
+    "visual_ac6": {
+      "updates": 2,
+      "validation_rows": 2138,
+      "changed_projection_weights": {
+        "head": true,
+        "audio": true
+      }
+    },
+    "visual_bert": {
+      "updates": 2,
+      "validation_rows": 2138,
+      "changed_projection_weights": {
+        "head": true,
+        "text": true
+      }
+    },
+    "visual_ac6_bert": {
+      "updates": 2,
+      "validation_rows": 2138,
+      "changed_projection_weights": {
+        "head": true,
+        "audio": true,
+        "text": true
+      }
+    }
+  },
+  "notebook_sha256": "c76c58a0955951fdbe2acf21ebf6bf443ef315bbf3b1dc6842f03bd86dc41523",
+  "gpu_pilot": "pending_user_colab"
+}

@@ -1,0 +1,44 @@
+captured dynamic behavioral variations via multi-scale temporal sampling, achieving
+63.9% accuracy. [31] utilized a facial-guided masking strategy coupled with self-
+supervised pretraining to prioritize discriminative features, further improving the
+accuracy to 64.7%.
+In summary, CNN-based and Transformer-based representation methods can
+directly learn high-dimensional features from raw data. This avoids the time-
+consuming process of manual feature engineering and provides strong spatiotemporal
+generalization to adapt to complex classroom scenarios. However, these data-driven
+methods may neglect critical prior knowledge such as affective states for accurate
+engagement recognition if they lack dominant statistical weights in the training
+data.Additionally,mostexistingstudentengagementrepresentationsfocusongeneral
+spatiotemporal cues, leaving affective features insufficiently explored.
+2.2 Imbalance Learning
+Class imbalance has always been the challenging topic in computer vision (CV) and
+natural language processing (NLP) [28]. In recent studies, two primary directions
+have been extensively explored: data distribution rebalancing and cost-sensitive loss
+reweighting.
+Data distribution rebalancing achieves the balance by adjusting the sample pro-
+portions of different classes within the training dataset, including oversampling,
+undersamplingandtheSyntheticMinorityOversamplingTechnique(SMOTE).These
+methods serve as the universal preprocessing step that is compatible with a wide
+variety of algorithmic frameworks. In practice, oversampling and undersampling tech-
+niques are frequently combined. While data-level resampling techniques such as
+SMOTE combined with noise filtering [32], effectively balance distributions for tra-
+ditional classifiers, they frequently cause severe minority-class overfitting in deep
+neuralnetworks[18].Subsequentstudieshaveincreasinglyexploredcost-sensitiveloss
+reweighting to mitigate decision bias without modifying the data distribution.
+Cost-sensitive loss reweighting addresses the class imbalance by assigning higher
+penalties for misclassification to the minority class within the loss function, which
+allows the model to prioritize the minority class during training. [33] demonstrated
+that the modification of the loss function could significantly improve the performance
+on unbalanced datasets, providing empirical support for the effectiveness of cost-
+sensitive learning. Extensive research has explored this direction, with representative
+methods including Focal Loss for challenging samples [34], LDAM Loss for margin
+adjustment[35],andClass-BalancedLossforfine-grainedbiascorrection[36].Despite
+theireffectiveness,increasinglossweightsforminorityclassesmayinduceoptimization
+instability, particularly in severe class imbalance scenarios [19]. Furthermore, early-
+stage training with standard Empirical Risk Minimization (ERM) has been shown to
+generate higher-quality representations compared to these reweighting strategies [35].
+The aforementioned methods rely on the coupled training paradigm, where repre-
+sentation learning and classification are optimized within a shared objective. Kang et
+al.[20]demonstratedthatclassimbalanceprimarilyimpairsthediscriminativeweights
+of classification, with negligible impact on representations learned by the backbone.
+6

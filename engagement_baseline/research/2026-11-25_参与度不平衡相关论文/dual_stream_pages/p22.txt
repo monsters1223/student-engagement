@@ -1,0 +1,42 @@
+ratebetweenthesetwomajorityclassescomparabletothebaseline,MCDLsimultane-
+ously reclassifies a portion of the minority samples that were previously misclassified
+intothe’High’and’Veryhigh’categories,provingtheeffectivetargetedcalibrationof
+classification boundaries.
+The above results collectively demonstrate that the decoupled learning framework
+successfully mitigates the class imbalance of the DAiSEE dataset. By freezing the
+robust spatiotemporal and affective features and focusing optimization solely on the
+classificationboundary,MCDLensuresthatthemodelprovidesreliablerecognitionof
+disengagedstudentswithoutcompromisingitsabilitytorecognizethebroaderpatterns
+ofengagedstudents.Thisbalanceiscriticalforthepracticaldeploymentofengagement
+recognition systems in real-world online learning scenarios.
+6 Limitations and Future Work
+Despitethepromisingresultsachievedbyourmethod,severallimitationsremainthat
+point to directions for future research.
+Confined to single-individual video data, the exploration of engagement repre-
+sentation is limited. This research integrates spatiotemporal and affective cues from
+video data, focusing on the individual level and does not fully account for the rich
+variety of interaction signals available in online education. Student engagement is a
+multi-dimensional construct that encompasses behavioral, emotional, and cognitive
+dimensions. Relying solely on individual video data may overlook the interpersonal
+factors in the learning process. Future research could investigate the integration of
+complementarymodalities,suchasbackchannelfeedback,audiodialogues,andtextual
+interaction logs, to establish more comprehensive assessments of engagement across
+diverse learning contexts.
+Theinterpretabilityoftheproposedrecognitionframeworkislimited.Thisresearch
+relies on deep learning architectures, focusing on the extraction of high-dimensional
+spatiotemporal and affective feature representations. This design does not provide
+explanations for its classification decisions, which is required for building trust and
+guiding actionable pedagogical interventions. Providing only engagement levels may
+restrict educators from understanding the specific behavioral or emotional triggers
+underlying students’ disengaged state. Future research could investigate the integra-
+tion of Explainable Artificial Intelligence (XAI) techniques such as spatiotemporal
+attention visualization or feature attribution methods, to establish more transparent
+system for educational practice.
+Finally, the exploration of efficient representation learning paradigms remains a
+criticalfrontier.Whilethecurrentresearchreliesonrobustbutcomputationallyinten-
+sive architectures such as Video Swin Transformer and EmoFAN to maximize feature
+quality, balancing this discriminative capacity with algorithmic efficiency is essential
+for scaling up multi-modal learning. Future work could investigate model compres-
+sion strategies or lightweight backbones to optimize computational efficiency without
+significantly compromising the recognition performance.
+21

@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "prediction_rows": 2138,
+  "ids_labels_match_frozen_validation": true,
+  "signature_hashes_match_local_sources": true,
+  "independent_sklearn_metrics": {
+    "accuracy": 0.745088868101029,
+    "macro_f1": 0.43871320274812126,
+    "balanced_accuracy": 0.3922960372354093,
+    "ordinal_mae": 0.27128157156220767
+  },
+  "confusion_matrix": [
+    [
+      4,
+      20,
+      33,
+      0
+    ],
+    [
+      0,
+      99,
+      288,
+      1
+    ],
+    [
+      0,
+      43,
+      1432,
+      11
+    ],
+    [
+      0,
+      1,
+      148,
+      58
+    ]
+  ],
+  "majority_class_baseline": {
+    "accuracy": 0.6950420954162769,
+    "macro_f1": 0.20502207505518763,
+    "balanced_accuracy": 0.25
+  },
+  "train_samples_seen": 4096,
+  "frozen_train_samples": 8567,
+  "source_zip_sha256": "80e5603220f5ba8f6992045da30af9161aa0bbdd1d576e6bdc6f1c4cd910184d"
+}

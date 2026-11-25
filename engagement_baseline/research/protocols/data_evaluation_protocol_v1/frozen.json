@@ -1,0 +1,116 @@
+{
+  "status": "frozen",
+  "version": "data_evaluation_protocol_v1",
+  "sources": {
+    "D:\\CV论文\\engagement_baseline\\configs\\data_evaluation_protocol_v1.json": "85169dcdd7bab46146beaabc853ee6af61630df8c64bf52fc2f97317627b6ea2",
+    "D:\\CV论文\\engagement_baseline\\data\\cmose_cache\\audio_text_v1\\manifest.csv": "35136ec7927de6afeb2ae0f1bfda35e484258def82d42179fa63d13c05cb03f8",
+    "D:\\CV论文\\engagement_baseline\\data\\cmose_audit\\visual_cache\\manifest.csv": "23841bbe463de90d0f6309a653b72e3658f9c700a202d9100bed378a69dc7e55",
+    "D:\\CV论文\\engagement_baseline\\data\\cmose_audit\\audio_text_v1\\manifest.csv": "1e96bebfb311a28e561c9c0def04121c9ca9a878f9feec495cb18af6cd199288",
+    "D:\\CV论文\\engagement_baseline\\data\\daisee_audit\\video_v2\\candidate_manifest.csv": "bceb0f6e3325c81720a32802b756d47c8296cbffcb81ba6ee87145ab637a079e",
+    "D:\\CV论文\\engagement_baseline\\17_freeze_data_protocol.py": "481734307106a19c63d25ad294b4b0cb33389d6b5500f7d4972b759979409dd7",
+    "D:\\CV论文\\engagement_baseline\\data_protocol.py": "64496304943a6d05a292955dd8cd473fa410db0150737114b8accb21117b4dda"
+  },
+  "summaries": {
+    "cmose_main": {
+      "counts": {
+        "train": 8567,
+        "validation": 2138,
+        "test": 1191
+      },
+      "classes_0_1_2_3": {
+        "train": [
+          245,
+          1566,
+          5934,
+          822
+        ],
+        "validation": [
+          57,
+          388,
+          1486,
+          207
+        ],
+        "test": [
+          35,
+          216,
+          824,
+          116
+        ]
+      }
+    },
+    "cmose_group_disjoint": {
+      "counts": {
+        "train": 8180,
+        "validation": 1870,
+        "test": 1846
+      },
+      "classes_0_1_2_3": {
+        "train": [
+          237,
+          1477,
+          5650,
+          816
+        ],
+        "validation": [
+          45,
+          340,
+          1321,
+          164
+        ],
+        "test": [
+          55,
+          353,
+          1273,
+          165
+        ]
+      }
+    },
+    "daisee_main": {
+      "counts": {
+        "train": 5357,
+        "validation": 1429,
+        "test": 1784
+      },
+      "classes_0_1_2_3": {
+        "train": [
+          34,
+          213,
+          2617,
+          2493
+        ],
+        "validation": [
+          23,
+          143,
+          813,
+          450
+        ],
+        "test": [
+          4,
+          84,
+          882,
+          814
+        ]
+      }
+    }
+  },
+  "components_all_cmose": 1727,
+  "components_available_cmose": 1677,
+  "group_training_requires_new_scalers": true,
+  "outputs": {
+    "cmose_all_samples.csv": "d65b724b07030365ca1b35145ee1b8a5ac6df4aa543889b9e84de9540324fc30",
+    "cmose_group_disjoint.csv": "922c09b4bf699056d2c682d05b28eca1571c6b18dde8412be8b3c9e97cd37557",
+    "cmose_group_disjoint_test_ids.json": "08f9583e1e86d85e87d08f575bef4000101da7c605734244f469a0e7ddac2f3a",
+    "cmose_group_disjoint_train_ids.json": "b69633e5e51ac0a6d450ea264737e7fec9f07a4167f8d3152639733689a08ee7",
+    "cmose_group_disjoint_validation_ids.json": "843f5a469edb6aa206bd7c306772909c06376e97665db805667742d7c926b0b0",
+    "cmose_main.csv": "2c514a16dbc6815937bf18560b0a5b2bd9b7bd673c8d43eb61b34660cacb8b8e",
+    "cmose_main_test_ids.json": "8e7e76e2ede1cd05375245cb2f859cfacbc51cfdd7498a1fd8f2d441ca8d714b",
+    "cmose_main_train_ids.json": "5fe21604ebf7aa93b4cbe47c07927ef4a4ef8ab58850e004572a806e0ea14f5f",
+    "cmose_main_validation_ids.json": "0750c84636a1bc25fde229cab14f7f67ecc700355b8bcb903573de385333689b",
+    "config.json": "85169dcdd7bab46146beaabc853ee6af61630df8c64bf52fc2f97317627b6ea2",
+    "daisee_all_samples.csv": "203e7bd864724085c40ed533103499d9ea7f003ebf83e68de6c193766f17b726",
+    "daisee_main.csv": "45497b4ac43e6b42c58dd0e17a6a9adf6be07f381045ec3a145978ba54ded945",
+    "daisee_main_test_ids.json": "88645f515370310ea492cdc63d70a57fb5e3810cc84aa1e2bbdf295f7e19e55d",
+    "daisee_main_train_ids.json": "505bda4e842e857bdc81f6c1d4676d3d6f50de3a139fd1f0b28f48d1b2f65c54",
+    "daisee_main_validation_ids.json": "ac7e83471e3918975dc318f9f40d34aa421fc4aae89dcd2baf7f1e9c325d0184"
+  }
+}

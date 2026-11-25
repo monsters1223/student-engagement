@@ -1,0 +1,140 @@
+This movie is 
+absolutely amazing!
+Language
+Vision
+Acoustic
+Modality
+Importance
+Router Network
+Feature Extraction
+Feature Extraction
+Unimodal Feature
+𝒇𝒍= 𝓔𝒍(𝑿𝒍)
+concat
+𝒇𝒗= 𝓔𝒗(𝑿𝒗)
+𝒇𝒂= 𝓔𝒂(𝑿𝒂)
+𝑿𝒍
+𝑿𝒂
+𝑓$ = ℱ(𝑓%, 𝑊)
+𝑿𝒗
+W = 𝒢𝑓
+W
+W
+Multimodal Feature
+Distill
+Positive
+Negative
+Multimodal Embedding
+Unimodal Embedding
+Fuse
+𝓛!"#
+𝓛$!%&#
+𝓛!'
+logits
+W
+PC
+𝓛(#$
+PC
+Language
+Feature
+Vision
+Feature
+Acoustic
+Feature
+Fusion
+Feature
+Predictive
+Capability
+Feature Flow
+Weight
+Direction
+EXPERTS BALANCE
+𝓛𝐞𝐧𝐭𝐫𝐨𝐩𝐲= 𝑁$ 𝑊(×log (𝑊()
+Combine
+Eq. (11)
+Eq. (1)
+Eq. (2)
+Figure 2. Architecture illustration of EMOE. ❶After the encoder, Mixture of Modality Experts passes the features through a router
+network that learns sample-specific weights. These weights guide the fusion of modalities within the multimodal embedding, forming the
+final multimodal feature (Sec. 3.2). ❷The weights also highlight the significance of each modality, allowing features in the unimodal
+embedding to be prioritized accordingly. Through Unimodal Distillation, critical unimodal feature information is transferred to the multi-
+modal feature, helping retain modality-specific traits (Sec. 3.3).
+distinct expert and compute weights accordingly, enabling
+more specialized and powerful capabilities.
+Dynamic fusion strategy.
+After obtaining the corre-
+sponding modality weights, fusing the features from differ-
+ent modalities becomes crucial. We design a corresponding
+transformer on the low-level features to extract their high-
+level features f ′
+m, m ∈{l, v, a}, while also addressing the
+issue of unaligned sequence lengths across different modal-
+ities. Next, we focus the modality fusion methods, illus-
+trated in Fig. 3. As we introduce the importance weights,
+weighted summation is the most intuitive form of fusion:
+fc = F(f ′, W)
+= wl × f ′
+l + wv × f ′
+v + wa × f ′
+a,
+(2)
+where fc means fused feature. Meanwhile, as many exist-
+ing models rely on concatenation for modality fusion, we
+additionally design an alternative fusion method based on
+feature concatenation to ensure compatibility and enhance
+the generality of our approach:
+fc = F(f ′, W)
+= [wl × f ′
+l, wv × f ′
+v, wa × f ′
+a].
+(3)
+This paper adopts summation as the default fusion method
+due to its superior overall performance; further details will
+be discussed in Sec. 4.2. Based on the fused features ob-
+tained in Eq. (2) and Eq. (3), we further use the fused modal-
+ity prediction head to obtain the prediction result ˆy and com-
+pute the loss function using the true result y:
+Lmulti = 1
+n
+n
+X
+i=1
+|yi −ˆyi|.
+(4)
+Experts balancing mechanism.
+Although Mixture of
+Modality Experts learns the basic modal importance capa-
+bilities, there still remains some bias in the learned modal
+weights during specific tests due to the highly individual-
+ized nature of the importance distribution across samples.
+Therefore, we add a single-modality prediction head, to
+calculate the importance of each modality for each sample
+based on the prediction results, which can be formulated as:
+cm = (yi −˜yi,m)2,
+I = softmax(
+1
+cm + ϵ),
+(5)
+where ˜y represents the predicted value for the correspond-
+ing single modality, ϵ denotes a very small positive num-
+ber and I refers to the importance coefficients for the three
+modalities. Since varying modality weights W is designed
+to best fit the importance of different modalities, we com-
+pare it here with the similarity in modality importance:
+Lsim =
+X
+m∈{l,v,a}
+S(wm, Im),
+(6)
+where S means similarity function. The computed Weight-
+Important Similarity assists in learning the classification ca-
+pabilities of individual modalities, thereby supplementing
+the modality importance information.
+Furthermore, the dynamically weighted fusion approach
+introduces a new problem. In multimodal learning, there is
+often a dominant modality that is more effective at convey-
+ing information and typically performs better in the early
+stages of training. However, due to the weighted fusion, the
+14317
+Authorized licensed use limited to: Shanghai Univ of Intl Business & Economics. Downloaded on November 19,2026 at 06:55:59 UTC from IEEE Xplore.  Restrictions apply. 

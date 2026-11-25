@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "new_seed42_matches_original_seed42_weights_history_predictions": true,
+  "seed43_changes_training_result": true,
+  "seed43_interrupted_recovery_exact_match": true,
+  "cross_seed_output_reuse_rejected": true,
+  "patch_crc": "passed",
+  "scope": "Local CPU smoke; eight GPU runs pending Colab execution."
+}

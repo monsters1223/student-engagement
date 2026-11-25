@@ -1,0 +1,161 @@
+Method
+WESAD
+SleepEDF
+ActionSense
+MMFit
+PAMAP2
+Avg.
+Single-agent baselines
+Single Agent
+0.787 ± 0.034
+0.498 ± 0.033
+0.569 ± 0.032
+0.772 ± 0.043
+0.493 ± 0.019
+0.624 ± 0.015
++ Self-Consistency
+0.779 ± 0.034
+0.513 ± 0.032
+0.537 ± 0.031
+0.859 ± 0.021
+0.491 ± 0.019
+0.636 ± 0.013
++ Self-Refine
+0.617 ± 0.095
+0.536 ± 0.032
+0.501 ± 0.055
+0.734 ± 0.052
+0.492 ± 0.018
+0.576 ± 0.025
+Modality agents + multi-agent debate baselines
++ Debate
+0.904 ± 0.025
+0.569 ± 0.031
+0.609 ± 0.031
+0.956 ± 0.012
+0.494 ± 0.018
+0.706 ± 0.011
++ MAD
+0.843 ± 0.031
+0.532 ± 0.030
+0.592 ± 0.031
+0.960 ± 0.011
+0.509 ± 0.018
+0.687 ± 0.011
++ CMD
+0.896 ± 0.025
+0.553 ± 0.033
+0.607 ± 0.031
+0.963 ± 0.011
+0.493 ± 0.018
+0.703 ± 0.011
++ ReConcile
+0.884 ± 0.027
+0.535 ± 0.031
+0.595 ± 0.031
+0.942 ± 0.014
+0.507 ± 0.018
+0.692 ± 0.011
+Modality agents + fusion agents (ours)
++ Semantic Fusion
+0.821 ± 0.032
+0.553 ± 0.031
+0.600 ± 0.031
+0.963 ± 0.011
+0.482 ± 0.018
+0.684 ± 0.012
++ Statistical Fusion
+0.925 ± 0.022
+0.573 ± 0.031
+0.598 ± 0.030
+0.959 ± 0.011
+0.475 ± 0.018
+0.706 ± 0.011
+ConSensus
+0.877 ± 0.027
+0.581 ± 0.031
+0.611 ± 0.031
+0.966 ± 0.011
+0.488 ± 0.018
+0.705 ± 0.011
+Table 6: Comparison of ConSensus with baseline methods in terms of macro-F1.
+To compare performance under comparable to-
+ken budgets with ConSensus, we evaluate all base-
+lines without iterative debate rounds. Table 5 re-
+ports the results. Debate and CMD exhibit iden-
+tical performance to statistical fusion, and MAD
+mirrors semantic fusion, as expected. ReConcile
+shows reduced accuracy (71.0%) when iterative re-
+finement is removed, performing 1.3% lower than
+ConSensus. Overall, ConSensus consistently out-
+performs debate-based baselines under equal token
+cost, demonstrating that its hybrid fusion achieves
+superior accuracy without relying on expensive it-
+erative deliberation.
+D
+Comparison to Supervised Models
+While ConSensus is designed as a training-free
+framework, we compare it to a supervised baseline
+to provide an upper-bound reference. We evaluate
+a Linear Discriminant Analysis (LDA) classifier,
+following prior multimodal fusion work (Schmidt
+et al., 2018), using the same feature representations
+provided to the LLM prompts. For each dataset, we
+train LDA on 60% of the samples without overlap
+with the test set. Table 7 reports the results.
+The supervised baseline achieves strong perfor-
+mance by leveraging labeled training data. Al-
+though ConSensus operates without task-specific
+training or retraining, it still performs strongly on
+selected datasets, including WESAD and MMFit.
+This suggests that ConSensus can be useful in de-
+ployment settings where labeled data are limited or
+training is infeasible.
+Dataset
+Supervised
+ConSensus
+WESAD
+0.903 ± 0.032
+0.880 ± 0.029
+SleepEDF
+0.829 ± 0.004
+0.600 ± 0.031
+ActionSense
+0.917 ± 0.013
+0.611 ± 0.031
+MMFit
+0.999 ± 0.004
+0.967 ± 0.010
+PAMAP2
+0.944 ± 0.010
+0.558 ± 0.026
+Avg.
+0.918 ± 0.013
+0.723 ± 0.026
+Table 7: Comparison between a supervised model and
+ConSensus in terms of accuracy. The supervised model
+is trained on the same feature representations, while
+ConSensus operates in a training-free setting.
+E
+Robustness to Noise
+To assess robustness under sensor corruption that
+may arise in practical deployments, we evaluate
+ConSensus under Additive White Gaussian Noise
+(AWGN) at 10 dB SNR. Table 8 reports the results.
+Overall, the performance trends remain similar to
+the main results in Table 1, with limited degra-
+dation under additional noise. We interpret this
+robustness as stemming from two factors: first, the
+feature-based prompting relies on statistical and
+frequency-domain descriptors that remain infor-
+mative under moderate perturbation; second, our
+hybrid fusion mechanism mitigates the impact of
+noisy modalities by aggregating complementary
+evidence across agents. These results support the
+practical applicability of ConSensus in noisy envi-
+ronments.
+F
+Prompt Templates
+We provide the detailed prompts used in the
+single-agent baseline and ConSensus for the
+32964

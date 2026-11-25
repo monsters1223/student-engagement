@@ -1,0 +1,37 @@
+[11] Mandia, S., Singh, K., Mitharwal, R.: Vision transformer for automatic student
+engagement estimation. In: 2022 IEEE 5th International Conference on Image
+Processing Applications and Systems (IPAS), pp. 1–6 (2022). IEEE
+[12] Pekrun, R.: The control-value theory of achievement emotions: Assumptions,
+corollaries, and implications for educational research and practice. Educational
+psychology review 18(4), 315–341 (2006)
+[13] Baker, R.S., D’Mello, S.K., Rodrigo, M.M.T., Graesser, A.C.: Better to be
+frustrated than bored: The incidence, persistence, and impact of learners’
+cognitive–affectivestatesduringinteractionswiththreedifferentcomputer-based
+learningenvironments.InternationalJournalofHuman-ComputerStudies68(4),
+223–241 (2010)
+[14] Santoni, M.M., Basaruddin, T., Junus, K.: Convolutional neural network model
+basedstudents’engagementdetectioninimbalanceddaiseedataset.International
+Journal of Advanced Computer Science and Applications 14(3), 617–626 (2023)
+[15] Mandia, S., Singh, K., Mitharwal, R.: Deep learning-based student engagement
+classificationinonlinelearning.InternationalJournalofPatternRecognitionand
+Artificial Intelligence 38(15), 2452026 (2024)
+[16] Kaur, A., Mustafa, A., Mehta, L., Dhall, A.: Prediction and localization of stu-
+dent engagement in the wild. In: 2018 Digital Image Computing: Techniques and
+Applications (DICTA), pp. 1–8 (2018). IEEE
+[17] Liao, J., Liang, Y., Pan, J.: Deep facial spatiotemporal network for engagement
+prediction in online learning. Applied Intelligence 51(10), 6609–6621 (2021)
+[18] Cui, Y., Jia, M., Lin, T.-Y., Song, Y., Belongie, S.: Class-balanced loss based on
+effective number of samples. In: Proceedings of the IEEE/CVF Conference on
+Computer Vision and Pattern Recognition, pp. 9268–9277 (2019)
+[19] Huang, C., Li, Y., Loy, C.C., Tang, X.: Learning deep representation for imbal-
+ancedclassification.In:ProceedingsoftheIEEEConferenceonComputerVision
+and Pattern Recognition, pp. 5375–5384 (2016)
+[20] Kang, B., Xie, S., Rohrbach, M., Yan, Z., Gordo, A., Feng, J., Kalantidis, Y.:
+Decouplingrepresentationandclassifierforlong-tailedrecognition.arXivpreprint
+arXiv:1910.09217 (2019)
+[21] Gupta, A., D’Cunha, A., Awasthi, K., Balasubramanian, V.: Daisee: Towards
+userengagementrecognitioninthewild.arXivpreprintarXiv:1609.01885(2016)
+[22] Whitehill, J., Serpell, Z., Lin, Y.-C., Foster, A., Movellan, J.R.: The faces of
+engagement:Automaticrecognitionofstudentengagementfromfacialexpressions.
+IEEE Transactions on Affective Computing 5(1), 86–98 (2014)
+24

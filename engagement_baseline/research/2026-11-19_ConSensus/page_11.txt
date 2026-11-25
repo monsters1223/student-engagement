@@ -1,0 +1,122 @@
+Yu, Wenlong Huang, Yevgen Chebotar, Pierre Ser-
+manet, Daniel Duckworth, Sergey Levine, Vincent
+Vanhoucke, Karol Hausman, Marc Toussaint, Klaus
+Greff, and 3 others. 2023. Palm-e: an embodied
+multimodal language model. In Proceedings of the
+40th International Conference on Machine Learning,
+ICML’23. JMLR.org.
+Jinghan Du, Minghua Hu, and Weining Zhang. 2020.
+Missing data problem in the monitoring system: A
+review. IEEE Sensors Journal, 20(23):13984–13998.
+Yilun Du, Shuang Li, Antonio Torralba, Joshua B.
+Tenenbaum, and Igor Mordatch. 2024. Improving
+factuality and reasoning in language models through
+multiagent debate. In Proceedings of the 41st Inter-
+national Conference on Machine Learning, ICML’24.
+JMLR.org.
+Aaron Grattafiori, Abhimanyu Dubey, Abhinav Jauhri,
+Abhinav Pandey, Abhishek Kadian, Ahmad Al-
+Dahle, Aiesha Letman, Akhil Mathur, Alan Schel-
+ten, Alex Vaughan, Amy Yang, Angela Fan, Anirudh
+Goyal, Anthony Hartshorn, Aobo Yang, Archi Mi-
+tra, Archie Sravankumar, Artem Korenev, Arthur
+Hinsvark, and 542 others. 2024. The llama 3 herd of
+models. Preprint, arXiv:2407.21783.
+A. Ali Heydari, Ken Gu, Vidya Srinivas, Hong Yu, Zhi-
+han Zhang, Yuwei Zhang, Akshay Paruchuri, Qian
+He, Hamid Palangi, Nova Hammerquist, Ahmed A.
+Metwally, Brent Winslow, Yubin Kim, Kumar Ayush,
+Yuzhe Yang, Girish Narayanswamy, Maxwell A. Xu,
+Jake Garrison, Amy Armento Lee, and 19 others.
+2025.
+The anatomy of a personal health agent.
+Preprint, arXiv:2508.20148.
+Sirui Hong, Mingchen Zhuge, Jonathan Chen, Xiawu
+Zheng, Yuheng Cheng, Jinlin Wang, Ceyao Zhang,
+zili wang, Steven Yau, Zijuan Lin, Liyang Zhou,
+Chenyu Ran, Lingfeng Xiao, Chenglin Wu, and Jür-
+gen Schmidhuber. 2024. Metagpt: Meta program-
+ming for a multi-agent collaborative framework. In
+International Conference on Representation Learn-
+ing, volume 2024, pages 23247–23275.
+Xinmeng Hou, Wuqi Wang, Long Yang, Hao Lin,
+Jinglun Feng, Haigen Min, and Xiangmo Zhao. 2025.
+Driveagent: Multi-agent structured reasoning with
+llm and multimodal sensor fusion for autonomous
+driving.
+IEEE Robotics and Automation Letters,
+10(11):12189–12196.
+Sheikh Asif Imran, Mohammad Nur Hossain Khan,
+Subrata Biswas, and Bashima Islam. 2025. Llasa:
+A sensor-aware llm for natural language reason-
+ing of human activity from imu data.
+Preprint,
+arXiv:2406.14498.
+B. Kemp, A.H. Zwinderman, B. Tuk, H.A.C. Kam-
+phuisen, and J.J.L. Oberye. 2000. Analysis of a sleep-
+dependent neuronal feedback loop: the slow-wave
+microcontinuity of the eeg. IEEE Transactions on
+Biomedical Engineering, 47(9):1185–1194.
+Yubin Kim, Xuhai Xu, Daniel McDuff, Cynthia
+Breazeal, and Hae Won Park. 2024.
+Health-llm:
+Large language models for health prediction via wear-
+able sensor data. In Proceedings of the fifth Confer-
+ence on Health, Inference, and Learning, volume 248
+of Proceedings of Machine Learning Research, pages
+522–539. PMLR.
+Patrick Langer,
+Thomas Kaar,
+Max Rosenblattl,
+Maxwell A. Xu, Winnie Chow, Martin Maritsch,
+Aradhana Verma, Brian Han, Daniel Seung Kim,
+Henry Chubb, Scott Ceresnak, Aydin Zahedivash,
+Alexander Tarlochan Singh Sandhu, Fatima Ro-
+driguez, Daniel McDuff, Elgar Fleisch, Oliver
+Aalami, Filipe Barata, and Paul Schmiedmayer. 2025.
+Opentslm: Time-series language models for reason-
+ing over multivariate medical text- and time-series
+data. Preprint, arXiv:2510.02410.
+Guohao Li, Hasan Hammoud, Hani Itani, Dmitrii
+Khizbullin, and Bernard Ghanem. 2023.
+Camel:
+Communicative agents for "mind" exploration of
+large language model society. In Advances in Neural
+Information Processing Systems, volume 36, pages
+51991–52008. Curran Associates, Inc.
+Tian Liang, Zhiwei He, Wenxiang Jiao, Xing Wang,
+Yan Wang, Rui Wang, Yujiu Yang, Shuming Shi, and
+Zhaopeng Tu. 2024. Encouraging divergent thinking
+in large language models through multi-agent debate.
+In Proceedings of the 2024 Conference on Empiri-
+cal Methods in Natural Language Processing, pages
+17889–17904, Miami, Florida, USA. Association for
+Computational Linguistics.
+Xin Liu, Daniel McDuff, Geza Kovacs, Isaac Galatzer-
+Levy, Jacob Sunshine, Jiening Zhan, Ming-Zher Poh,
+Shun Liao, Paolo Di Achille, and Shwetak Patel.
+2023. Large language models are few-shot health
+learners. Preprint, arXiv:2305.15525.
+F Lotte, L Bougrain, A Cichocki, M Clerc, M Con-
+gedo, A Rakotomamonjy, and F Yger. 2018.
+A
+review of classification algorithms for eeg-based
+brain–computer interfaces: a 10 year update. Journal
+of Neural Engineering, 15(3):031005.
+Chris Lu, Cong Lu, Robert Tjarko Lange, Jakob N.
+Foerster, Jeff Clune, and David Ha. 2024. The ai
+scientist: Towards fully automated open-ended scien-
+tific discovery. CoRR, abs/2408.06292.
+Aman Madaan, Niket Tandon, Prakhar Gupta, Skyler
+Hallinan, Luyu Gao, Sarah Wiegreffe, Uri Alon,
+Nouha Dziri, Shrimai Prabhumoye, Yiming Yang,
+Shashank Gupta, Bodhisattwa Prasad Majumder,
+Katherine Hermann, Sean Welleck, Amir Yazdan-
+bakhsh, and Peter Clark. 2023. Self-refine: Itera-
+tive refinement with self-feedback. In Advances in
+Neural Information Processing Systems, volume 36,
+pages 46534–46594. Curran Associates, Inc.
+Meta AI. 2025. The llama 4 herd: The beginning of a
+new era of natively multimodal ai innovation. Tech-
+nical report, Meta Platforms, Inc.
+32960

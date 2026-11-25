@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "controlled_interruption": "epoch1_batch1",
+  "current_and_best_weights_exact_match": true,
+  "epoch_history_exact_match": true,
+  "best_predictions_exact_match": true,
+  "scope": "CPU smoke, 2 epochs, 8 train and 16 validation records; CUDA resume pending Colab execution."
+}

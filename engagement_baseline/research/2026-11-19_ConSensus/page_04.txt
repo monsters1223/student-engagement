@@ -1,0 +1,110 @@
+⋯
+Acc
+ECG
+Resp
+Multimodal Sensing
+Acc Agent
+ECG Agent
+Resp Agent
+“What is the 
+emotional state?”
+Task
+Reason: …
+Ans: stress
+Reason: …
+Ans: stress
+Reason: …
+Ans: amusement
+Ans: stress
+Majority
+Voting
+Semantic Fusion Agent
+Statistical Fusion Agent
+Hybrid Fusion Agent
+Fixed
+answer
+Final reason: …
+Final ans: stress
+Modality Agents
+Fusion Agents
+Figure 4: Overview of ConSensus: (i) Modality agents generate specialized per-sensor interpretations; (ii) a semantic
+fusion agent aggregates cross-modal reasoning; (iii) a statistical fusion agent provides an output that anchors the
+reasoning to the majority; and (iv) a hybrid fusion agent reconciles both outputs to yield the final decision.
+Observation 2: An LLM-based judge is prone
+to knowledge bias, whereby prior domain
+knowledge can mislead consensus even when
+robust evidence exists in other modalities.
+A natural approach to mitigating knowledge bias
+is majority voting, which relies on statistical ag-
+gregation rather than semantic reasoning or prior
+knowledge. Majority voting is a simple and widely
+used form of late fusion that can be effective when
+multiple modalities provide reliable and comple-
+mentary evidence. From this perspective, aggregat-
+ing modality-level predictions through agreement
+offers a practical way to improve robustness against
+individual reasoning errors.
+Conversely, when modality errors are correlated
+or sensor inputs are corrupted or missing (i.e., sen-
+sor failure), which is common in real-world sens-
+ing (Du et al., 2020), majority voting can fail catas-
+trophically. Figure 3c illustrates such a failure case
+under 30% missing modalities. Sensor failures vio-
+late the core assumption of majority voting (Con-
+dorcet, 1785) (i.e., voter reliability and indepen-
+dence), causing statistical aggregation to converge
+toward an incorrect consensus. In contrast, the
+judge agent identifies uncertainty cues to discount
+unreliable reasoning and prioritize complementary
+modalities that provide consistent rationales.
+Observation 3: Majority voting is prone to
+sensor failure, often producing unreliable votes
+and false consensus in multimodal sensing.
+Together, observations 1–3 reveal complemen-
+tary failure modes in multimodal reasoning: single-
+agent reasoning suffers from incomplete cross-
+modal interpretation (Observation 1), semantic ag-
+gregation is vulnerable to knowledge bias (Observa-
+tion 2), and statistical aggregation is fragile under
+sensor failures (Observation 3). These observa-
+tions jointly expose a fundamental tension between
+semantic-level and statistical aggregation.
+3
+Method
+We
+introduce
+ConSensus,
+a
+training-free
+Conversational Sensor Fusion framework that
+performs multimodal sensing via structured, role-
+specialized multi-agent collaboration (Figure 4).
+ConSensus comprises four defined agent roles:
+(i) modality agents, each specialized to a single
+sensor modality and responsible for producing
+task-relevant semantic interpretations; (ii) a se-
+mantic fusion agent that integrates modality-agent
+outputs into a holistic prediction by reasoning
+over cross-modal semantic evidence; (iii) a sta-
+tistical fusion agent that reasons over a fixed
+prediction anchored to a majority-vote consensus
+of modality-level predictions, providing robustness
+against prior-driven knowledge bias; and (iv) a
+hybrid fusion agent that arbitrates between the
+outputs of the semantic and statistical fusion agents.
+By explicitly balancing knowledge-grounded and
+consensus-grounded reasonings, the hybrid fusion
+agent produces the final prediction.
+3.1
+Modality Agents
+ConSensus instantiates a set of modality agents
+{Amod
+1
+, Amod
+2
+, . . . , Amod
+N }, where each agent Amod
+i
+is assigned to a single sensor modality mi and is
+responsible for producing a task-relevant semantic
+32953

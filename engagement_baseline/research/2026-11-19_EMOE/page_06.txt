@@ -1,0 +1,361 @@
+Methods
+Setting
+ACC7 ↑
+ACC2 ↑
+F1 ↑
+MAE ↓
+EF-LSTM [52]
+Aligned
+33.7
+75.3
+75.2
+1.386
+LF-DNN [52]
+31.5
+78.4
+78.3
+0.972
+TFN [63]
+31.9
+78.8
+78.9
+0.953
+LMF [32]
+36.9
+78.7
+78.7
+0.931
+MFN [64]
+35.6
+78.4
+78.4
+0.964
+Graph-MFN [65]
+31.5
+78.1
+78.1
+0.970
+MCTN [39]
+33.1
+79.3
+80.0
+0.963
+MulT [44]
+35.1
+80.0
+80.1
+0.936
+MISA [14] ∗
+41.8
+84.2
+84.2
+0.754
+Self-MM [60] ∗
+45.3
+84.9
+84.9
+0.738
+MMIM [13] ∗
+45.8
+84.6
+84.5
+0.717
+DMD [29] ∗
+46.2
+83.2
+83.2
+0.721
+EMOE (Ours)∗
+47.7
+85.4
+85.4
+0.710
+EF-LSTM [52]
+Unaligned
+31.0
+73.6
+74.5
+1.420
+LF-DNN [52]
+32.5
+78.2
+78.3
+0.987
+TFN [63]
+35.3
+76.5
+76.6
+0.995
+LMF [32]
+31.1
+79.1
+79.1
+0.963
+MFN [64]
+34.7
+80.0
+80.1
+0.971
+Graph-MFN [65]
+34.4
+79.4
+79.2
+0.930
+MCTN [39]
+31.9
+77.1
+77.3
+1.033
+MulT [44]
+33.2
+80.3
+80.3
+0.933
+MISA [14] ∗
+43.6
+83.8
+83.9
+0.742
+Self-MM [60] ∗
+45.7
+83.4
+83.6
+0.724
+MMIM [13] ∗
+45.9
+83.4
+83.4
+0.777
+DMD [29] ∗
+46.7
+84.0
+84.0
+0.721
+EMOE (Ours)∗
+47.8
+85.4
+85.3
+0.697
+Table 1. Comparison on CMU-MOSI dataset. Bold is the best.
+ACC7, ACC2 and F1 values are shown as percentages. * indicates
+BERT-based language features. See details in Sec. 4.1.
+by using the metrics: 7-class Accuracy (ACC-7), Binary
+Accuracy (ACC-2), F1-score (F1), and Mean-absolute Er-
+ror (MAE). For MIntRec, we follow the standard protocol
+from the previous work [43, 66], evaluating the results via
+the following metrics: Accuracy (ACC), F1-score (F1), Pre-
+cision (P), and Recall (R) for the intent recognition.
+Implementation details.
+For CMU-MOSI and CMU-
+MOSEI, we utilize 300-dimensional GloVe language fea-
+tures [37] and 768-dimensional BERT-base-uncased hidden
+states [25]. Facet [2] provides 35 facial action unit visual
+features, and COVAREP [7] offers 74-dimensional acous-
+tic features. On MIntRec, dimensions for text, visual, and
+acoustic features are 768, 256, and 768, respectively. The
+experimental results are obtained by selecting the peak val-
+ues under the same conditions. Optimal values for α, λ1,
+and λ2 are set to 0.1, with a fixed temperature of 0.1 based
+on validation performance. Experiments are conducted on
+a PyTorch framework using an RTX 4090 GPU with 24GB
+memory, with a batch size of 16 and training for 50 epochs.
+4.1. Comparison with the state-of-the-art
+Results on the MER dataset. We compare EMOE with
+the current state-of-the-art MER methods under the same
+dataset settings (unaligned or aligned). Tab. 1 and Tab. 2 il-
+lustrate the comparison on CMU-MOSI and CMU-MOSEI
+datasets, respectively.
+Obviously, our proposed EMOE
+Methods
+Setting
+ACC7 ↑
+ACC2 ↑
+F1 ↑
+MAE ↓
+EF-LSTM [52]
+Aligned
+47.4
+78.2
+77.9
+0.620
+LF-DNN [52]
+51.7
+83.5
+83.1
+0.568
+TFN [63]
+50.9
+80.4
+80.7
+0.574
+LMF [32]
+52.3
+84.7
+84.5
+0.564
+MFN [64]
+50.8
+84.0
+84.0
+0.574
+Graph-MFN [65]
+51.6
+84.6
+84.5
+0.553
+MFM [45]
+49.4
+83.5
+83.4
+0.590
+MulT [44]
+52.3
+82.7
+82.8
+0.572
+MISA [14] ∗
+52.3
+85.3
+85.1
+0.543
+Self-MM [60] ∗
+53.2
+84.5
+84.3
+0.540
+MMIN [13] ∗
+50.1
+83.6
+83.5
+0.580
+DMD [29] ∗
+52.4
+84.8
+84.7
+0.546
+EMOE (Ours)∗
+54.1
+85.3
+85.3
+0.536
+EF-LSTM [52]
+Unaligned
+46.3
+76.1
+75.9
+0.594
+LF-DNN [52]
+52.3
+83.7
+83.2
+0.561
+TFN [63]
+50.2
+84.2
+84.0
+0.573
+LMF [32]
+51.9
+83.8
+83.9
+0.565
+MFN [64]
+51.3
+83.2
+83.3
+0.567
+Graph-MFN [65]
+51.8
+84.2
+84.2
+0.568
+MFM [45]
+52.0
+82.3
+82.5
+0.572
+MulT [44]
+53.2
+84.0
+84.0
+0.556
+MISA [14] ∗
+51.0
+84.8
+84.8
+0.557
+Self-MM [60] ∗
+52.9
+85.3
+84.8
+0.535
+MMIN [13] ∗
+52.6
+81.5
+81.3
+0.578
+DMD [29] ∗
+53.1
+84.7
+84.7
+0.536
+EMOE (Ours)∗
+53.9
+85.5
+85.5
+0.530
+Table 2. Comparison on CMU-MOSEI dataset. Bold is the best.
+ACC7, ACC2 and F1 values are shown as percentages. * indicates
+BERT-based language features. See details in Sec. 4.1.
+Methods
+ACC ↑
+F1 ↑
+P ↑
+R ↑
+MAG-BERT [41]
+70.34
+68.19
+68.31
+69.36
+MulT [44]
+72.58
+69.36
+70.73
+69.47
+MISA [14]
+72.36
+70.57
+71.24
+70.41
+EMOE (Ours)
+72.58
+70.73
+72.08
+70.86
+Table 3. Comparison on MIntRec dataset. Bold is the best. ACC,
+F1, P and R values are shown as percentages. Refer to Sec. 4.1.
+achieves better accuracy than other MER methods under
+both unaligned and aligned settings.
+It is worth high-
+lighting that EMOE exhibits significant improvements in
+ACC7, achieving 1.5% increase over DMD [29] (47.7% vs.
+46.2%) in the aligned setting and a 1.1% increase (47.8%
+vs.
+46.7%) in the unaligned setting on the CMU-MOSI
+dataset. Likewise, other metrics also demonstrate varying
+degrees of improvement.
+For example, the F1 score in-
+creased by 0.5% (85.4% vs. 84.9%) compared to Self-MM
+[60]. Such improvements are also observed on the CMU-
+MOSEI dataset. Compare with these state-of-the-art meth-
+ods that adopt a unified fusion paradigm (such as tensor
+fusion, graph convolutional networks, and gating mecha-
+nisms), the proposed EMOE efficiently learns the impor-
+tance of different modalities for each sample and performs
+dynamic modality fusion accordingly. Further, we also re-
+tain the predictive capability of unimodal models by lever-
+aging unimodal guidance for multimodal feature learning,
+which ensures that multimodal learning accounts for both
+the homogeneity and heterogeneity of the modalities.
+14319
+Authorized licensed use limited to: Shanghai Univ of Intl Business & Economics. Downloaded on November 19,2026 at 06:55:59 UTC from IEEE Xplore.  Restrictions apply. 

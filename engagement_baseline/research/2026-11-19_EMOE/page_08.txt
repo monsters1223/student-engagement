@@ -1,0 +1,86 @@
+Negative
+Positive
+(a) EMOE (w/o MoME., UD.)
+(b) EMOE (w/o UD.)
+(c) EMOE
+Figure 5. T-SNE visualization of feature distribution on MOSI. The lighter the color, the more positive the emotion. EMOE demonstrates
+promising performance in the emotion category. Please refer to Sec. 4.2.
+modality importance
+modality weights
+L
+V
+A
+L
+V
+A
+samples
+Figure 6.
+Visualization of modality importance and modality
+weight on MOSI. The ones with frames represent the maximum
+values in each column. Please refer to Sec. 4.2.
+to the values of the hyper-parameters.
+Visualization of feature distribution.
+To prove the ef-
+fectiveness of the method, we visualize the feature distri-
+butions of EMOE, EMOE (w/o MoME., UD.), and EMOE
+(w/o UD.) in Fig. 5 for a quantitative comparison. Here,
+EMOE (w/o MoME., UD.) refers to the baseline without
+MoME and UD, while EMOE (w/o UD.) represents EMOE
+with only MoME included. To visualize the feature distri-
+bution, we use the test set of the CMU-MOSI dataset as our
+sample. t-SNE projects selected sample features into 2D
+space. Under EMOE (w/o MoME., UD.), the distribution
+is irregular. EMOE (w/o UD.) improves it slightly, while
+EMOE results show a more compact and consistent distri-
+bution aligned with emotional intensity. It is important to
+note that since this is a regression task, the ideal outcome
+is a gradient-like distribution, not clustering. Therefore, our
+results indicate that EMOE enhances feature distinctiveness
+and better predicts emotions.
+Visualization of the modality weight.
+To demonstrate
+the effectiveness of MoME, we visualize modality impor-
+tance and the modality weights across different samples,
+as shown in Fig. 6.
+We select some samples from the
+MOSI dataset and measured each modality’s importance
+during fusion based on its single-modality prediction capa-
+bility. We then compare these contributions to the modal-
+ity weights obtained through training. Darker color blocks
+indicate a higher proportion. The results indicate that the
+predictive efficiency of different weights vary across sam-
+ples, underscoring the importance of MoME. Additionally,
+we observe a strong correlation between the learned modal-
+ity weights and their respective predictive efficiency. This
+alignment suggests that the model effectively captures and
+utilizes the relevance of each modality, further demonstrat-
+ing the efficiency and versatility of our proposed method.
+5. Conclusion
+In this paper, we explore the issue of inconsistent modal-
+ity importance across different input samples in the mul-
+timodal emotion recognition task.
+Our work introduces
+a simple yet effective method for dynamic modality fu-
+sion, namely Modality-Specific Enhanced Dynamic Emo-
+tion Experts (EMOE). We utilize the Mixture of Modality
+Experts to calculate the importance weights of each modal-
+ity, achieving sample-level dynamic fusion. Additionally,
+we guide multimodal learning through single-modal feature
+distillation, endowing the prediction results with modality-
+specific information. The effectiveness of EMOE has been
+thoroughly validated against numerous popular counter-
+parts across various MER and MIR tasks. We hope this
+work will serve as a multimodal fusion paradigm, paving
+the way for future research on related problems.
+Acknowledgement. This research is supported by the Na-
+tional Key Research and Development Project of China
+(2024YFC3308400), the National Natural Science Founda-
+tion of China (Grants 62272354, 62361166629, 62176188,
+623B2080), the Major Project of Science and Technol-
+ogy Innovation of Hubei Province (2024BCA003) and
+the Wuhan University Undergraduate Innovation Research
+Fund Project. The supercomputing system at the Supercom-
+puting Center of Wuhan University supports the numerical
+calculations in this paper.
+14321
+Authorized licensed use limited to: Shanghai Univ of Intl Business & Economics. Downloaded on November 19,2026 at 06:55:59 UTC from IEEE Xplore.  Restrictions apply. 

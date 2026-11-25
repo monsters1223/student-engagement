@@ -1,0 +1,218 @@
+0.5
+0.55
+0.6
+0.65
+0.7
+25
+35
+45
+55
+65
+0.01
+0.05
+0.1
+0.5
+1
+𝑨𝑪𝑪𝟕
+𝑴𝑨𝑬
+𝐀𝐂𝐂𝟕
+𝐌𝐀𝐄
+0.5
+0.55
+0.6
+0.65
+0.7
+25
+35
+45
+55
+65
+0.01
+0.05
+0.1
+0.5
+1
+𝑨𝑪𝑪𝟕
+𝑴𝑨𝑬
+𝐀𝐂𝐂𝟕
+𝐌𝐀𝐄
+0.5
+0.55
+0.6
+0.65
+0.7
+25
+35
+45
+55
+65
+0.01
+0.05
+0.1
+0.5
+1
+𝑨𝑪𝑪𝟕
+𝑴𝑨𝑬
+𝐀𝐂𝐂𝟕
+𝐌𝐀𝐄
+0.5
+0.55
+0.6
+0.65
+0.7
+25
+35
+45
+55
+65
+0.05
+0.1
+0.5
+1
+𝑨𝑪𝑪𝟕
+𝑴𝑨𝑬
+𝐀𝐂𝐂𝟕
+𝐌𝐀𝐄
+𝜶
+𝝀𝟏
+𝒕
+𝝀𝟐
+Figure 4. Sensitivity analysis on MER datasets. The results are obtained by varying the value of the corresponding hyperparameter, while
+fixing the other hyper-parameters to the values adopted in the experiments. Refer to Sec. 4.2.
+MoME
+UD
+ACC7
+ACC2
+F1
+MAE
+43.0
+84.3
+84.4
+0.751
+✓
+46.2
+85.2
+85.1
+0.716
+✓
+45.0
+84.8
+84.7
+0.748
+✓
+✓
+47.7
+85.4
+85.4
+0.710
+Table 4. Ablation study of the key components in EMOE on MOSI
+dataset. Please see Sec. 4.2 for details.
+Methods
+ACC7
+ACC2
+F1
+Ours (w/o RE)
+45.3
+85.1
+85.1
+Ours (w/o WIS)
+46.8
+85.3
+85.3
+Ours
+47.8
+85.4
+85.4
+Table 5. Ablation study of the balancing mechanism in EMOE
+on MOSI dataset. RE is router entropy loss, and WIS is weight-
+importance similarity loss. Please see Sec. 4.2 for details.
+Methods
+Setting
+ACC7
+ACC2
+F1
+Sum
+Aligned
+47.7
+85.4
+85.4
+Concat
+45.9
+85.5
+85.5
+Sum
+Unaligned
+47.8
+85.4
+85.3
+Concat
+47.4
+85.4
+85.4
+Table 6. Fusion methods comparison on MOSI dataset. Sum is
+summation and concat is concatenation. See Sec. 4.2 for details.
+Results on the MIR dataset. To further validate the per-
+formance of EMOE, we evaluate the effectiveness on the
+MIntRec dataset and report the results in Tab. 3.
+Com-
+pare with MISA [14], EMOE demonstrates superior perfor-
+mance, particularly with Precision improving from 71.24%
+to 72.08%. Other metrics also show varying degrees of im-
+provement. Actually, similar to MER, MIR involves the
+classification of human intentions. The complexity of the
+human mental world results in varying sample-level im-
+portance across different modalities (language, visual, and
+acoustic) when expressing intentions. Therefore, the pro-
+posed EMOE also achieves outstanding performance when
+applied to the MIR task, outperforming other methods.
+4.2. Ablation study
+Quantitative analysis. We evaluate the effects of EMOE’s
+key components on MOSI dataset, including Mixture of
+Modality Expert (MoME), Unimodal Distillation (UD). The
+results are shown in Tab. 4. Our observations are as follows.
+Firstly, MoME significantly improves the performance
+of MER, indicating that dynamically fusing features from
+different modalities based on their importance at the sam-
+ple level enables the model to better utilize useful infor-
+mation from each modality for multimodal information fu-
+sion. We also conduct ablation experiments on the expert
+balance mechanism in MoME. As illustrated in Tab. 5, the
+weight and contribution similarity loss, along with the rout-
+ing entropy loss, significantly improve the model’s perfor-
+mance. Secondly, we observe that incorporating UD into
+the model yields notable improvements, particularly in the
+ACC7 (47.7% vs. 46.2%) for coarse-grained classification.
+This suggests that during modal fusion, there is often a
+focus on the homogeneity between modalities, which can
+lead to the neglect of valuable coarse-grained classification
+information provided by individual modalities. UD effec-
+tively supplements this modality-specific information, fill-
+ing in the gaps left by fusion alone. Thirdly, to further
+demonstrate the generality of MoME, we conduct compar-
+ative experiments with different fusion strategies (summa-
+tion and concatenation), as shown in Tab. 6. The results of
+different fusion strategies are fairly close, suggesting that
+weighted concatenation can still capture the importance of
+different modalities, achieving dynamic fusion. Therefore,
+our approach can serve, to some extent, as a paradigm for
+solving such problems, with broad applicability.
+Sensitivity analysis.
+To demonstrate the EMOE’s ro-
+bustness, we conduct the sensitivity analysis for hyper-
+parameters. Since the focus is on the model’s overall per-
+formance, we test multiple settings of the loss parameters α,
+λ1, and λ2, as well as the temperature value t of the routing
+network, under both aligned and unaligned configurations
+on the MOSI and MOSEI datasets. In particular, the sensi-
+tivity analysis is conducted by varying the value of the cor-
+responding hyper-parameter, while fixing the other hyper-
+parameters to the values adopted in the experiments. Fig. 4
+presents the averaged results of different parameters across
+various datasets, illustrating that the overall metrics remain
+relatively stable. Notably, when the temperature value t is
+too low, it causes a catastrophic disproportion in the initial
+weights of the router network, so we excluded those ex-
+treme outliers from the analysis. Overall, it is evident that
+the performance of the proposed approach is not sensitive
+14320
+Authorized licensed use limited to: Shanghai Univ of Intl Business & Economics. Downloaded on November 19,2026 at 06:55:59 UTC from IEEE Xplore.  Restrictions apply. 

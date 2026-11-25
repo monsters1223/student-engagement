@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "archive_sha256": "6e7870ac8fcd1d9e7239884dd01d8658dbaf4adad1a0b43e6352e03a2572c93f",
+  "members_crc_checked": 17,
+  "all_epochs_and_selection_verified": true,
+  "all_epoch_overall_sklearn_verified": true,
+  "comparison_matches_colab": true,
+  "checks": {
+    "uniform": {
+      "replayed_rows": 8,
+      "max_weight_difference": 0.0,
+      "local_initialization_matches": false
+    },
+    "routed": {
+      "replayed_rows": 8,
+      "max_weight_difference": 1.1920928955078125e-07,
+      "local_initialization_matches": false
+    }
+  },
+  "local_torch": "2.5.1+cpu"
+}

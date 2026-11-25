@@ -1,0 +1,137 @@
+Method
+WESAD
+SleepEDF
+ActionSense
+MMFit
+PAMAP2
+Avg.
+Modality agents (single-round)
++ Debate
+0.907 ± 0.024
+0.588 ± 0.031
+0.607 ± 0.031
+0.953 ± 0.012
+0.551 ± 0.026
+0.721 ± 0.025
++ MAD
+0.847 ± 0.030
+0.551 ± 0.030
+0.591 ± 0.030
+0.960 ± 0.011
+0.581 ± 0.026
+0.706 ± 0.025
++ CMD
+0.899 ± 0.025
+0.575 ± 0.032
+0.608 ± 0.031
+0.964 ± 0.011
+0.553 ± 0.026
+0.720 ± 0.025
++ ReConcile
+0.886 ± 0.026
+0.557 ± 0.030
+0.596 ± 0.031
+0.944 ± 0.013
+0.566 ± 0.026
+0.710 ± 0.025
++ Semantic Fusion
+0.825 ± 0.031
+0.580 ± 0.031
+0.605 ± 0.033
+0.964 ± 0.011
+0.559 ± 0.026
+0.707 ± 0.026
++ Statistical Fusion
+0.927 ± 0.021
+0.592 ± 0.032
+0.597 ± 0.033
+0.960 ± 0.011
+0.534 ± 0.026
+0.722 ± 0.026
+ConSensus
+0.880 ± 0.029
+0.600 ± 0.031
+0.611 ± 0.031
+0.967 ± 0.010
+0.558 ± 0.026
+0.723 ± 0.026
+Table 5: Comparison of ConSensus with multi-agent debate baselines under equal token cost (without iterative
+debate rounds). Results for the individual semantic and statistical fusion agents are also reported for reference. The
+best and second-best accuracies are highlighted in bold and underline, respectively.
+cording to dataset-specific guidelines or established
+signal processing methods (Schmidt et al., 2018;
+Xu et al., 2025), as summarized in Table 4. To eval-
+uate system robustness against sensor failure, we
+simulated 10%, 30%, and 50% modality dropout
+rates by randomly masking sensor streams with
+zeros prior to feature extraction. Detailed task de-
+scriptions, class definitions, and feature extraction
+procedures were stored as metadata and dynam-
+ically parsed into the LLM prompts to provide
+environmental context.
+Data Split. We split each dataset into an example
+set (for 1-shot in-context learning) and a test set to
+prevent data leakage. We adopt a within-subject
+split strategy, assuming each user provides a single
+data instance per class with minimal effort. Sensor
+data such as EEG exhibit substantial inter-subject
+domain shift (Lotte et al., 2018; Wang et al., 2019),
+which even remains an open challenge in the sens-
+ing community. Since LLMs are highly sensitive
+to in-context examples, cross-subject examples
+can incur significant performance variance. As
+our primary goal is to analyze multimodal fusion
+behavior under controlled conditions, we adopt
+within-subject calibration to isolate fusion effects
+from confounding domain-shift factors.
+Data Subsampling. Due to the high token cost of
+processing heavy sensor feature sequences with
+multiple LLMs (gpt-oss-20B, gpt-oss-120B,
+Llama-3.1-8B-Instruct, and Llama-4-Scout-
+17B-16E) and multi-agent baselines that require
+iterative debate rounds, we evaluate ConSensus on
+balanced dataset subsets. We sample 50 instances
+per class for WESAD, SleepEDF, and ActionSense
+(datasets with <10 classes), and 30 instances per
+class for MMFit and PAMAP2 (datasets with ≥10
+classes), resulting in test sets of 150–360 samples
+per task. Subsampling was performed uniformly
+while preserving the original class and subject dis-
+tributions, and the same subsets were used across
+all baselines to ensure fair comparison. This strat-
+egy was adopted solely to make comparison across
+methods computationally feasible under identical
+budgets, rather than as a requirement of the pro-
+posed framework.
+We construct a single maximally large and di-
+verse test split for each dataset to maximize sam-
+ple coverage under limited computational budgets.
+Since ConSensus is training-free and determinis-
+tic (temperature= 0 for all methods except Self-
+Consistency), the main source of randomness arises
+from dataset subsampling. We therefore report
+standard deviations using 1,000-iteration bootstrap
+resampling to estimate variance over samples. This
+evaluation protocol is adopted to prioritize broad
+benchmark coverage with multiple tasks and sen-
+sors, rather than to restrict statistical rigor.
+B
+Results in Macro-F1
+Table 6 reports the main results in terms of macro-
+F1. Since the evaluated datasets are class-balanced,
+the macro-F1 results show trends similar to the
+accuracy results in Table 1.
+C
+Multi-Agent Debate Performance
+without Iterative Rounds
+In our main experiments, multi-agent debate base-
+lines (Debate, MAD, CMD, ReConcile) employ
+two additional iterative rounds to refine initial pre-
+dictions. These additional rounds incur substan-
+tially higher token cost than ConSensus. Without
+these iterative rounds, Debate and CMD reduce
+to majority voting, equivalent to our statistical fu-
+sion agent, while MAD reduces to an LLM judge,
+equivalent to our semantic fusion agent. ReConcile
+differs by applying confidence-weighted voting.
+32963

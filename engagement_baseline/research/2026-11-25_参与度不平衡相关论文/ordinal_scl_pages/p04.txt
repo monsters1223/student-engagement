@@ -1,0 +1,33 @@
+Fig.1. Supervisedcontrastivelearningforabinaryclassificationproblem.
+features),x,y,andzcomponentsofwristlocation(3features) same label as i. |P(i)| represents the cardinality of P(i). In
+[57]. For the purpose of joint fusion, the latent affective this context, the term anchor is assigned to the index i, while
+feature vector is fed to a trainable auxiliary fully-connected thepositivesamplesareusedtodenotesampleswithidentical
+network to reduce its dimensionality to 32, which is further labels, and the negative samples refer to samples that possess
+concatenated to valence and arousal as well as behavioral different labels. In the course of loss function minimization
+features to construct the feature vector for the input frame. and representation learning, the numerator within the inner
+Please refer to section IV-B for feature extraction details. summation is maximized, thereby enhancing the similarity
+b) Supervised Contrastive Learning: As a built-in first (quantifiedviathedotproduct)amongrepresentationsofsam-
+stepinsupervisedcontrastivelearning[31],dataaugmentation ples with the same labels, i.e., positive pairs. Conversely, the
+techniques (more details in Section IV-B) are applied to the denominatorisminimizedtolessenthesimilaritybetweenthe
+original data samples (in our case multivariate time series) representations of samples with differing labels, i.e., negative
+[32], [38]. The union of the original and augmented data pairs. As a result, the encoder and projection head learn to
+samples and their associated labels is used for model training represent samples (shown as z i = proj(enc(x i ))) such that
+{x,y},i∈I={1,2,...,N}, which is carried out through two samples with the same labels are represented similarly, while
+i i
+distinct phases, detailed as follows. samples with different labels are represented differently (see
+In the first phase, a neural network comprising an encoder Figure 1). The temperature parameter τ balances the model’s
+enc(.) trailed by a projection head proj(.) is trained. While sensitivity to the similarity between samples [58].
+the encoder is a sequential model, such as Long Short-Term In the second phase, the projection head is discarded, and
+Memory (LSTM) and TCN, the projection head is a fully- the encoder is frozen. Using {x i ,y i },i∈I ={1,2,...,N}, a
+connected network. The encoder and the projection head new fully connected neural network is trained on top of the
+analyze input sequences and generate 1-dimensional vectors frozenrepresentationsgeneratedbythefrozenencoderthrough
+called representations z =proj(enc(x)),i∈I={1,2,...,N}. the minimization of a cross-entropy loss function.
+i i
+The representations are input to a supervised contrastive loss c) Incorporating Ordinality of the Engagement Levels:
+function as follows [31]. The different levels of engagement (from disengaged to fully
+engaged) follow a natural order, which is used by researchers
+L =∑ −1 ∑ log exp(z i ·z p /τ) (1) to annotate student engagement datasets. [18], [59] Despite
+i∈I |P(i)| p∈P(i) ∑ a∈A(i) exp(z i ·z a /τ) this,manycurrentmachinelearninganddeeplearningmethod-
+ologies approach engagement measurement as a categorical
+A(i) is the set of all samples in the training set, excluding classificationproblem[6],[7].BuildinguponAbediandKhan
+i, and P(i) is the set of all samples in A(i) that share the [12],whohavedevelopedordinalmodelsforengagementmea-

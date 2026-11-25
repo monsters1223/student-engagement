@@ -1,0 +1,111 @@
+Single Agent
+Self-Consistency
+Self-Refine
+Debate
+MAD
+CMD
+ReConcile
+ConSensus
+0
+25K
+50K
+75K
+100K
+Number of Tokens
+Initial interpretation
+Additional refinement/aggregation
+Figure 5: Average input tokens per inference across
+datasets. Gray bars denote tokens required for initial
+interpretation, and blue bars denote aggregation or re-
+finement tokens, segmented by rounds.
+1.5%, the optimal fusion strategy varies substan-
+tially across datasets. Semantic fusion performs
+best when sensor data align well with LLM prior
+knowledge (e.g., PAMAP2, 2.5%), whereas statis-
+tical fusion dominates under unexpected or noisy
+data characteristics (e.g., WESAD, 10.2%). This
+is consistent with Observation 2: in WESAD, the
+semantic fusion agent frequently overweights in-
+correct ECG-derived predictions due to knowledge
+bias, whereas majority voting aggregates correct
+evidence from secondary modalities.
+Importantly, the hybrid fusion agent resolves this
+trade-off, achieving the highest average accuracy
+across datasets. On SleepEDF, ActionSense, and
+MMFit, the hybrid agent surpasses both semantic-
+only and statistical-only fusion agents. This demon-
+strates the hybrid agent’s ability to follow seman-
+tic reasoning when it is reliable and to revert to
+statistical consensus when knowledge bias would
+otherwise lead to incorrect decisions.
+Comparison with Multi-Agent Debate. We fur-
+ther compare ConSensus with iterative multi-agent
+debate baselines built on the same set of modal-
+ity agents. ConSensus achieves the highest accu-
+racy among all baselines, with the exception of
+ReConcile, which attains comparable performance
+(72.7% vs. 72.3%). Notably, all debate baselines
+rely on multi-round interactions, incurring sub-
+stantial token overhead. In contrast, ConSensus
+achieves comparable or superior accuracy using
+a single-round fusion protocol, resulting in up to
+12.7× reduction in fusion tokens compared to the
+debate baselines. We further evaluate non-iterative
+variants of the debate baselines in Appendix C,
+0
+10
+30
+50
+Missingness (%)
+0.3
+0.4
+0.5
+0.6
+0.7
+Accuracy
+Single Agent
+Statistical Fusion
+Semantic Fusion
+ConSensus
+Figure 6: Accuracy under random modality omission
+at varying missingness levels. ConSensus maintains
+higher accuracy by adaptively balancing semantic and
+statistical fusion.
+showing that ConSensus consistently outperforms
+debate baselines under similar number of tokens.
+Token Efficiency. Figure 5 reports the average
+token usage per inference across all datasets. Gray
+bars represent tokens consumed during initial in-
+terpretation, including system prompts and sensor
+feature descriptions required to derive an initial
+prediction. These costs remain consistent across
+all methods, as modality agents partition the same
+underlying sensory information rather than intro-
+ducing additional content. Blue bars represent to-
+kens consumed by refinement, debate, or fusion
+procedures. While ReConcile, one of the strongest
+baselines, requires 78.6K tokens for aggregation
+per inference to achieve accuracy comparable to
+ConSensus, ConSensus requires only 6K tokens.
+Averaged across all multi-agent debate baselines,
+ConSensus reduces aggregation tokens by 12.7×.
+This result highlights the substantial token effi-
+ciency of ConSensus, achieved through its single-
+round structured fusion design.
+Robustness to Sensor Failure. We simulate sen-
+sor failure by randomly omitting 10%, 30%, and
+50% of sensor modalities. As shown in Figure 6,
+ConSensus maintains a consistent performance ad-
+vantage, outperforming the Single-Agent baseline
+by an average of 7.1%, 4.5%, 8.2%, 1.2% across
+the respective missingness ratios.
+We observe that the statistical fusion degrades
+sharply as sensor missingness increases, collapsing
+to 41.4% at 50% missingness. This confirms Obser-
+vation 3: majority voting is fragile when anchored
+to a high ratio of unreliable votes. In contrast, se-
+mantic fusion exhibits remarkable resilience, main-
+taining 59.9% accuracy even in extreme failure
+scenarios. Importantly, ConSensus’s hybrid fusion
+dynamically prioritizes the semantic reasoning as
+32956
