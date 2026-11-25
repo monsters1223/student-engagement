@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "scope": "Packaged CPU smoke, real tiny train/validation only; not research scores",
+  "runs": 9,
+  "train_rows": 8,
+  "validation_rows": 16,
+  "epochs": 2,
+  "updates_per_run": 4,
+  "training_views_per_run": 32,
+  "matched_initialization": true,
+  "different_seed_initialization": true,
+  "matched_B_C_augmentation": true,
+  "full_cpu_training_blocked": true,
+  "smoke_rejected_as_full": true,
+  "completed_reuse": true,
+  "source_configuration_tamper_rejected": true,
+  "damaged_prediction_rejected": true,
+  "nested_export_and_download_audit": true,
+  "eight_CPU_replays_per_run": true,
+  "artifacts": {
+    "cmose_colab_bundle_v1.zip": "5dcf962d0375444e53cee47d10c25b2b34d5f8eb7631fcaa30bcff4f75bca697",
+    "cmose_visual_contrastive_patch_v1.zip": "5d19eaad3e5a5562edc14586b8cd712635ac4671515a7551e3e9c57fc8f416fb"
+  },
+  "notebook_sha256": "5e65c1ac9111624677595bd3797f1ba57718050e41049b67b2564135c80c6cda"
+}

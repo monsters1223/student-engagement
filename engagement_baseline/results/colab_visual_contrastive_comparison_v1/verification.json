@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "smoke": false,
+  "archive_sha256": "77aa02190335d5e0a3eb7f3fa301cff564a04e1caa59c346ccf7a84d9590cac4",
+  "checks": {
+    "42": {
+      "inner_sha256": "f830aadfc0ecdf9137e66c3b7d40bc0de4912421d3115b248695f2573d2442f1",
+      "members": 22,
+      "modes": {
+        "ce": {
+          "replayed_rows": 8,
+          "max_logit_difference": 1.430511474609375e-06
+        },
+        "aug_ce": {
+          "replayed_rows": 8,
+          "max_logit_difference": 1.9073486328125e-06
+        },
+        "aug_supcon": {
+          "replayed_rows": 8,
+          "max_logit_difference": 1.430511474609375e-06
+        }
+      }
+    },
+    "43": {
+      "inner_sha256": "6b04664dd36f021ee75905d52046b5e8a2bd362b3a61c19359473fbdab5d4434",
+      "members": 22,
+      "modes": {
+        "ce": {
+          "replayed_rows": 8,
+          "max_logit_difference": 9.5367431640625e-07
+        },
+        "aug_ce": {
+          "replayed_rows": 8,
+          "max_logit_difference": 1.430511474609375e-06
+        },
+        "aug_supcon": {
+          "replayed_rows": 8,
+          "max_logit_difference": 7.62939453125e-06
+        }
+      }
+    },
+    "44": {
+      "inner_sha256": "efa19a0e0baa1af500d5e953fd6a3d62b49a37949740845fe3ee686b2ae94fd6",
+      "members": 22,
+      "modes": {
+        "ce": {
+          "replayed_rows": 8,
+          "max_logit_difference": 9.5367431640625e-06
+        },
+        "aug_ce": {
+          "replayed_rows": 8,
+          "max_logit_difference": 5.245208740234375e-06
+        },
+        "aug_supcon": {
+          "replayed_rows": 8,
+          "max_logit_difference": 1.33514404296875e-05
+        }
+      }
+    }
+  },
+  "all_epochs_verified": true,
+  "fixed_budgets_verified": true,
+  "matching_verified": true,
+  "sklearn_metrics_verified": true,
+  "original_validation_raw_logits_verified": true,
+  "replay_scope": "Eight validation rows per run on CPU; no full training or full prediction replay.",
+  "initialization_scope": "Paired initial hashes always verified; exact reconstruction only when Torch versions match."
+}
