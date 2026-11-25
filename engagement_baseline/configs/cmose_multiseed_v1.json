@@ -1,0 +1,16 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "new_runs": [
+    43,
+    44
+  ],
+  "reuse_seed42": "official_<mode>_seed42_multiepoch_v1",
+  "parent_config_sha256": "362db046d996d3096aef6bd53bb9fdd0b00d410b2501c17b4dfceaa2b0917066",
+  "parent_trainer_sha256": "47df0637f9adaa49764d488e5664330a47f13bbe9c7c8fdf731e6031d431c8b5",
+  "training_rule": "all settings inherited; effective seed stored in each run signature",
+  "aggregation": "unweighted mean and sample std ddof1 across all three seeds for each mode; differences paired by seed; validation only"
+}

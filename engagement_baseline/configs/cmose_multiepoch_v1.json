@@ -1,0 +1,18 @@
+{
+  "version": "cmose_multiepoch_v1",
+  "seed": 42,
+  "max_epochs": 30,
+  "patience": 5,
+  "batch_size": 32,
+  "checkpoint_every_updates": 32,
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "selection": "validation_macro_f1_then_balanced_accuracy_then_earliest",
+  "loss": "unweighted_cross_entropy",
+  "initialization": "from_scratch_with_same_backbone_config_as_pilot",
+  "train_order": "numpy_default_rng_seed_plus_epoch_uniform_permutation",
+  "validation": "full_frozen_validation_every_epoch",
+  "scheduler": "none",
+  "protocol": "cmose_main",
+  "modes": ["visual", "visual_ac6", "visual_bert", "visual_ac6_bert"]
+}

@@ -1,0 +1,13 @@
+# CMOSE 完整训练集多轮基线 v1
+
+日期2026-11-11。复用冻结数据协议和原始迁移包，新增20_train_cmose_multiepoch.py及configs/cmose_multiepoch_v1.json。
+
+本轮固定seed42、batch32、AdamW lr0.001/weight_decay0.001、无权重CE、固定学习率，四模式均重新初始化。每轮完整8567条训练样本含尾批，共268次更新，完整2138验证样本评价。最多30轮，连续5轮验证Macro-F1/平衡准确率排序无提升则早停，相同分数保留最早模型。最终validation.json及prediction均对应最佳检查点。
+
+每32次更新及轮末保存恢复点，恢复状态包含当前及最佳权重、优化器、RNG、当前轮和批次、累计损失、历史、早停计数和最佳预测。history.csv和最终导出均由恢复状态重建。GPU中断最多重做尚未提交的31次更新。
+
+小样本CPU验证已确认第一轮首批提交后中断恢复与连续执行的当前权重、最佳权重、历史及预测逐项相同。GPU实际执行由Colab完成。
+
+下载colab/cmose_multiepoch_patch_v1.zip上传Drive根目录，同时保留原cmose_colab_bundle_v1.zip。上传打开colab/cmose_multiepoch_v1.ipynb，按顺序运行四个模型和最后汇总单元。输出位于MyDrive/cmose_experiment_results/official_<mode>_seed42_multiepoch_v1，结果下载为cmose_multiepoch_comparison_v1.zip。
+
+结果是单种子完整训练集多轮验证比较，用于下一步确定基线和分析收敛，后续执行种子43/44和输入组隔离评价。正式测试仍在完成所有配置和模型选择后评价。

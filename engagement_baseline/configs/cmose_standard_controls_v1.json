@@ -1,0 +1,12 @@
+{
+  "protocol": "cmose_group_disjoint",
+  "seeds": [42, 43, 44],
+  "controls": ["visual_weighted", "visual_sampler", "joint_weighted", "joint_sampler", "staged_ce"],
+  "weighted_ce": "weights N/(4*n_c), normalized arithmetic mean to 1; counts from training only; torch weighted mean reduction",
+  "sampler": "inverse class frequency per-record probability, N draws with replacement per epoch; unweighted CE",
+  "validation": "natural full validation, unweighted metrics and CE",
+  "staged": "load same-seed group-visual best checkpoint; freeze backbone and classifier in eval; train masked ac6/BERT projections",
+  "stage_two_rows": "all 8180 training rows and same seeded uniform order; unobserved branches have zero gradient contribution",
+  "budget": "inherit group 30 epochs cap, patience 5, batch32, AdamW lr0.001 wd0.001; staged total cost includes inherited visual training",
+  "training_loss_reporting": "batch-mean objective weighted by batch size; for weighted CE this is not a single globally weight-normalized epoch loss"
+}

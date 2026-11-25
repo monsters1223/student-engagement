@@ -1,0 +1,15 @@
+{
+  "version": "cmose_emoe_multiepoch_v1",
+  "protocol": "cmose_group_disjoint",
+  "seed": 42,
+  "modes": ["uniform", "routed", "balance", "full"],
+  "batch_size": 32,
+  "max_epochs": 30,
+  "patience": 5,
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "selection": "validation_macro_f1_then_balanced_accuracy_then_earliest",
+  "scheduler": "none",
+  "order": "numpy_default_rng_seed_plus_zero_based_epoch",
+  "recovery": "last_complete_epoch"
+}

@@ -1,0 +1,35 @@
+{
+  "version": "cmose_visual_prior_v1",
+  "protocol": "cmose_group_disjoint",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "modes": [
+    "ce",
+    "la"
+  ],
+  "class_counts": [
+    237,
+    1477,
+    5650,
+    816
+  ],
+  "prior_values": [
+    0.028973104432225227,
+    0.1805623471736908,
+    0.6907090544700623,
+    0.09975550323724747
+  ],
+  "tau": 1.0,
+  "batch_size": 32,
+  "max_epochs": 30,
+  "patience": 5,
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "scheduler": "none",
+  "selection": "macro_f1_then_balanced_accuracy_then_earliest",
+  "initialization": "matched_random_CMOSEPilot_visual",
+  "inference": "raw_logits_argmax"
+}

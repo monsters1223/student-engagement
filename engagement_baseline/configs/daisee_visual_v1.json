@@ -1,0 +1,28 @@
+{
+  "version": "daisee_visual_v1",
+  "protocol": "data_evaluation_protocol_v1",
+  "encoder": "torchvision.models.resnet18",
+  "weights": "ResNet18_Weights.IMAGENET1K_V1",
+  "weights_url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+  "weight_sha256_prefix": "f37072fd",
+  "encoder_mode": "frozen_eval_fp32",
+  "feature_shape": [32, 512],
+  "preprocessing": "protocol_v1_opencv_short256_center224_RGB_imagenet_norm",
+  "head": "Conv1d512_128_k3_pad1_ReLU_Dropout_temporal_mean_Linear4",
+  "batch_size": 32,
+  "epochs": 30,
+  "patience": 5,
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "dropout": 0.2,
+  "seeds": [42, 43, 44],
+  "modes": ["ce", "weighted", "sampler"],
+  "scheduler": "none",
+  "augmentation": "none",
+  "external_sources": [
+    "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html",
+    "https://github.com/pytorch/vision/blob/v0.20.1/torchvision/models/resnet.py"
+  ],
+  "source_checked": "2026-11-12",
+  "license_note": "torchvision code BSD-3-Clause; ImageNet pretrained weights are external research assets; no weights redistributed in bundle"
+}

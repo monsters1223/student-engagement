@@ -1,0 +1,25 @@
+{
+  "version": "cmose_context_gate_v1",
+  "protocol": "cmose_group_disjoint",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "modes": [
+    "full",
+    "half",
+    "learned"
+  ],
+  "batch_size": 32,
+  "max_epochs": 30,
+  "patience": 5,
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "loss": "ordinary_fusion_CE",
+  "selection": "macro_f1_then_balanced_accuracy_then_earliest",
+  "reference": "frozen_same_seed_visual_best",
+  "scheduler": "none",
+  "all_V_batches": "no_optimizer_step",
+  "gate": "sigmoid_linear_386_to_1_zero_init"
+}
