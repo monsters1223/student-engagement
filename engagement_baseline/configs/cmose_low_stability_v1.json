@@ -1,0 +1,18 @@
+{
+  "version": "cmose_low_stability_controls_v1",
+  "reference_seed": 42,
+  "new_seeds": [43, 44],
+  "reference_archive": "references/low_stability_v1/seed42.zip",
+  "reference_sha256": "c7629134d3e460c3a3462c0c785bf23d153a8707c15f8745d71effb55a5f104b",
+  "fixed_epoch": 30,
+  "partner": {"42":43,"43":44,"44":42},
+  "quality_bins": [0, 0.1, 0.5, 0.9, 1.0],
+  "primary_threshold": 0.5,
+  "mean_ap_gain_min": 0.02,
+  "mean_f1_gain_min": 0.02,
+  "hd_loss_max_each_seed": 1,
+  "ensemble_wins_min": 2,
+  "pr_precision_targets": [0.7, 0.8],
+  "pr_recall_target": 0.5,
+  "no_new_structure_or_loss": true
+}

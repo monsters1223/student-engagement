@@ -1,0 +1,22 @@
+{
+  "version": "cmose_low_engagement_pilot_v1",
+  "protocol": "cmose_group_disjoint",
+  "seed": 42,
+  "models": ["coupled", "i3d", "openface"],
+  "class_counts": [237, 1477, 5650, 816],
+  "batch_size": 32,
+  "max_epochs": 30,
+  "views_per_sample": 2,
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "optimizer": "AdamW",
+  "scheduler": "none",
+  "precision": "float32",
+  "early_stopping": false,
+  "loss": "ordinary_four_class_CE",
+  "selection": "low_average_precision_then_earliest",
+  "low_positive_labels": [0, 1],
+  "threshold": 0.5,
+  "fusion": "equal_four_class_probability_average",
+  "candidate": {"low_f1_gain": 0.03, "hd_low_recall_non_decreasing": true}
+}
